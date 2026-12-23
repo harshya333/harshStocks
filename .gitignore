@@ -1,0 +1,95 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+local-*
+.claude
+.z-ai-config
+*.log
+dev.log
+dev.out.log
+test
+prompt
+
+server.log
+# Skills directory
+/skills/
+# V14: local data / large artefacts / old backups (backup_v11 holds an old config with credential defaults)
+backup_v11/
+catboost_info/
+__pycache__/
+*.pyc
+ml_pipeline/models/option_backtest_trades.pkl
+ml_pipeline/models/option_edge_slots*.pkl
+ml_pipeline/models/*_backup.pkl
+data/flow_1s/
+data/flow_features/
+
+# ICICI Breeze 1-second research history (large, re-downloadable)
+data/breeze_1s/
+
+# Angel instrument list: re-downloaded daily by the app (ml_pipeline.live_data_feeder.ensure_scripmaster)
+download/ScripMaster.json
+download/*.tmp
+# Live database: market history + paper records (copied to the server directly, never via git)
+db/*.db
+db/*.db-*
+# ICICI Breeze SDK (pip --target ml_env_breeze breeze-connect)
+ml_env_breeze/
+# Deployment state (server) / laptop viewer-mode flag / server venv
+.deploy_state/
+.venv/
+LAPTOP_VIEWER_MODE
+# Python path of the home server PC (deploy/setup_home_server.ps1)
+local_python.txt
+logs/
+
+# runtime state (Part U live engine, backups, owner switch)
+data/live_shadow/
+data/backup_state.json
+data/moment_start/
+backup_targets.json
+ORDERFLOW_SIGNALS_ON
+ml_pipeline/models/orderflow_live/
+ml_pipeline/models/orderflow_live_parity.json
+data/breeze_0dte/
+data/fade_live/
+data/

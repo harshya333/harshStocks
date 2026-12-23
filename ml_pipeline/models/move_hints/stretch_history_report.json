@@ -1,0 +1,107 @@
+{
+ "part": "AU-A1",
+ "status": "DISCOVERY CHECK",
+ "series": "Breeze synthetic forward F, dev days <= 2026-08-31",
+ "all": {
+  "days": 76,
+  "minutes": 24014,
+  "base_down": 0.0365,
+  "base_up": 0.0414,
+  "auc_dir_from_open": 0.506,
+  "stretched_up(>=+40)": {
+   "minutes": 7710,
+   "fade_move_share": 0.0442,
+   "follow_move_share": 0.0518
+  },
+  "stretched_down(<=-40)": {
+   "minutes": 5914,
+   "fade_move_share": 0.0426,
+   "follow_move_share": 0.0364
+  },
+  "fade_right_share_on_big_moves": 0.4858,
+  "big_move_minutes": 1871
+ },
+ "by_month": {
+  "2026-05": {
+   "days": 11,
+   "minutes": 3476,
+   "base_down": 0.0679,
+   "base_up": 0.0826,
+   "auc_dir_from_open": 0.5,
+   "stretched_up(>=+40)": {
+    "minutes": 1584,
+    "fade_move_share": 0.0676,
+    "follow_move_share": 0.0846
+   },
+   "stretched_down(<=-40)": {
+    "minutes": 691,
+    "fade_move_share": 0.0999,
+    "follow_move_share": 0.0854
+   },
+   "fade_right_share_on_big_moves": 0.4665,
+   "big_move_minutes": 523
+  },
+  "2026-06": {
+   "days": 21,
+   "minutes": 6634,
+   "base_down": 0.0549,
+   "base_up": 0.061,
+   "auc_dir_from_open": 0.57,
+   "stretched_up(>=+40)": {
+    "minutes": 2472,
+    "fade_move_share": 0.0599,
+    "follow_move_share": 0.0659
+   },
+   "stretched_down(<=-40)": {
+    "minutes": 1563,
+    "fade_move_share": 0.0832,
+    "follow_move_share": 0.048
+   },
+   "fade_right_share_on_big_moves": 0.5475,
+   "big_move_minutes": 769
+  },
+  "2026-07": {
+   "days": 23,
+   "minutes": 7268,
+   "base_down": 0.0249,
+   "base_up": 0.0252,
+   "auc_dir_from_open": 0.444,
+   "stretched_up(>=+40)": {
+    "minutes": 2717,
+    "fade_move_share": 0.0254,
+    "follow_move_share": 0.0302
+   },
+   "stretched_down(<=-40)": {
+    "minutes": 1423,
+    "fade_move_share": 0.0274,
+    "follow_move_share": 0.0344
+   },
+   "fade_right_share_on_big_moves": 0.4148,
+   "big_move_minutes": 364
+  },
+  "2026-08": {
+   "days": 21,
+   "minutes": 6636,
+   "base_down": 0.0143,
+   "base_up": 0.0181,
+   "auc_dir_from_open": 0.362,
+   "stretched_up(>=+40)": {
+    "minutes": 937,
+    "fade_move_share": 0.0181,
+    "follow_move_share": 0.0213
+   },
+   "stretched_down(<=-40)": {
+    "minutes": 2237,
+    "fade_move_share": 0.0063,
+    "follow_move_share": 0.0143
+   },
+   "fade_right_share_on_big_moves": 0.4326,
+   "big_move_minutes": 215
+  }
+ },
+ "per_day_fade_right": {
+  "days_with_moves": 58,
+  "median": 0.485,
+  "share_days_above_half": 0.466
+ }
+}

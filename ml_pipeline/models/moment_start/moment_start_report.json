@@ -1,0 +1,288 @@
+{
+ "generated_at": "2026-12-10T02:40:21",
+ "protocol": "docs/SCALP_RESEARCH.md Part X",
+ "good_move": "NIFTY +/-40 pts within 300 s before 15 pts against",
+ "features": 80,
+ "sessions_recorded": 11,
+ "full_sessions": 8,
+ "trainable_sessions": 11,
+ "test_sessions": 5,
+ "looks_at_test_sessions": [
+  10,
+  20,
+  30
+ ],
+ "per_session": [
+  {
+   "day": "2026-12-02",
+   "train_sessions": 5,
+   "t": 0.1625,
+   "signals": 5,
+   "wins": 0,
+   "points": 44.0,
+   "good_moves": 8,
+   "good_moves_signalled": 0,
+   "auc_move": 0.6675,
+   "rows": 3770,
+   "rows_nan_label": 60,
+   "list": [
+    {
+     "day": "2026-12-02",
+     "t": "09:20:30",
+     "side": "CE",
+     "p": 0.169201398589598,
+     "y": 0,
+     "pts": 4.25,
+     "early": null
+    },
+    {
+     "day": "2026-12-02",
+     "t": "09:29:25",
+     "side": "CE",
+     "p": 0.17680843531111798,
+     "y": 0,
+     "pts": 21.75,
+     "early": null
+    },
+    {
+     "day": "2026-12-02",
+     "t": "09:37:25",
+     "side": "PE",
+     "p": 0.17543184046072613,
+     "y": 0,
+     "pts": 29.75,
+     "early": null
+    },
+    {
+     "day": "2026-12-02",
+     "t": "09:43:30",
+     "side": "PE",
+     "p": 0.165182920941495,
+     "y": 0,
+     "pts": 3.25,
+     "early": null
+    },
+    {
+     "day": "2026-12-02",
+     "t": "09:48:45",
+     "side": "PE",
+     "p": 0.170594593556531,
+     "y": 0,
+     "pts": -15.0,
+     "early": null
+    }
+   ]
+  },
+  {
+   "day": "2026-12-04",
+   "train_sessions": 7,
+   "t": 0.0986,
+   "signals": 5,
+   "wins": 0,
+   "points": -43.3,
+   "good_moves": 55,
+   "good_moves_signalled": 0,
+   "auc_move": 0.644,
+   "rows": 3790,
+   "rows_nan_label": 129,
+   "list": [
+    {
+     "day": "2026-12-04",
+     "t": "09:20:15",
+     "side": "PE",
+     "p": 0.1266815942554973,
+     "y": 0,
+     "pts": -15.0,
+     "early": null
+    },
+    {
+     "day": "2026-12-04",
+     "t": "09:25:15",
+     "side": "PE",
+     "p": 0.2918604155539222,
+     "y": 0,
+     "pts": -15.0,
+     "early": null
+    },
+    {
+     "day": "2026-12-04",
+     "t": "09:30:15",
+     "side": "CE",
+     "p": 0.32153806067621193,
+     "y": 0,
+     "pts": -15.0,
+     "early": null
+    },
+    {
+     "day": "2026-12-04",
+     "t": "09:35:45",
+     "side": "PE",
+     "p": 0.1219572383637527,
+     "y": 0,
+     "pts": 16.650000000001455,
+     "early": null
+    },
+    {
+     "day": "2026-12-04",
+     "t": "09:42:20",
+     "side": "CE",
+     "p": 0.11225209986433934,
+     "y": 0,
+     "pts": -15.0,
+     "early": null
+    }
+   ]
+  },
+  {
+   "day": "2026-12-07",
+   "train_sessions": 8,
+   "t": 0.2118,
+   "signals": 4,
+   "wins": 1,
+   "points": 45.4,
+   "good_moves": 11,
+   "good_moves_signalled": 1,
+   "auc_move": 0.6859,
+   "rows": 3710,
+   "rows_nan_label": 262,
+   "list": [
+    {
+     "day": "2026-12-07",
+     "t": "09:20:05",
+     "side": "PE",
+     "p": 0.3028223104405547,
+     "y": 0,
+     "pts": -15.0,
+     "early": NaN
+    },
+    {
+     "day": "2026-12-07",
+     "t": "09:25:05",
+     "side": "CE",
+     "p": 0.24107903938496258,
+     "y": 0,
+     "pts": -9.549999999999272,
+     "early": NaN
+    },
+    {
+     "day": "2026-12-07",
+     "t": "09:31:10",
+     "side": "CE",
+     "p": 0.24833635468803597,
+     "y": 1,
+     "pts": 40.0,
+     "early": 0.22888713496447513
+    },
+    {
+     "day": "2026-12-07",
+     "t": "12:21:40",
+     "side": "CE",
+     "p": 0.21390427518374516,
+     "y": 0,
+     "pts": 29.900000000001455,
+     "early": NaN
+    }
+   ]
+  },
+  {
+   "day": "2026-12-08",
+   "train_sessions": 9,
+   "t": 0.1766,
+   "signals": 4,
+   "wins": 0,
+   "points": 26.5,
+   "good_moves": 23,
+   "good_moves_signalled": 0,
+   "auc_move": 0.5794,
+   "rows": 3761,
+   "rows_nan_label": 60,
+   "list": [
+    {
+     "day": "2026-12-08",
+     "t": "09:22:05",
+     "side": "PE",
+     "p": 0.20212825171013363,
+     "y": 0,
+     "pts": -15.0,
+     "early": null
+    },
+    {
+     "day": "2026-12-08",
+     "t": "09:27:05",
+     "side": "CE",
+     "p": 0.2592600695275507,
+     "y": 0,
+     "pts": 12.19999999999709,
+     "early": null
+    },
+    {
+     "day": "2026-12-08",
+     "t": "10:16:05",
+     "side": "PE",
+     "p": 0.17828992280739264,
+     "y": 0,
+     "pts": -2.1999999999970896,
+     "early": null
+    },
+    {
+     "day": "2026-12-08",
+     "t": "13:14:35",
+     "side": "PE",
+     "p": 0.18658867853366673,
+     "y": 0,
+     "pts": 31.549999999999272,
+     "early": null
+    }
+   ]
+  },
+  {
+   "day": "2026-12-09",
+   "train_sessions": 10,
+   "t": 0.1858,
+   "signals": 2,
+   "wins": 0,
+   "points": -30.0,
+   "good_moves": 6,
+   "good_moves_signalled": 0,
+   "auc_move": 0.3509,
+   "rows": 3710,
+   "rows_nan_label": 120,
+   "list": [
+    {
+     "day": "2026-12-09",
+     "t": "09:20:30",
+     "side": "PE",
+     "p": 0.22440997036412727,
+     "y": 0,
+     "pts": -15.0,
+     "early": null
+    },
+    {
+     "day": "2026-12-09",
+     "t": "13:04:10",
+     "side": "CE",
+     "p": 0.18845504706610794,
+     "y": 0,
+     "pts": -15.0,
+     "early": null
+    }
+   ]
+  }
+ ],
+ "all_test_sessions": {
+  "test_sessions": 5,
+  "first": "2026-12-02",
+  "last": "2026-12-09",
+  "signals": 20,
+  "dropped_nan_label": 0,
+  "success_rate": 0.05,
+  "older_half_rate": 0.0714,
+  "newer_half_rate": 0.0,
+  "signals_per_session": 4.0,
+  "avg_points": 2.13,
+  "median_earliness_of_wins": 0.229
+ },
+ "looks": {},
+ "status": "NOT_ENOUGH_TEST_SESSIONS",
+ "message": "5 test sessions; first look after 10. Information only until then."
+}

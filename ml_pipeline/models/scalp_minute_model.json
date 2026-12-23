@@ -1,0 +1,107 @@
+{
+ "generated_at": "2026-11-25T13:17:08",
+ "protocol": "docs/SCALP_RESEARCH.md Part M",
+ "days": 250,
+ "first_day": "2025-11-17",
+ "last_day": "2026-11-23",
+ "rows": 158000,
+ "unconditional": {
+  "y10": {
+   "target_first_pct": 13.3,
+   "net_pts": -2.086
+  },
+  "y15": {
+   "target_first_pct": 12.5,
+   "net_pts": -2.167
+  },
+  "y20": {
+   "target_first_pct": 10.9,
+   "net_pts": -2.223
+  }
+ },
+ "candidates": {
+  "y10": {
+   "test_days": 130,
+   "first": "2026-05-15",
+   "last": "2026-11-23",
+   "threshold": 0.62,
+   "auc": 0.7443,
+   "auc_ci_low": 0.7235,
+   "base_rate_pct": 10.9,
+   "trades": {
+    "n": 0
+   },
+   "real_price_check": {
+    "n": 0
+   },
+   "checks": {
+    ">= 200 trades": false,
+    "expectancy > 0 (base)": false,
+    "expectancy >= 0 (pessimistic)": false,
+    "PF >= 1.2": false,
+    "both halves > 0": false,
+    "target-first >= 59%": false,
+    "AUC >= 0.53 and CI low > 0.50": true,
+    "98.5% day-bootstrap low of expectancy > 0": false,
+    "real-price expectancy > 0 (if >= 30 real trades)": true
+   },
+   "pass": false
+  },
+  "y15": {
+   "test_days": 130,
+   "first": "2026-05-15",
+   "last": "2026-11-23",
+   "threshold": 0.59,
+   "auc": 0.7367,
+   "auc_ci_low": 0.7123,
+   "base_rate_pct": 10.3,
+   "trades": {
+    "n": 0
+   },
+   "real_price_check": {
+    "n": 0
+   },
+   "checks": {
+    ">= 200 trades": false,
+    "expectancy > 0 (base)": false,
+    "expectancy >= 0 (pessimistic)": false,
+    "PF >= 1.2": false,
+    "both halves > 0": false,
+    "target-first >= 56%": false,
+    "AUC >= 0.53 and CI low > 0.50": true,
+    "98.5% day-bootstrap low of expectancy > 0": false,
+    "real-price expectancy > 0 (if >= 30 real trades)": true
+   },
+   "pass": false
+  },
+  "y20": {
+   "test_days": 130,
+   "first": "2026-05-15",
+   "last": "2026-11-23",
+   "threshold": 0.575,
+   "auc": 0.7384,
+   "auc_ci_low": 0.7118,
+   "base_rate_pct": 8.9,
+   "trades": {
+    "n": 0
+   },
+   "real_price_check": {
+    "n": 0
+   },
+   "checks": {
+    ">= 200 trades": false,
+    "expectancy > 0 (base)": false,
+    "expectancy >= 0 (pessimistic)": false,
+    "PF >= 1.2": false,
+    "both halves > 0": false,
+    "target-first >= 54.5%": false,
+    "AUC >= 0.53 and CI low > 0.50": true,
+    "98.5% day-bootstrap low of expectancy > 0": false,
+    "real-price expectancy > 0 (if >= 30 real trades)": true
+   },
+   "pass": false
+  }
+ },
+ "status": "FAIL",
+ "chosen": null
+}

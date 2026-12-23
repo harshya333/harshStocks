@@ -1,0 +1,75 @@
+{
+  "protocol": "docs/SCALP_RESEARCH.md Part BD (876012f) + pre-run amendment",
+  "run_at": "2026-12-10T15:46:07",
+  "direction": {
+    "days": 144,
+    "first_day": "2025-11-17",
+    "last_day": "2026-12-09",
+    "events": 1488,
+    "by_state_n": {
+      "FAR": 1407,
+      "BREAK": 42,
+      "APPROACH": 39
+    },
+    "unconditional_continued_10m": 0.4643817204301075,
+    "states": {
+      "APPROACH": {
+        "hypothesis": "FADE",
+        "share_10m": 0.4358974358974359,
+        "n_10m": 39,
+        "share_5m": 0.46153846153846156,
+        "n_5m": 39,
+        "halves_10m": [
+          0.5185185185185185,
+          0.25
+        ],
+        "day_bootstrap_95": [
+          0.3,
+          0.5789473684210527
+        ],
+        "shuffle_mean": 0.5311966941663581,
+        "shuffle_p95": 0.6594696969696968,
+        "checks": {
+          "share_ge_0.58": false,
+          "n_ge_80": false,
+          "ci_low_gt_0.50": false,
+          "halves_ge_0.54": false,
+          "beats_shuffle_p95": false
+        },
+        "pass": false
+      },
+      "BREAK": {
+        "hypothesis": "FOLLOW",
+        "share_10m": 0.42857142857142855,
+        "n_10m": 42,
+        "share_5m": 0.4523809523809524,
+        "n_5m": 42,
+        "halves_10m": [
+          0.4642857142857143,
+          0.35714285714285715
+        ],
+        "day_bootstrap_95": [
+          0.2857142857142857,
+          0.5750189393939392
+        ],
+        "shuffle_mean": 0.4558909628180456,
+        "shuffle_p95": 0.5927248677248677,
+        "checks": {
+          "share_ge_0.58": false,
+          "n_ge_80": false,
+          "ci_low_gt_0.50": false,
+          "halves_ge_0.54": false,
+          "beats_shuffle_p95": false
+        },
+        "pass": false
+      }
+    },
+    "far_continued_10m": {
+      "share": 0.4626865671641791,
+      "n": 1407
+    }
+  },
+  "passed_states": [],
+  "economics": null,
+  "verdict": "NO_GO (direction stage)"
+}

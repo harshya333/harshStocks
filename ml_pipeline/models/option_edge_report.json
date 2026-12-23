@@ -1,0 +1,207 @@
+{
+ "generated": "2026-11-25T00:55:25",
+ "n_slots": 7538,
+ "n_days": 359,
+ "session_theta_share": 0.75,
+ "variants": {
+  "T60": {
+   "threshold_ev_pts": 12.0,
+   "oos_pred_corr": {
+    "CE": -0.008,
+    "PE": -0.048
+   },
+   "baseline_all_slots": {
+    "n": 9826,
+    "win_rate": 0.408,
+    "avg_win_pts": 21.1,
+    "avg_loss_pts": -19.87,
+    "expectancy_pts": -3.16,
+    "expectancy_rs_per_lot": -205.0,
+    "ci95_pts": [
+     -3.74,
+     -2.62
+    ],
+    "profit_factor": 0.73,
+    "realised_rr": 1.06,
+    "max_drawdown_rs_per_lot": 2048596.0,
+    "total_rs_per_lot": -2018394.0,
+    "sharpe_daily_ann": -22.62,
+    "trades_per_day": 41.99
+   },
+   "selection": {
+    "n": 65,
+    "win_rate": 0.462,
+    "avg_win_pts": 33.17,
+    "avg_loss_pts": -25.88,
+    "expectancy_pts": 1.37,
+    "expectancy_rs_per_lot": 89.0,
+    "ci95_pts": [
+     -7.4,
+     10.41
+    ],
+    "profit_factor": 1.1,
+    "realised_rr": 1.28,
+    "max_drawdown_rs_per_lot": 18640.0,
+    "total_rs_per_lot": 5803.0,
+    "sharpe_daily_ann": 0.74,
+    "trades_per_day": 1.44
+   },
+   "holdout": {
+    "n": 8,
+    "win_rate": 0.0,
+    "avg_win_pts": 0.0,
+    "avg_loss_pts": -21.38,
+    "expectancy_pts": -21.38,
+    "expectancy_rs_per_lot": -1390.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 7387.0,
+    "total_rs_per_lot": -11118.0,
+    "sharpe_daily_ann": -16.76,
+    "trades_per_day": 1.33
+   },
+   "validated": false,
+   "holdout_sides": {
+    "CE": 4,
+    "PE": 4
+   }
+  },
+  "T120": {
+   "threshold_ev_pts": 10.5,
+   "oos_pred_corr": {
+    "CE": -0.007,
+    "PE": -0.09
+   },
+   "baseline_all_slots": {
+    "n": 9826,
+    "win_rate": 0.398,
+    "avg_win_pts": 30.61,
+    "avg_loss_pts": -26.68,
+    "expectancy_pts": -3.86,
+    "expectancy_rs_per_lot": -251.0,
+    "ci95_pts": [
+     -4.59,
+     -3.11
+    ],
+    "profit_factor": 0.76,
+    "realised_rr": 1.15,
+    "max_drawdown_rs_per_lot": 2529096.0,
+    "total_rs_per_lot": -2465864.0,
+    "sharpe_daily_ann": -12.1,
+    "trades_per_day": 41.99
+   },
+   "selection": {
+    "n": 152,
+    "win_rate": 0.382,
+    "avg_win_pts": 51.65,
+    "avg_loss_pts": -31.45,
+    "expectancy_pts": 0.26,
+    "expectancy_rs_per_lot": 17.0,
+    "ci95_pts": [
+     -8.16,
+     9.74
+    ],
+    "profit_factor": 1.01,
+    "realised_rr": 1.64,
+    "max_drawdown_rs_per_lot": 31063.0,
+    "total_rs_per_lot": 2553.0,
+    "sharpe_daily_ann": 0.09,
+    "trades_per_day": 1.65
+   },
+   "holdout": {
+    "n": 86,
+    "win_rate": 0.419,
+    "avg_win_pts": 21.07,
+    "avg_loss_pts": -24.19,
+    "expectancy_pts": -5.24,
+    "expectancy_rs_per_lot": -341.0,
+    "ci95_pts": [
+     -11.71,
+     1.14
+    ],
+    "profit_factor": 0.63,
+    "realised_rr": 0.87,
+    "max_drawdown_rs_per_lot": 30948.0,
+    "total_rs_per_lot": -29318.0,
+    "sharpe_daily_ann": -3.26,
+    "trades_per_day": 1.72
+   },
+   "validated": false,
+   "holdout_sides": {
+    "PE": 67,
+    "CE": 19
+   }
+  },
+  "EOD": {
+   "threshold_ev_pts": -0.5,
+   "oos_pred_corr": {
+    "CE": 0.019,
+    "PE": -0.111
+   },
+   "baseline_all_slots": {
+    "n": 9826,
+    "win_rate": 0.393,
+    "avg_win_pts": 44.86,
+    "avg_loss_pts": -34.67,
+    "expectancy_pts": -3.45,
+    "expectancy_rs_per_lot": -224.0,
+    "ci95_pts": [
+     -4.5,
+     -2.36
+    ],
+    "profit_factor": 0.84,
+    "realised_rr": 1.29,
+    "max_drawdown_rs_per_lot": 2699422.0,
+    "total_rs_per_lot": -2200667.0,
+    "sharpe_daily_ann": -3.44,
+    "trades_per_day": 41.99
+   },
+   "selection": {
+    "n": 137,
+    "win_rate": 0.46,
+    "avg_win_pts": 60.3,
+    "avg_loss_pts": -49.53,
+    "expectancy_pts": 0.98,
+    "expectancy_rs_per_lot": 64.0,
+    "ci95_pts": [
+     -9.97,
+     13.11
+    ],
+    "profit_factor": 1.04,
+    "realised_rr": 1.22,
+    "max_drawdown_rs_per_lot": 58631.0,
+    "total_rs_per_lot": 8702.0,
+    "sharpe_daily_ann": 0.21,
+    "trades_per_day": 1.0
+   },
+   "holdout": {
+    "n": 88,
+    "win_rate": 0.364,
+    "avg_win_pts": 37.8,
+    "avg_loss_pts": -37.77,
+    "expectancy_pts": -10.29,
+    "expectancy_rs_per_lot": -669.0,
+    "ci95_pts": [
+     -19.28,
+     -0.26
+    ],
+    "profit_factor": 0.57,
+    "realised_rr": 1.0,
+    "max_drawdown_rs_per_lot": 56994.0,
+    "total_rs_per_lot": -58864.0,
+    "sharpe_daily_ann": -3.52,
+    "trades_per_day": 1.0
+   },
+   "validated": false,
+   "holdout_sides": {
+    "PE": 71,
+    "CE": 17
+   }
+  }
+ },
+ "validated_variant": null
+}

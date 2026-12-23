@@ -1,0 +1,163 @@
+{
+ "files": {
+  "orders": 300000,
+  "trades": 300000,
+  "order_record_len": 112,
+  "trade_record_len": 124,
+  "layout": "FULL"
+ },
+ "coverage": {
+  "instrument_counts": {
+   "FUTSTK": 128280,
+   "OPTSTK": 171720
+  },
+  "contracts_in_orders": 2210,
+  "contracts_in_trades": 1361,
+  "nifty_index_option_orders": 0,
+  "underlyings": [
+   "151NSETEST",
+   "HAL",
+   "HAVELLS",
+   "HCLTECH",
+   "HDFCAMC",
+   "HDFCBANK",
+   "HDFCLIFE",
+   "HEROMOTOCO",
+   "HINDALCO",
+   "HINDCOPPER",
+   "HINDPETRO",
+   "HINDUNILVR",
+   "KOTAKBANK",
+   "OBEROIRLTY",
+   "OFSS",
+   "ONGC",
+   "SAIL",
+   "SBICARD",
+   "SBILIFE",
+   "SBIN",
+   "SHREECEM",
+   "SHRIRAMFIN",
+   "SIEMENS",
+   "SRF",
+   "SUNPHARMA",
+   "SUNTV",
+   "SYNGENE",
+   "ZEEL",
+   "ZYDUSLIFE"
+  ]
+ },
+ "time": {
+  "first_ist": "2024-04-10T03:00:26.200272+05:30",
+  "last_ist": "2024-04-10T10:31:50.835175+05:30",
+  "orders_sorted_by_time": true,
+  "trades_sorted_by_time": true,
+  "resolution_us": 15.2587890625,
+  "distinct_jiffies_share_orders": 0.52648,
+  "inside_market_hours_share": 0.999
+ },
+ "activity": {
+  "entry": 98997,
+  "modify": 141493,
+  "cancel": 59510
+ },
+ "flags": {
+  "mkt": {
+   "N": 299952,
+   "Y": 48
+  },
+  "onstop": {
+   "N": 299754,
+   "Y": 246
+  },
+  "ioc": {
+   "N": 264989,
+   "Y": 35011
+  },
+  "algo": {
+   "0": 285774,
+   "1": 14226
+  },
+  "client": {
+   "3": 41451,
+   "2": 230455,
+   "1": 28094
+  }
+ },
+ "field_violations": {
+  "order_rec_ind": 0,
+  "order_segment": 0,
+  "order_bs": 0,
+  "order_activity": 0,
+  "order_instrument": 0,
+  "order_opt_type": 0,
+  "order_qty_nonpositive": 0,
+  "order_price_negative": 0,
+  "trade_rec_ind": 0,
+  "trade_segment": 0,
+  "trade_price_nonpositive": 0,
+  "trade_qty_nonpositive": 0,
+  "trade_same_order_both_sides": 0,
+  "order_flag_mkt": 0,
+  "order_flag_onstop": 0,
+  "order_flag_ioc": 0,
+  "order_flag_algo": 0,
+  "order_flag_client": 0,
+  "trade_flag_balgo": 0,
+  "trade_flag_salgo": 0,
+  "trade_flag_bcli": 0,
+  "trade_flag_scli": 0
+ },
+ "linkage": {
+  "trade_buy_order_in_order_file": 0.01014,
+  "trade_sell_order_in_order_file": 0.0131
+ },
+ "order_number_increases_with_entry_time": 0.9261788355085054,
+ "spread_orders": {
+  "*": 276039,
+  "S": 1460,
+  "3": 11031,
+  "2": 11470
+ },
+ "overlap_window_ist": [
+  "2024-04-10T09:15:00.018951+05:30",
+  "2024-04-10T09:15:12.524109+05:30"
+ ],
+ "linkage_in_overlap_window": {
+  "trades": 1384,
+  "buy_order_known": 1.0,
+  "sell_order_known": 1.0,
+  "both_known": 1.0
+ },
+ "replay": {
+  "events": {
+   "spread_order_events_skipped": 23961,
+   "entry": 86271,
+   "trade": 1499,
+   "modify": 141433,
+   "cancel": 48252,
+   "trade_order_missing": 137,
+   "entry_duplicate": 53,
+   "cancel_unknown_order": 30,
+   "overfill": 1
+  },
+  "aggressor": {
+   "SELL": 794,
+   "BUY": 553,
+   "TIE": 15
+  },
+  "aggressor_vs_order_number": {
+   "order_number_rule_agrees": 1339,
+   "order_number_rule_disagrees": 8
+  },
+  "trade_minus_aggressor_event_s": {
+   "p50": 0.0,
+   "p95": 0.0,
+   "share_same_jiffy": 1.0
+  },
+  "book_crossed_after_events": {
+   "checked": 224627,
+   "checked_in_contracts_with_linked_trades": 109520
+  },
+  "live_orders_at_end": 35662
+ }
+}

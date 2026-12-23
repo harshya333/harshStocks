@@ -1,0 +1,218 @@
+{
+  "protocol": "docs/SCALP_RESEARCH.md Part AJ (5c85fd2)",
+  "generated_at": "2026-12-09T15:46:57",
+  "rule": {
+    "window_s": 2700,
+    "point_s": 60,
+    "er_min": 0.4,
+    "net_min_pts": 40.0,
+    "calls_from_s": 2700,
+    "calls_to_s": 20700,
+    "spacing_s": 300
+  },
+  "days_read": 132,
+  "first_day": "2026-05-14",
+  "last_day": "2026-11-23",
+  "counted_days": 132,
+  "skipped": {},
+  "verdict": "FAIL",
+  "checks": {
+    "trades_at_least_60": true,
+    "mean_net_above_0": false,
+    "edge_0.5pct_point_above_0": false,
+    "edge_above_0_in_both_halves": true
+  },
+  "sessions": 132,
+  "decision_rows": 475332,
+  "calls": 546,
+  "trades": 507,
+  "calls_without_nets": 39,
+  "primary": {
+    "trades": 507,
+    "mean_net": -0.7426,
+    "mean_edge": 0.5445,
+    "edge_low_q": 0.005,
+    "edge_low": -0.4565,
+    "halves": {
+      "sessions": [
+        [
+          "2026-05-14",
+          "2026-08-17"
+        ],
+        [
+          "2026-08-18",
+          "2026-11-23"
+        ]
+      ],
+      "mean_edge": [
+        0.6281,
+        0.4773
+      ]
+    },
+    "net": {
+      "n": 507,
+      "mean_net": -0.7426,
+      "ci95": [
+        -1.8299,
+        0.2368
+      ]
+    },
+    "edge": {
+      "n": 507,
+      "mean_net": 0.5445,
+      "ci95": [
+        -0.2603,
+        1.2604
+      ]
+    }
+  },
+  "accuracy_clean_called": {
+    "n": 44,
+    "accuracy": 0.75,
+    "ci95": [
+      0.6458,
+      0.85
+    ]
+  },
+  "up_vs_down": {
+    "UP": {
+      "n": 20,
+      "accuracy": 0.75,
+      "ci95": [
+        0.5714,
+        0.9048
+      ]
+    },
+    "DOWN": {
+      "n": 24,
+      "accuracy": 0.75,
+      "ci95": [
+        0.6315,
+        0.8696
+      ]
+    },
+    "UP_trades": 240,
+    "DOWN_trades": 267
+  },
+  "same_calls": {
+    "TREND_DAY": {
+      "net": {
+        "n": 507,
+        "mean_net": -0.7426,
+        "ci95": [
+          -1.8299,
+          0.2368
+        ]
+      }
+    },
+    "FADE": {
+      "net": {
+        "n": 507,
+        "mean_net": -1.8317,
+        "ci95": [
+          -2.3883,
+          -1.1697
+        ]
+      },
+      "accuracy": {
+        "n": 44,
+        "accuracy": 0.25,
+        "ci95": [
+          0.15,
+          0.3542
+        ]
+      }
+    },
+    "RANDOM": {
+      "net": {
+        "n": 507,
+        "mean_net": -1.2872,
+        "ci95": [
+          -1.6487,
+          -0.9214
+        ]
+      }
+    },
+    "PERFECT": {
+      "net": {
+        "n": 507,
+        "mean_net": 4.9169,
+        "ci95": [
+          4.1835,
+          5.7334
+        ]
+      }
+    }
+  },
+  "state_on_share_of_rows": 0.0297,
+  "days_with_a_call": 113,
+  "calls_per_day_max": 23,
+  "by_month": {
+    "2026-05": {
+      "trades": 24,
+      "mean_net": -3.3548,
+      "mean_edge": -0.7844
+    },
+    "2026-06": {
+      "trades": 92,
+      "mean_net": -1.1363,
+      "mean_edge": 0.4632
+    },
+    "2026-07": {
+      "trades": 76,
+      "mean_net": 0.1082,
+      "mean_edge": 0.9508
+    },
+    "2026-08": {
+      "trades": 70,
+      "mean_net": 0.2847,
+      "mean_edge": 1.2316
+    },
+    "2026-09": {
+      "trades": 91,
+      "mean_net": 0.4791,
+      "mean_edge": 1.565
+    },
+    "2026-10": {
+      "trades": 90,
+      "mean_net": -1.815,
+      "mean_edge": -0.3964
+    },
+    "2026-11": {
+      "trades": 64,
+      "mean_net": -1.5603,
+      "mean_edge": -0.2018
+    }
+  },
+  "by_bucket": {
+    "09:20-09:45": {
+      "trades": 0,
+      "mean_edge": null
+    },
+    "09:45-11:30": {
+      "trades": 128,
+      "mean_edge": -0.8012
+    },
+    "11:30-13:30": {
+      "trades": 211,
+      "mean_edge": 0.9511
+    },
+    "13:30-15:00": {
+      "trades": 168,
+      "mean_edge": 1.0592
+    }
+  },
+  "expiry_vs_other": {
+    "expiry": {
+      "trades": 0,
+      "mean_edge": null
+    },
+    "other": {
+      "trades": 507,
+      "mean_edge": 0.5445
+    }
+  },
+  "seconds": 8.4,
+  "fingerprints_unchanged": true,
+  "fingerprints_changed": []
+}

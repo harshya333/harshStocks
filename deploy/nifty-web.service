@@ -1,0 +1,18 @@
+[Unit]
+Description=NIFTY dashboard (Next.js, production build)
+After=network-online.target nifty-ml.service
+
+[Service]
+User=__USER__
+WorkingDirectory=__APP__
+EnvironmentFile=-__APP__/.env
+Environment=NODE_ENV=production
+Environment=PORT=3000
+Environment=HOSTNAME=127.0.0.1
+Environment=TZ=Asia/Kolkata
+ExecStart=__NODE__ __APP__/.next/standalone/server.js
+Restart=always
+RestartSec=15
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,94 @@
+{
+ "protocol": "SCALP_RESEARCH Part BN Stage 1",
+ "window": [
+  "2007-09-17",
+  "2024-06-28"
+ ],
+ "rows_in_file": 4720,
+ "file_first": "2007-09-17",
+ "file_last": "2026-12-14",
+ "rules": {
+  "TREND": {
+   "n": 3912,
+   "hit": 0.5214943705220061,
+   "mean_pct": 0.01853912868895066,
+   "periods": [
+    {
+     "from": "2008-07-01",
+     "to": "2011-12-31",
+     "n": 850,
+     "mean_pct": 0.0688
+    },
+    {
+     "from": "2012-01-01",
+     "to": "2015-12-31",
+     "n": 973,
+     "mean_pct": -0.024
+    },
+    {
+     "from": "2016-01-01",
+     "to": "2019-12-31",
+     "n": 978,
+     "mean_pct": -0.009
+    },
+    {
+     "from": "2020-01-01",
+     "to": "2024-06-28",
+     "n": 1111,
+     "mean_pct": 0.0415
+    }
+   ],
+   "periods_pos": 2,
+   "p_boot": 0.185,
+   "hit_min": 0.53,
+   "checks": {
+    "hit": false,
+    "mean>=0.04%": false,
+    "periods>=3of4": false,
+    "holm": false
+   },
+   "verdict": "FAIL"
+  },
+  "TOM": {
+   "n": 805,
+   "hit": 0.5522388059701493,
+   "mean_pct": 0.16287920445585904,
+   "periods": [
+    {
+     "from": "2008-07-01",
+     "to": "2011-12-31",
+     "n": 168,
+     "mean_pct": 0.3214
+    },
+    {
+     "from": "2012-01-01",
+     "to": "2015-12-31",
+     "n": 192,
+     "mean_pct": 0.1131
+    },
+    {
+     "from": "2016-01-01",
+     "to": "2019-12-31",
+     "n": 192,
+     "mean_pct": -0.0153
+    },
+    {
+     "from": "2020-01-01",
+     "to": "2024-06-28",
+     "n": 216,
+     "mean_pct": 0.28
+    }
+   ],
+   "periods_pos": 3,
+   "p_boot": 0.0,
+   "hit_min": 0.55,
+   "checks": {
+    "hit": true,
+    "mean>=0.04%": true,
+    "periods>=3of4": true,
+    "holm": true
+   },
+   "verdict": "PASS"
+  }
+ }
+}

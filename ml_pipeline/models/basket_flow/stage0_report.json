@@ -1,0 +1,1177 @@
+{
+  "sessions": [
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07"
+  ],
+  "skipped_sessions": [],
+  "rv_thr": {
+    "2026-11-27": null,
+    "2026-11-30": 1.1488,
+    "2026-12-01": 1.135,
+    "2026-12-02": 1.2314,
+    "2026-12-03": 1.1913,
+    "2026-12-04": 1.2227,
+    "2026-12-07": 1.2561
+  },
+  "decision_rows": 24728,
+  "clean_rows": 1498,
+  "clean_rows_up": 818,
+  "clean_rows_down": 680,
+  "episodes": 153,
+  "episodes_up": 71,
+  "episodes_down": 82,
+  "input_coverage_all_rows": {
+    "bflow60": 0.9999,
+    "bflow300": 0.9999,
+    "bflow900": 0.9999,
+    "coherence300": 1.0,
+    "persist900": 1.0
+  },
+  "primary": {
+    "rule": "BASKET",
+    "rows": "all clean decision rows (amendment A)",
+    "n": 1498,
+    "accuracy": 0.516,
+    "ci95": [
+      0.415,
+      0.6277
+    ],
+    "gate_low_q": 0.0125,
+    "gate_low": 0.3933,
+    "gate": {
+      "accuracy_min": 0.56,
+      "q": 0.0125,
+      "low_above": 0.5
+    },
+    "verdict": "STOP"
+  },
+  "basket_description_all_clean": {
+    "precision_up": 0.5561,
+    "recall_up": 0.5636,
+    "precision_down": 0.4664,
+    "recall_down": 0.4588,
+    "balanced_accuracy": 0.5112,
+    "false_direction_share": 0.484,
+    "no_call": 0,
+    "uncertain_margins": [
+      {
+        "margin": 0.1,
+        "coverage": 0.9172,
+        "accuracy_covered": 0.5153,
+        "n_covered": 1374
+      },
+      {
+        "margin": 0.25,
+        "coverage": 0.7777,
+        "accuracy_covered": 0.5193,
+        "n_covered": 1165
+      },
+      {
+        "margin": 0.5,
+        "coverage": 0.5614,
+        "accuracy_covered": 0.5339,
+        "n_covered": 841
+      },
+      {
+        "margin": 1.0,
+        "coverage": 0.1876,
+        "accuracy_covered": 0.4982,
+        "n_covered": 281
+      }
+    ],
+    "fit_brier": 0.2885,
+    "fit_reliability": [
+      {
+        "bin": [
+          0.0,
+          0.2
+        ],
+        "n": 32,
+        "mean_p": 0.1711,
+        "up_share": 1.0
+      },
+      {
+        "bin": [
+          0.2,
+          0.4
+        ],
+        "n": 241,
+        "mean_p": 0.3312,
+        "up_share": 0.7137
+      },
+      {
+        "bin": [
+          0.4,
+          0.6
+        ],
+        "n": 1143,
+        "mean_p": 0.4988,
+        "up_share": 0.5249
+      },
+      {
+        "bin": [
+          0.6,
+          0.8
+        ],
+        "n": 82,
+        "mean_p": 0.6462,
+        "up_share": 0.1707
+      },
+      {
+        "bin": [
+          0.8,
+          1.0
+        ],
+        "n": 0,
+        "mean_p": null,
+        "up_share": null
+      }
+    ],
+    "by_session": {
+      "2026-11-27": {
+        "n": 338,
+        "accuracy": 0.3609
+      },
+      "2026-12-01": {
+        "n": 331,
+        "accuracy": 0.6284
+      },
+      "2026-12-02": {
+        "n": 30,
+        "accuracy": 0.0333
+      },
+      "2026-12-03": {
+        "n": 183,
+        "accuracy": 0.4973
+      },
+      "2026-12-04": {
+        "n": 472,
+        "accuracy": 0.5085
+      },
+      "2026-12-07": {
+        "n": 144,
+        "accuracy": 0.7708
+      }
+    },
+    "by_bucket": {
+      "09:20-09:45": {
+        "n": 353,
+        "accuracy": 0.4023
+      },
+      "09:45-11:30": {
+        "n": 664,
+        "accuracy": 0.5075
+      },
+      "11:30-13:30": {
+        "n": 365,
+        "accuracy": 0.7151
+      },
+      "13:30-15:00": {
+        "n": 116,
+        "accuracy": 0.2845
+      }
+    },
+    "expiry_day": {
+      "n": 331,
+      "accuracy": 0.6284
+    },
+    "other_days": {
+      "n": 1167,
+      "accuracy": 0.4841
+    },
+    "rv_high": {
+      "n": 659,
+      "accuracy": 0.5008
+    },
+    "rv_not_high": {
+      "n": 839,
+      "accuracy": 0.528
+    },
+    "earliness_right_calls": {
+      "n": 773,
+      "median": 0.2539,
+      "mean": 0.2682
+    },
+    "up_share": 0.5461
+  },
+  "basket_description_first_rows": {
+    "precision_up": 0.4235,
+    "recall_up": 0.507,
+    "precision_down": 0.4853,
+    "recall_down": 0.4024,
+    "balanced_accuracy": 0.4547,
+    "false_direction_share": 0.549,
+    "no_call": 0,
+    "uncertain_margins": [
+      {
+        "margin": 0.1,
+        "coverage": 0.9412,
+        "accuracy_covered": 0.4444,
+        "n_covered": 144
+      },
+      {
+        "margin": 0.25,
+        "coverage": 0.8105,
+        "accuracy_covered": 0.4274,
+        "n_covered": 124
+      },
+      {
+        "margin": 0.5,
+        "coverage": 0.549,
+        "accuracy_covered": 0.4167,
+        "n_covered": 84
+      },
+      {
+        "margin": 1.0,
+        "coverage": 0.1438,
+        "accuracy_covered": 0.4545,
+        "n_covered": 22
+      }
+    ],
+    "fit_brier": 0.2657,
+    "fit_reliability": [
+      {
+        "bin": [
+          0.0,
+          0.2
+        ],
+        "n": 0,
+        "mean_p": null,
+        "up_share": null
+      },
+      {
+        "bin": [
+          0.2,
+          0.4
+        ],
+        "n": 29,
+        "mean_p": 0.325,
+        "up_share": 0.5517
+      },
+      {
+        "bin": [
+          0.4,
+          0.6
+        ],
+        "n": 117,
+        "mean_p": 0.5009,
+        "up_share": 0.453
+      },
+      {
+        "bin": [
+          0.6,
+          0.8
+        ],
+        "n": 7,
+        "mean_p": 0.6412,
+        "up_share": 0.2857
+      },
+      {
+        "bin": [
+          0.8,
+          1.0
+        ],
+        "n": 0,
+        "mean_p": null,
+        "up_share": null
+      }
+    ],
+    "by_session": {
+      "2026-11-27": {
+        "n": 27,
+        "accuracy": 0.4074
+      },
+      "2026-12-01": {
+        "n": 35,
+        "accuracy": 0.5714
+      },
+      "2026-12-02": {
+        "n": 8,
+        "accuracy": 0.0
+      },
+      "2026-12-03": {
+        "n": 17,
+        "accuracy": 0.3529
+      },
+      "2026-12-04": {
+        "n": 55,
+        "accuracy": 0.5273
+      },
+      "2026-12-07": {
+        "n": 11,
+        "accuracy": 0.2727
+      }
+    },
+    "by_bucket": {
+      "09:20-09:45": {
+        "n": 33,
+        "accuracy": 0.2424
+      },
+      "09:45-11:30": {
+        "n": 70,
+        "accuracy": 0.5429
+      },
+      "11:30-13:30": {
+        "n": 29,
+        "accuracy": 0.6552
+      },
+      "13:30-15:00": {
+        "n": 21,
+        "accuracy": 0.1905
+      }
+    },
+    "expiry_day": {
+      "n": 35,
+      "accuracy": 0.5714
+    },
+    "other_days": {
+      "n": 118,
+      "accuracy": 0.4153
+    },
+    "rv_high": {
+      "n": 78,
+      "accuracy": 0.4744
+    },
+    "rv_not_high": {
+      "n": 75,
+      "accuracy": 0.4267
+    },
+    "earliness_right_calls": {
+      "n": 69,
+      "median": 0.2943,
+      "mean": 0.3183
+    },
+    "up_share": 0.4641
+  },
+  "rules_by_view": {
+    "all_clean": {
+      "BASKET": {
+        "n": 1498,
+        "accuracy": 0.516,
+        "ci95": [
+          0.415,
+          0.6277
+        ]
+      },
+      "FIT": {
+        "n": 1498,
+        "accuracy": 0.4166,
+        "ci95": [
+          0.377,
+          0.4612
+        ]
+      },
+      "ALWAYS_UP": {
+        "n": 1498,
+        "accuracy": 0.5461,
+        "ci95": [
+          0.397,
+          0.657
+        ]
+      },
+      "ALWAYS_DOWN": {
+        "n": 1498,
+        "accuracy": 0.4539,
+        "ci95": [
+          0.343,
+          0.603
+        ]
+      },
+      "MOM": {
+        "n": 1498,
+        "accuracy": 0.492,
+        "ci95": [
+          0.4512,
+          0.5562
+        ]
+      },
+      "FADE": {
+        "n": 1498,
+        "accuracy": 0.5053,
+        "ci95": [
+          0.442,
+          0.5462
+        ]
+      },
+      "SIGN_bflow60": {
+        "n": 1498,
+        "accuracy": 0.514,
+        "ci95": [
+          0.4544,
+          0.6073
+        ]
+      },
+      "SIGN_bflow300": {
+        "n": 1498,
+        "accuracy": 0.5047,
+        "ci95": [
+          0.4329,
+          0.5979
+        ]
+      },
+      "SIGN_bflow900": {
+        "n": 1498,
+        "accuracy": 0.524,
+        "ci95": [
+          0.4628,
+          0.6381
+        ]
+      },
+      "SIGN_coherence300": {
+        "n": 1498,
+        "accuracy": 0.4326,
+        "ci95": [
+          0.3191,
+          0.5955
+        ]
+      },
+      "SIGN_persist900": {
+        "n": 1498,
+        "accuracy": 0.536,
+        "ci95": [
+          0.4676,
+          0.6213
+        ]
+      }
+    },
+    "first_rows": {
+      "BASKET": {
+        "n": 153,
+        "accuracy": 0.451,
+        "ci95": [
+          0.2954,
+          0.5202
+        ]
+      },
+      "FIT": {
+        "n": 153,
+        "accuracy": 0.5033,
+        "ci95": [
+          0.3896,
+          0.651
+        ]
+      },
+      "ALWAYS_UP": {
+        "n": 153,
+        "accuracy": 0.4641,
+        "ci95": [
+          0.2581,
+          0.6258
+        ]
+      },
+      "ALWAYS_DOWN": {
+        "n": 153,
+        "accuracy": 0.5359,
+        "ci95": [
+          0.3742,
+          0.7419
+        ]
+      },
+      "MOM": {
+        "n": 153,
+        "accuracy": 0.3856,
+        "ci95": [
+          0.3168,
+          0.4268
+        ]
+      },
+      "FADE": {
+        "n": 153,
+        "accuracy": 0.6144,
+        "ci95": [
+          0.5732,
+          0.6832
+        ]
+      },
+      "SIGN_bflow60": {
+        "n": 153,
+        "accuracy": 0.4248,
+        "ci95": [
+          0.3628,
+          0.4805
+        ]
+      },
+      "SIGN_bflow300": {
+        "n": 153,
+        "accuracy": 0.4575,
+        "ci95": [
+          0.2564,
+          0.5498
+        ]
+      },
+      "SIGN_bflow900": {
+        "n": 153,
+        "accuracy": 0.5033,
+        "ci95": [
+          0.4364,
+          0.539
+        ]
+      },
+      "SIGN_coherence300": {
+        "n": 153,
+        "accuracy": 0.3791,
+        "ci95": [
+          0.2875,
+          0.4676
+        ]
+      },
+      "SIGN_persist900": {
+        "n": 153,
+        "accuracy": 0.4837,
+        "ci95": [
+          0.3736,
+          0.5319
+        ]
+      }
+    },
+    "clean_rv_high": {
+      "BASKET": {
+        "n": 659,
+        "accuracy": 0.5008,
+        "ci95": [
+          0.3322,
+          0.5317
+        ]
+      },
+      "FIT": {
+        "n": 659,
+        "accuracy": 0.3748,
+        "ci95": [
+          0.2692,
+          0.4645
+        ]
+      },
+      "ALWAYS_UP": {
+        "n": 659,
+        "accuracy": 0.5842,
+        "ci95": [
+          0.3322,
+          0.6187
+        ]
+      },
+      "ALWAYS_DOWN": {
+        "n": 659,
+        "accuracy": 0.4158,
+        "ci95": [
+          0.3813,
+          0.6678
+        ]
+      },
+      "MOM": {
+        "n": 659,
+        "accuracy": 0.5311,
+        "ci95": [
+          0.3333,
+          0.5759
+        ]
+      },
+      "FADE": {
+        "n": 659,
+        "accuracy": 0.4689,
+        "ci95": [
+          0.4241,
+          0.6667
+        ]
+      },
+      "SIGN_bflow60": {
+        "n": 659,
+        "accuracy": 0.5023,
+        "ci95": [
+          0.4352,
+          0.5754
+        ]
+      },
+      "SIGN_bflow300": {
+        "n": 659,
+        "accuracy": 0.4689,
+        "ci95": [
+          0.2993,
+          0.5489
+        ]
+      },
+      "SIGN_bflow900": {
+        "n": 659,
+        "accuracy": 0.4598,
+        "ci95": [
+          0.4176,
+          0.6933
+        ]
+      },
+      "SIGN_coherence300": {
+        "n": 659,
+        "accuracy": 0.3991,
+        "ci95": [
+          0.2494,
+          0.629
+        ]
+      },
+      "SIGN_persist900": {
+        "n": 659,
+        "accuracy": 0.5008,
+        "ci95": [
+          0.4667,
+          0.519
+        ]
+      }
+    }
+  },
+  "options_view_first_rows": {
+    "BASKET": {
+      "n": 153,
+      "mean_net": 4.4744,
+      "ci95": [
+        -1.1411,
+        7.0489
+      ]
+    },
+    "PERFECT": {
+      "n": 153,
+      "mean_net": 22.5592,
+      "ci95": [
+        21.0938,
+        23.7403
+      ]
+    },
+    "ALWAYS_UP": {
+      "n": 153,
+      "mean_net": 5.3463,
+      "ci95": [
+        -1.6779,
+        10.839
+      ]
+    },
+    "ALWAYS_DOWN": {
+      "n": 153,
+      "mean_net": 6.5197,
+      "ci95": [
+        0.5821,
+        13.9589
+      ]
+    },
+    "MOM": {
+      "n": 153,
+      "mean_net": 1.9636,
+      "ci95": [
+        -0.2462,
+        3.7187
+      ]
+    },
+    "FADE": {
+      "n": 153,
+      "mean_net": 9.9024,
+      "ci95": [
+        9.0531,
+        11.4445
+      ]
+    }
+  },
+  "options_view_all_clean": {
+    "BASKET": {
+      "n": 1498,
+      "mean_net": 7.1285,
+      "ci95": [
+        3.0122,
+        12.5076
+      ]
+    },
+    "PERFECT": {
+      "n": 1498,
+      "mean_net": 23.4018,
+      "ci95": [
+        22.0634,
+        25.1948
+      ]
+    },
+    "ALWAYS_UP": {
+      "n": 1498,
+      "mean_net": 8.3875,
+      "ci95": [
+        3.125,
+        11.5712
+      ]
+    },
+    "ALWAYS_DOWN": {
+      "n": 1498,
+      "mean_net": 4.4912,
+      "ci95": [
+        0.3922,
+        9.4851
+      ]
+    },
+    "MOM": {
+      "n": 1494,
+      "mean_net": 6.116,
+      "ci95": [
+        3.6631,
+        9.9815
+      ]
+    },
+    "FADE": {
+      "n": 1494,
+      "mean_net": 6.7623,
+      "ci95": [
+        4.9308,
+        7.9483
+      ]
+    }
+  },
+  "basket_scales_by_left_out_session": {
+    "2026-11-27": {
+      "bflow60": 0.2491,
+      "bflow300": 0.1517,
+      "bflow900": 0.113,
+      "coherence300": 0.361,
+      "persist900": 0.3264
+    },
+    "2026-11-30": {
+      "bflow60": 0.2473,
+      "bflow300": 0.149,
+      "bflow900": 0.1074,
+      "coherence300": 0.359,
+      "persist900": 0.3327
+    },
+    "2026-12-01": {
+      "bflow60": 0.245,
+      "bflow300": 0.1485,
+      "bflow900": 0.1095,
+      "coherence300": 0.3555,
+      "persist900": 0.3286
+    },
+    "2026-12-02": {
+      "bflow60": 0.245,
+      "bflow300": 0.1512,
+      "bflow900": 0.1101,
+      "coherence300": 0.3505,
+      "persist900": 0.3273
+    },
+    "2026-12-03": {
+      "bflow60": 0.247,
+      "bflow300": 0.1487,
+      "bflow900": 0.1054,
+      "coherence300": 0.3616,
+      "persist900": 0.3328
+    },
+    "2026-12-04": {
+      "bflow60": 0.2468,
+      "bflow300": 0.1529,
+      "bflow900": 0.1124,
+      "coherence300": 0.3621,
+      "persist900": 0.3308
+    },
+    "2026-12-07": {
+      "bflow60": 0.2434,
+      "bflow300": 0.1473,
+      "bflow900": 0.1088,
+      "coherence300": 0.3569,
+      "persist900": 0.3272
+    }
+  },
+  "pipeline_view": {
+    "detector_rows": 3147,
+    "detector_unresolved_share": 0.7906,
+    "trades": 74,
+    "trades_clean_share": 0.2027,
+    "BASKET": {
+      "n": 74,
+      "mean_net": -0.6667,
+      "ci95": [
+        -2.9051,
+        0.4478
+      ]
+    },
+    "RANDOM": {
+      "n": 74,
+      "mean_net": -1.4367,
+      "ci95": [
+        -2.8288,
+        -0.657
+      ]
+    },
+    "MOM": {
+      "n": 70,
+      "mean_net": -0.7393,
+      "ci95": [
+        -4.9129,
+        3.3271
+      ]
+    },
+    "FADE": {
+      "n": 70,
+      "mean_net": -1.5209,
+      "ci95": [
+        -5.5502,
+        1.1382
+      ]
+    },
+    "PERFECT": {
+      "n": 74,
+      "mean_net": 7.0793,
+      "ci95": [
+        2.9016,
+        9.1689
+      ]
+    }
+  },
+  "fit_coefficients_all_sessions": {
+    "bflow60": {
+      "coef": 0.0196,
+      "scale": 0.2324
+    },
+    "bflow300": {
+      "coef": 0.2562,
+      "scale": 0.1398
+    },
+    "bflow900": {
+      "coef": 0.0908,
+      "scale": 0.0845
+    },
+    "coherence300": {
+      "coef": -0.4005,
+      "scale": 0.3579
+    },
+    "persist900": {
+      "coef": 0.0957,
+      "scale": 0.3278
+    }
+  },
+  "stocks_by_session": {
+    "2026-11-27": [
+      "BHARTIARTL-EQ",
+      "LT-EQ",
+      "TCS-EQ",
+      "HDFCBANK-EQ",
+      "INFY-EQ",
+      "ITC-EQ",
+      "RELIANCE-EQ",
+      "SBIN-EQ",
+      "ICICIBANK-EQ",
+      "AXISBANK-EQ"
+    ],
+    "2026-11-30": [
+      "BHARTIARTL-EQ",
+      "LT-EQ",
+      "TCS-EQ",
+      "HDFCBANK-EQ",
+      "INFY-EQ",
+      "ITC-EQ",
+      "RELIANCE-EQ",
+      "SBIN-EQ",
+      "ICICIBANK-EQ",
+      "AXISBANK-EQ"
+    ],
+    "2026-12-01": [
+      "BHARTIARTL-EQ",
+      "LT-EQ",
+      "TCS-EQ",
+      "HDFCBANK-EQ",
+      "INFY-EQ",
+      "ITC-EQ",
+      "RELIANCE-EQ",
+      "SBIN-EQ",
+      "ICICIBANK-EQ",
+      "AXISBANK-EQ"
+    ],
+    "2026-12-02": [
+      "BHARTIARTL-EQ",
+      "LT-EQ",
+      "TCS-EQ",
+      "HDFCBANK-EQ",
+      "INFY-EQ",
+      "ITC-EQ",
+      "RELIANCE-EQ",
+      "SBIN-EQ",
+      "ICICIBANK-EQ",
+      "AXISBANK-EQ"
+    ],
+    "2026-12-03": [
+      "BHARTIARTL-EQ",
+      "LT-EQ",
+      "TCS-EQ",
+      "HDFCBANK-EQ",
+      "INFY-EQ",
+      "ITC-EQ",
+      "RELIANCE-EQ",
+      "SBIN-EQ",
+      "ICICIBANK-EQ",
+      "AXISBANK-EQ"
+    ],
+    "2026-12-04": [
+      "BHARTIARTL-EQ",
+      "LT-EQ",
+      "TCS-EQ",
+      "HDFCBANK-EQ",
+      "INFY-EQ",
+      "ITC-EQ",
+      "RELIANCE-EQ",
+      "SBIN-EQ",
+      "ICICIBANK-EQ",
+      "AXISBANK-EQ"
+    ],
+    "2026-12-07": [
+      "BHARTIARTL-EQ",
+      "LT-EQ",
+      "TCS-EQ",
+      "HDFCBANK-EQ",
+      "INFY-EQ",
+      "ITC-EQ",
+      "RELIANCE-EQ",
+      "SBIN-EQ",
+      "ICICIBANK-EQ",
+      "AXISBANK-EQ"
+    ]
+  },
+  "unsigned_rupee_share_by_session": {
+    "2026-11-27": {
+      "BHARTIARTL-EQ": 0.1026,
+      "LT-EQ": 0.0849,
+      "TCS-EQ": 0.1004,
+      "HDFCBANK-EQ": 0.0813,
+      "INFY-EQ": 0.0785,
+      "ITC-EQ": 0.078,
+      "RELIANCE-EQ": 0.0728,
+      "SBIN-EQ": 0.0836,
+      "ICICIBANK-EQ": 0.0588,
+      "AXISBANK-EQ": 0.0608
+    },
+    "2026-11-30": {
+      "BHARTIARTL-EQ": 0.0418,
+      "LT-EQ": 0.0775,
+      "TCS-EQ": 0.0602,
+      "HDFCBANK-EQ": 0.047,
+      "INFY-EQ": 0.0451,
+      "ITC-EQ": 0.0065,
+      "RELIANCE-EQ": 0.0337,
+      "SBIN-EQ": 0.059,
+      "ICICIBANK-EQ": 0.0273,
+      "AXISBANK-EQ": 0.0472
+    },
+    "2026-12-01": {
+      "BHARTIARTL-EQ": 0.1105,
+      "LT-EQ": 0.0988,
+      "TCS-EQ": 0.103,
+      "HDFCBANK-EQ": 0.1075,
+      "INFY-EQ": 0.0478,
+      "ITC-EQ": 0.0276,
+      "RELIANCE-EQ": 0.1078,
+      "SBIN-EQ": 0.0677,
+      "ICICIBANK-EQ": 0.0879,
+      "AXISBANK-EQ": 0.0892
+    },
+    "2026-12-02": {
+      "BHARTIARTL-EQ": 0.1018,
+      "LT-EQ": 0.1485,
+      "TCS-EQ": 0.1248,
+      "HDFCBANK-EQ": 0.0645,
+      "INFY-EQ": 0.0587,
+      "ITC-EQ": 0.0255,
+      "RELIANCE-EQ": 0.0746,
+      "SBIN-EQ": 0.0571,
+      "ICICIBANK-EQ": 0.0692,
+      "AXISBANK-EQ": 0.0623
+    },
+    "2026-12-03": {
+      "BHARTIARTL-EQ": 0.1122,
+      "LT-EQ": 0.1359,
+      "TCS-EQ": 0.087,
+      "HDFCBANK-EQ": 0.0754,
+      "INFY-EQ": 0.0956,
+      "ITC-EQ": 0.0482,
+      "RELIANCE-EQ": 0.0862,
+      "SBIN-EQ": 0.0702,
+      "ICICIBANK-EQ": 0.0886,
+      "AXISBANK-EQ": 0.1063
+    },
+    "2026-12-04": {
+      "BHARTIARTL-EQ": 0.1224,
+      "LT-EQ": 0.0853,
+      "TCS-EQ": 0.128,
+      "HDFCBANK-EQ": 0.0863,
+      "INFY-EQ": 0.077,
+      "ITC-EQ": 0.0762,
+      "RELIANCE-EQ": 0.0703,
+      "SBIN-EQ": 0.094,
+      "ICICIBANK-EQ": 0.0806,
+      "AXISBANK-EQ": 0.1076
+    },
+    "2026-12-07": {
+      "BHARTIARTL-EQ": 0.0724,
+      "LT-EQ": 0.1045,
+      "TCS-EQ": 0.1177,
+      "HDFCBANK-EQ": 0.0878,
+      "INFY-EQ": 0.1038,
+      "ITC-EQ": 0.0529,
+      "RELIANCE-EQ": 0.0628,
+      "SBIN-EQ": 0.0498,
+      "ICICIBANK-EQ": 0.0626,
+      "AXISBANK-EQ": 0.0814
+    }
+  },
+  "existing_models": {
+    "source": "7 Dec 2026 audit of the old order-flow model (cached walk-forward predictions, 2/4/7 Dec): right side when exactly one side hit its target",
+    "y10": 0.47,
+    "y15": 0.479,
+    "y20": 0.506,
+    "part_y_stage0": 0.469
+  },
+  "rv_high_breakeven_accuracy": 0.587,
+  "data_path": {
+    "used_by_inputs": {
+      "EQ": [
+        "symbol",
+        "ltp",
+        "best_bid",
+        "best_ask",
+        "volume"
+      ],
+      "IDX (report only)": [
+        "ltp"
+      ],
+      "row keys": [
+        "ts",
+        "token",
+        "kind"
+      ]
+    },
+    "recorded_columns": [
+      "ts",
+      "token",
+      "kind",
+      "symbol",
+      "strike",
+      "expiry",
+      "ltp",
+      "best_bid",
+      "best_ask",
+      "bid_qty1",
+      "ask_qty1",
+      "bid_orders1",
+      "ask_orders1",
+      "bid_qty5",
+      "ask_qty5",
+      "tot_buy_qty",
+      "tot_sell_qty",
+      "volume",
+      "oi",
+      "ltq",
+      "exch_ts_ms",
+      "recv_ms",
+      "seq",
+      "bid_px2",
+      "bid_q2",
+      "bid_n2",
+      "bid_px3",
+      "bid_q3",
+      "bid_n3",
+      "bid_px4",
+      "bid_q4",
+      "bid_n4",
+      "bid_px5",
+      "bid_q5",
+      "bid_n5",
+      "ask_px2",
+      "ask_q2",
+      "ask_n2",
+      "ask_px3",
+      "ask_q3",
+      "ask_n3",
+      "ask_px4",
+      "ask_q4",
+      "ask_n4",
+      "ask_px5",
+      "ask_q5",
+      "ask_n5"
+    ],
+    "unused_here": [
+      "strike",
+      "expiry",
+      "bid_qty1",
+      "ask_qty1",
+      "bid_orders1",
+      "ask_orders1",
+      "bid_qty5",
+      "ask_qty5",
+      "tot_buy_qty",
+      "tot_sell_qty",
+      "oi",
+      "ltq",
+      "exch_ts_ms",
+      "recv_ms",
+      "seq",
+      "bid_px2",
+      "bid_q2",
+      "bid_n2",
+      "bid_px3",
+      "bid_q3",
+      "bid_n3",
+      "bid_px4",
+      "bid_q4",
+      "bid_n4",
+      "bid_px5",
+      "bid_q5",
+      "bid_n5",
+      "ask_px2",
+      "ask_q2",
+      "ask_n2",
+      "ask_px3",
+      "ask_q3",
+      "ask_n3",
+      "ask_px4",
+      "ask_q4",
+      "ask_n4",
+      "ask_px5",
+      "ask_q5",
+      "ask_n5"
+    ],
+    "kinds_dropped_on_load": "every kind other than EQ and IDX"
+  },
+  "part_ac_quoted": {
+    "source": "C:\\Users\\HarshadP\\Downloads\\Stock\\optionscorrectworking2\\ml_pipeline\\models\\direction_engine\\stage0_report.json",
+    "protocol": "docs/SCALP_RESEARCH.md Part AC (2a4107e)",
+    "primary": {
+      "n": 232,
+      "accuracy": 0.5,
+      "ci95": [
+        0.4412,
+        0.5708
+      ],
+      "verdict": "STOP"
+    },
+    "common_sessions": {
+      "2026-11-27": {
+        "n": 27,
+        "accuracy": 0.4444
+      },
+      "2026-12-01": {
+        "n": 35,
+        "accuracy": 0.5143
+      },
+      "2026-12-02": {
+        "n": 8,
+        "accuracy": 0.5
+      },
+      "2026-12-03": {
+        "n": 17,
+        "accuracy": 0.6471
+      },
+      "2026-12-04": {
+        "n": 55,
+        "accuracy": 0.4909
+      },
+      "2026-12-07": {
+        "n": 11,
+        "accuracy": 0.8182
+      }
+    },
+    "common_sessions_accuracy": 0.5294
+  },
+  "protocol": "docs/SCALP_RESEARCH.md Part AD (a11ac56) + amendment A (e507732)",
+  "generated_at": "2026-12-08T16:04:21",
+  "seconds": 18.1,
+  "fingerprints_unchanged": true,
+  "fingerprints_changed": []
+}

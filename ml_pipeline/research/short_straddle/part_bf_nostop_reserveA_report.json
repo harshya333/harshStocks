@@ -1,0 +1,74 @@
+{
+  "protocol": "docs/SCALP_RESEARCH.md owner recheck 14 Dec (31eaa0e)",
+  "days_read": 56,
+  "first": "2026-09-01",
+  "last": "2026-11-23",
+  "skipped": [],
+  "primary": {
+    "days": 56,
+    "mean_net_unit": -13.160980914971983,
+    "mean_net_lot": -855.4637594731792,
+    "boot_low": -29.078404524519087,
+    "alpha": 0.025,
+    "months": {
+      "2026-09": {
+        "days": 21,
+        "mean_net_unit": -0.9416391092505701
+      },
+      "2026-10": {
+        "days": 20,
+        "mean_net_unit": -15.327408558417696
+      },
+      "2026-11": {
+        "days": 15,
+        "mean_net_unit": -27.37948925172101
+      }
+    },
+    "months_positive": 0,
+    "win_days_share": 0.5714285714285714,
+    "share_days_a_leg_stopped": 0.0,
+    "share_days_both_stopped": 0.0,
+    "worst_day_lot": -15658.709901607994,
+    "best_day_lot": 4354.595050057998,
+    "max_drawdown_lot": 51885.506202983015,
+    "longest_losing_days": 4,
+    "mean_credit_unit": 299.0883928571429
+  },
+  "wide_spread": {
+    "days": 56,
+    "mean_net_unit": -13.760539914971995,
+    "mean_net_lot": -894.4350944731796,
+    "boot_low": -29.67796352451909,
+    "alpha": 0.025,
+    "months": {
+      "2026-09": {
+        "days": 21,
+        "mean_net_unit": -1.5411981092505598
+      },
+      "2026-10": {
+        "days": 20,
+        "mean_net_unit": -15.926967558417719
+      },
+      "2026-11": {
+        "days": 15,
+        "mean_net_unit": -27.979048251721036
+      }
+    },
+    "months_positive": 0,
+    "win_days_share": 0.5535714285714286,
+    "share_days_a_leg_stopped": 0.0,
+    "share_days_both_stopped": 0.0,
+    "worst_day_lot": -15697.681236607992,
+    "best_day_lot": 4315.623715057996,
+    "max_drawdown_lot": 53756.13028298305,
+    "longest_losing_days": 4,
+    "mean_credit_unit": 298.78839285714287
+  },
+  "checks": {
+    "mean_above_0": false,
+    "bootstrap_2.5pct_above_0": false,
+    "months_positive_at_least_2_of_3": false,
+    "mean_above_0_wide_spread": false
+  },
+  "verdict": "FAIL"
+}

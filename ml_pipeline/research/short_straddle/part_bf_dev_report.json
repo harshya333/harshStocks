@@ -1,0 +1,155 @@
+{
+  "protocol": "docs/SCALP_RESEARCH.md Part BF (07b6df9)",
+  "stage": "dev",
+  "generated_at": "2026-12-14T15:54:12",
+  "days_read": 76,
+  "first": "2026-05-14",
+  "last": "2026-08-31",
+  "skipped": [
+    {
+      "day": "2026-08-24",
+      "why": "strike 24350 missing"
+    }
+  ],
+  "variants": {
+    "SL25": {
+      "primary": {
+        "days": 75,
+        "mean_net_unit": -2.2745,
+        "mean_net_lot": -147.8399,
+        "boot_low": -12.6727,
+        "alpha": 0.0125,
+        "months": {
+          "2026-05": {
+            "days": 11,
+            "mean_net_unit": -2.6467
+          },
+          "2026-06": {
+            "days": 21,
+            "mean_net_unit": 3.6368
+          },
+          "2026-07": {
+            "days": 23,
+            "mean_net_unit": -1.5984
+          },
+          "2026-08": {
+            "days": 20,
+            "mean_net_unit": -9.0541
+          }
+        },
+        "months_positive": 1,
+        "win_days_share": 0.56,
+        "share_days_a_leg_stopped": 0.84,
+        "share_days_both_stopped": 0.1733,
+        "worst_day_lot": -6742.7411,
+        "best_day_lot": 4343.0447,
+        "max_drawdown_lot": 20959.7939,
+        "longest_losing_days": 4,
+        "mean_credit_unit": 275.282
+      },
+      "wide_spread": {
+        "mean_net_unit": -2.748
+      },
+      "expiry_days": null,
+      "other_days": -2.2745,
+      "checks": {
+        "mean_above_0": false,
+        "bootstrap_low_above_0": false,
+        "months_positive_at_least_3": false,
+        "mean_above_0_at_wide_spread": false
+      },
+      "dev_pass": false
+    },
+    "SL50": {
+      "primary": {
+        "days": 75,
+        "mean_net_unit": 0.2927,
+        "mean_net_lot": 19.0242,
+        "boot_low": -9.4845,
+        "alpha": 0.0125,
+        "months": {
+          "2026-05": {
+            "days": 11,
+            "mean_net_unit": 15.716
+          },
+          "2026-06": {
+            "days": 21,
+            "mean_net_unit": -1.4154
+          },
+          "2026-07": {
+            "days": 23,
+            "mean_net_unit": 1.9684
+          },
+          "2026-08": {
+            "days": 20,
+            "mean_net_unit": -8.3238
+          }
+        },
+        "months_positive": 2,
+        "win_days_share": 0.6533,
+        "share_days_a_leg_stopped": 0.4533,
+        "share_days_both_stopped": 0.0267,
+        "worst_day_lot": -9181.8959,
+        "best_day_lot": 3091.0801,
+        "max_drawdown_lot": 16511.5638,
+        "longest_losing_days": 4,
+        "mean_credit_unit": 275.282
+      },
+      "wide_spread": {
+        "mean_net_unit": -0.2128
+      },
+      "expiry_days": null,
+      "other_days": 0.2927,
+      "checks": {
+        "mean_above_0": true,
+        "bootstrap_low_above_0": false,
+        "months_positive_at_least_3": false,
+        "mean_above_0_at_wide_spread": false
+      },
+      "dev_pass": false
+    },
+    "NO_STOP": {
+      "primary": {
+        "days": 75,
+        "mean_net_unit": 5.1662,
+        "mean_net_lot": 335.8017,
+        "boot_low": -5.7313,
+        "alpha": 0.0125,
+        "months": {
+          "2026-05": {
+            "days": 11,
+            "mean_net_unit": 6.2755
+          },
+          "2026-06": {
+            "days": 21,
+            "mean_net_unit": 7.0193
+          },
+          "2026-07": {
+            "days": 23,
+            "mean_net_unit": 2.2621
+          },
+          "2026-08": {
+            "days": 20,
+            "mean_net_unit": 5.95
+          }
+        },
+        "months_positive": 4,
+        "win_days_share": 0.7333,
+        "share_days_a_leg_stopped": 0.0,
+        "share_days_both_stopped": 0.0,
+        "worst_day_lot": -11831.9301,
+        "best_day_lot": 3281.8571,
+        "max_drawdown_lot": 14510.7021,
+        "longest_losing_days": 4,
+        "mean_credit_unit": 275.282
+      },
+      "wide_spread": {
+        "mean_net_unit": 4.5666
+      },
+      "expiry_days": null,
+      "other_days": 5.1662
+    }
+  },
+  "chosen": null,
+  "verdict": "NO_GO"
+}

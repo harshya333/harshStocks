@@ -1,0 +1,1027 @@
+{
+ "generated_at": "2026-11-25T10:36:15",
+ "preregistration": "docs/SCALP_RESEARCH.md Part A",
+ "real_days": [
+  "2026-11-17",
+  "2026-11-23"
+ ],
+ "n_real_days": 5,
+ "days_without_contract_data": [
+  "2026-10-09",
+  "2026-10-12",
+  "2026-10-13",
+  "2026-10-14",
+  "2026-10-15",
+  "2026-10-16",
+  "2026-10-19",
+  "2026-10-21",
+  "2026-10-22",
+  "2026-10-23",
+  "2026-10-26",
+  "2026-10-27",
+  "2026-10-28",
+  "2026-10-29",
+  "2026-10-30",
+  "2026-11-02",
+  "2026-11-03",
+  "2026-11-04",
+  "2026-11-05",
+  "2026-11-06",
+  "2026-11-09",
+  "2026-11-11",
+  "2026-11-12",
+  "2026-11-13",
+  "2026-11-16"
+ ],
+ "hypotheses": {
+  "H1": {
+   "title": "Opening-range breakout",
+   "hold": 15,
+   "window": [
+    "09:30",
+    "11:00"
+   ],
+   "max_day": 1,
+   "real": {
+    "n": 5,
+    "win_pct": 40.0,
+    "exp_pts": -5.92,
+    "rs_per_lot": -384,
+    "pf": 0.3,
+    "median_pts": -1.27,
+    "total_rs_lot": -1922,
+    "maxdd_rs_lot": 2763,
+    "H1_exp": -3.53,
+    "H1_n": 2,
+    "H2_exp": -7.5,
+    "H2_n": 3
+   },
+   "real_pessimistic_hs1": {
+    "n": 5,
+    "win_pct": 40.0,
+    "exp_pts": -6.91,
+    "rs_per_lot": -449,
+    "pf": 0.24,
+    "median_pts": -2.27,
+    "total_rs_lot": -2247,
+    "maxdd_rs_lot": 2958,
+    "H1_exp": -4.53,
+    "H1_n": 2,
+    "H2_exp": -8.5,
+    "H2_n": 3
+   },
+   "perm_p_side": 0.7226,
+   "stops_hit_pct": 20.0,
+   "no_stop_exp_pts": -11.43,
+   "hold_sensitivity_exp_pts (info only)": {
+    "5min": -7.83,
+    "10min": -3.11,
+    "15min": -5.92,
+    "20min": -11.78,
+    "30min": -9.88
+   },
+   "model_250d": {
+    "n": 237,
+    "win_pct": 43.5,
+    "exp_pts": -2.92,
+    "rs_per_lot": -190,
+    "pf": 0.62,
+    "median_pts": -3.0,
+    "total_rs_lot": -44987,
+    "maxdd_rs_lot": 49675,
+    "H1_exp": -3.71,
+    "H1_n": 118,
+    "H2_exp": -2.14,
+    "H2_n": 119,
+    "days": 250,
+    "perm_p": 0.853
+   },
+   "verdict": {
+    "checks": {
+     "exp>0 (hs 0.5)": false,
+     "exp>=0 (hs 1.0)": false,
+     "PF>=1.2": false,
+     "both halves >0": false,
+     "beats random p<0.01": false,
+     "n>=50 real + model n>=200, PF>=1.2": false
+    },
+    "pass": false
+   },
+   "trades": [
+    {
+     "day": "2026-11-17",
+     "time": "09:45",
+     "side": "CE",
+     "K": 25350.0,
+     "in": 210.05,
+     "out": 210.9,
+     "why": "time",
+     "net": -1.27
+    },
+    {
+     "day": "2026-11-18",
+     "time": "09:39",
+     "side": "PE",
+     "K": 25250.0,
+     "in": 173.8,
+     "out": 170.05,
+     "why": "time",
+     "net": -5.79
+    },
+    {
+     "day": "2026-11-19",
+     "time": "09:32",
+     "side": "PE",
+     "K": 25100.0,
+     "in": 148.15,
+     "out": 114.65,
+     "why": "stop",
+     "net": -35.45
+    },
+    {
+     "day": "2026-11-20",
+     "time": "09:45",
+     "side": "CE",
+     "K": 25500.0,
+     "in": 124.4,
+     "out": 135.95,
+     "why": "time",
+     "net": 9.58
+    },
+    {
+     "day": "2026-11-23",
+     "time": "09:32",
+     "side": "PE",
+     "K": 25650.0,
+     "in": 271.1,
+     "out": 276.7,
+     "why": "time",
+     "net": 3.36
+    }
+   ]
+  },
+  "H2": {
+   "title": "Momentum burst (with move)",
+   "hold": 10,
+   "window": [
+    "09:30",
+    "14:45"
+   ],
+   "max_day": 4,
+   "real": {
+    "n": 20,
+    "win_pct": 60.0,
+    "exp_pts": -0.07,
+    "rs_per_lot": -4,
+    "pf": 0.98,
+    "median_pts": 1.71,
+    "total_rs_lot": -86,
+    "maxdd_rs_lot": 1815,
+    "H1_exp": -0.91,
+    "H1_n": 8,
+    "H2_exp": 0.5,
+    "H2_n": 12
+   },
+   "real_pessimistic_hs1": {
+    "n": 20,
+    "win_pct": 50.0,
+    "exp_pts": -1.07,
+    "rs_per_lot": -69,
+    "pf": 0.75,
+    "median_pts": 0.71,
+    "total_rs_lot": -1385,
+    "maxdd_rs_lot": 2452,
+    "H1_exp": -1.91,
+    "H1_n": 8,
+    "H2_exp": -0.5,
+    "H2_n": 12
+   },
+   "perm_p_side": 0.3078,
+   "stops_hit_pct": 0.0,
+   "no_stop_exp_pts": -0.07,
+   "hold_sensitivity_exp_pts (info only)": {
+    "5min": -7.1,
+    "10min": -0.07,
+    "15min": 1.19,
+    "20min": -4.18,
+    "30min": 2.11
+   },
+   "model_250d": {
+    "n": 994,
+    "win_pct": 38.9,
+    "exp_pts": -2.25,
+    "rs_per_lot": -146,
+    "pf": 0.59,
+    "median_pts": -2.6,
+    "total_rs_lot": -145323,
+    "maxdd_rs_lot": 146935,
+    "H1_exp": -2.41,
+    "H1_n": 499,
+    "H2_exp": -2.08,
+    "H2_n": 495,
+    "days": 250,
+    "perm_p": 0.6054
+   },
+   "verdict": {
+    "checks": {
+     "exp>0 (hs 0.5)": false,
+     "exp>=0 (hs 1.0)": false,
+     "PF>=1.2": false,
+     "both halves >0": false,
+     "beats random p<0.01": false,
+     "n>=50 real + model n>=200, PF>=1.2": false
+    },
+    "pass": false
+   },
+   "trades": [
+    {
+     "day": "2026-11-17",
+     "time": "09:45",
+     "side": "CE",
+     "K": 25350.0,
+     "in": 210.05,
+     "out": 216.6,
+     "why": "time",
+     "net": 4.42
+    },
+    {
+     "day": "2026-11-17",
+     "time": "10:18",
+     "side": "CE",
+     "K": 25400.0,
+     "in": 212.75,
+     "out": 210.85,
+     "why": "time",
+     "net": -4.02
+    },
+    {
+     "day": "2026-11-17",
+     "time": "11:09",
+     "side": "CE",
+     "K": 25450.0,
+     "in": 192.85,
+     "out": 205.05,
+     "why": "time",
+     "net": 10.1
+    },
+    {
+     "day": "2026-11-17",
+     "time": "11:45",
+     "side": "CE",
+     "K": 25450.0,
+     "in": 209.95,
+     "out": 222.0,
+     "why": "time",
+     "net": 9.92
+    },
+    {
+     "day": "2026-11-18",
+     "time": "09:41",
+     "side": "PE",
+     "K": 25250.0,
+     "in": 182.3,
+     "out": 184.55,
+     "why": "time",
+     "net": 0.18
+    },
+    {
+     "day": "2026-11-18",
+     "time": "11:20",
+     "side": "CE",
+     "K": 25300.0,
+     "in": 168.15,
+     "out": 157.0,
+     "why": "time",
+     "net": -13.17
+    },
+    {
+     "day": "2026-11-18",
+     "time": "11:45",
+     "side": "PE",
+     "K": 25250.0,
+     "in": 173.6,
+     "out": 182.7,
+     "why": "time",
+     "net": 7.04
+    },
+    {
+     "day": "2026-11-18",
+     "time": "12:16",
+     "side": "CE",
+     "K": 25250.0,
+     "in": 183.9,
+     "out": 164.15,
+     "why": "time",
+     "net": -21.79
+    },
+    {
+     "day": "2026-11-19",
+     "time": "09:51",
+     "side": "CE",
+     "K": 25300.0,
+     "in": 131.85,
+     "out": 145.35,
+     "why": "time",
+     "net": 11.51
+    },
+    {
+     "day": "2026-11-19",
+     "time": "11:47",
+     "side": "CE",
+     "K": 25350.0,
+     "in": 148.55,
+     "out": 155.9,
+     "why": "time",
+     "net": 5.34
+    },
+    {
+     "day": "2026-11-19",
+     "time": "12:13",
+     "side": "CE",
+     "K": 25350.0,
+     "in": 151.35,
+     "out": 148.55,
+     "why": "time",
+     "net": -4.8
+    },
+    {
+     "day": "2026-11-19",
+     "time": "13:04",
+     "side": "PE",
+     "K": 25350.0,
+     "in": 124.35,
+     "out": 122.75,
+     "why": "time",
+     "net": -3.55
+    },
+    {
+     "day": "2026-11-20",
+     "time": "09:45",
+     "side": "CE",
+     "K": 25500.0,
+     "in": 124.4,
+     "out": 133.5,
+     "why": "time",
+     "net": 7.13
+    },
+    {
+     "day": "2026-11-20",
+     "time": "10:37",
+     "side": "CE",
+     "K": 25550.0,
+     "in": 112.5,
+     "out": 121.65,
+     "why": "time",
+     "net": 7.2
+    },
+    {
+     "day": "2026-11-20",
+     "time": "11:31",
+     "side": "CE",
+     "K": 25550.0,
+     "in": 113.45,
+     "out": 118.55,
+     "why": "time",
+     "net": 3.16
+    },
+    {
+     "day": "2026-11-20",
+     "time": "11:56",
+     "side": "CE",
+     "K": 25600.0,
+     "in": 119.1,
+     "out": 128.7,
+     "why": "time",
+     "net": 7.64
+    },
+    {
+     "day": "2026-11-23",
+     "time": "09:33",
+     "side": "PE",
+     "K": 25600.0,
+     "in": 247.35,
+     "out": 240.55,
+     "why": "time",
+     "net": -8.98
+    },
+    {
+     "day": "2026-11-23",
+     "time": "10:00",
+     "side": "PE",
+     "K": 25600.0,
+     "in": 263.3,
+     "out": 262.0,
+     "why": "time",
+     "net": -3.51
+    },
+    {
+     "day": "2026-11-23",
+     "time": "10:51",
+     "side": "PE",
+     "K": 25550.0,
+     "in": 268.3,
+     "out": 270.8,
+     "why": "time",
+     "net": 0.27
+    },
+    {
+     "day": "2026-11-23",
+     "time": "11:16",
+     "side": "CE",
+     "K": 25650.0,
+     "in": 264.0,
+     "out": 250.8,
+     "why": "time",
+     "net": -15.4
+    }
+   ]
+  },
+  "H3": {
+   "title": "Burst fade (against move)",
+   "hold": 10,
+   "window": [
+    "09:30",
+    "14:45"
+   ],
+   "max_day": 4,
+   "real": {
+    "n": 20,
+    "win_pct": 35.0,
+    "exp_pts": -2.58,
+    "rs_per_lot": -168,
+    "pf": 0.66,
+    "median_pts": -6.4,
+    "total_rs_lot": -3356,
+    "maxdd_rs_lot": 6034,
+    "H1_exp": -2.11,
+    "H1_n": 8,
+    "H2_exp": -2.9,
+    "H2_n": 12
+   },
+   "real_pessimistic_hs1": {
+    "n": 20,
+    "win_pct": 35.0,
+    "exp_pts": -3.58,
+    "rs_per_lot": -233,
+    "pf": 0.57,
+    "median_pts": -7.4,
+    "total_rs_lot": -4655,
+    "maxdd_rs_lot": 7014,
+    "H1_exp": -3.11,
+    "H1_n": 8,
+    "H2_exp": -3.9,
+    "H2_n": 12
+   },
+   "perm_p_side": 0.684,
+   "stops_hit_pct": 5.0,
+   "no_stop_exp_pts": -2.67,
+   "hold_sensitivity_exp_pts (info only)": {
+    "5min": 0.62,
+    "10min": -2.58,
+    "15min": -5.35,
+    "20min": 1.52,
+    "30min": -5.09
+   },
+   "model_250d": {
+    "n": 999,
+    "win_pct": 38.5,
+    "exp_pts": -2.09,
+    "rs_per_lot": -136,
+    "pf": 0.63,
+    "median_pts": -2.45,
+    "total_rs_lot": -135938,
+    "maxdd_rs_lot": 137495,
+    "H1_exp": -2.02,
+    "H1_n": 499,
+    "H2_exp": -2.16,
+    "H2_n": 500,
+    "days": 250,
+    "perm_p": 0.488
+   },
+   "verdict": {
+    "checks": {
+     "exp>0 (hs 0.5)": false,
+     "exp>=0 (hs 1.0)": false,
+     "PF>=1.2": false,
+     "both halves >0": false,
+     "beats random p<0.01": false,
+     "n>=50 real + model n>=200, PF>=1.2": false
+    },
+    "pass": false
+   },
+   "trades": [
+    {
+     "day": "2026-11-17",
+     "time": "09:39",
+     "side": "PE",
+     "K": 25350.0,
+     "in": 178.55,
+     "out": 160.0,
+     "why": "time",
+     "net": -20.58
+    },
+    {
+     "day": "2026-11-17",
+     "time": "10:09",
+     "side": "CE",
+     "K": 25350.0,
+     "in": 210.65,
+     "out": 234.3,
+     "why": "time",
+     "net": 21.5
+    },
+    {
+     "day": "2026-11-17",
+     "time": "11:09",
+     "side": "PE",
+     "K": 25450.0,
+     "in": 176.55,
+     "out": 167.25,
+     "why": "time",
+     "net": -11.34
+    },
+    {
+     "day": "2026-11-17",
+     "time": "11:45",
+     "side": "PE",
+     "K": 25450.0,
+     "in": 164.0,
+     "out": 155.55,
+     "why": "time",
+     "net": -10.47
+    },
+    {
+     "day": "2026-11-18",
+     "time": "09:41",
+     "side": "CE",
+     "K": 25250.0,
+     "in": 174.1,
+     "out": 170.65,
+     "why": "time",
+     "net": -5.49
+    },
+    {
+     "day": "2026-11-18",
+     "time": "10:15",
+     "side": "CE",
+     "K": 25250.0,
+     "in": 183.3,
+     "out": 180.85,
+     "why": "time",
+     "net": -4.51
+    },
+    {
+     "day": "2026-11-18",
+     "time": "10:47",
+     "side": "PE",
+     "K": 25250.0,
+     "in": 172.1,
+     "out": 180.4,
+     "why": "time",
+     "net": 6.24
+    },
+    {
+     "day": "2026-11-18",
+     "time": "11:20",
+     "side": "PE",
+     "K": 25300.0,
+     "in": 176.85,
+     "out": 186.7,
+     "why": "time",
+     "net": 7.78
+    },
+    {
+     "day": "2026-11-19",
+     "time": "09:35",
+     "side": "PE",
+     "K": 25150.0,
+     "in": 145.25,
+     "out": 113.7,
+     "why": "stop",
+     "net": -33.5
+    },
+    {
+     "day": "2026-11-19",
+     "time": "10:00",
+     "side": "PE",
+     "K": 25300.0,
+     "in": 152.65,
+     "out": 159.35,
+     "why": "time",
+     "net": 4.68
+    },
+    {
+     "day": "2026-11-19",
+     "time": "11:08",
+     "side": "CE",
+     "K": 25300.0,
+     "in": 146.75,
+     "out": 157.8,
+     "why": "time",
+     "net": 9.04
+    },
+    {
+     "day": "2026-11-19",
+     "time": "11:47",
+     "side": "PE",
+     "K": 25350.0,
+     "in": 129.4,
+     "out": 124.05,
+     "why": "time",
+     "net": -7.31
+    },
+    {
+     "day": "2026-11-20",
+     "time": "09:45",
+     "side": "PE",
+     "K": 25500.0,
+     "in": 146.0,
+     "out": 131.6,
+     "why": "time",
+     "net": -16.38
+    },
+    {
+     "day": "2026-11-20",
+     "time": "10:37",
+     "side": "PE",
+     "K": 25550.0,
+     "in": 140.3,
+     "out": 129.85,
+     "why": "time",
+     "net": -12.42
+    },
+    {
+     "day": "2026-11-20",
+     "time": "11:31",
+     "side": "PE",
+     "K": 25550.0,
+     "in": 130.4,
+     "out": 121.35,
+     "why": "time",
+     "net": -11.01
+    },
+    {
+     "day": "2026-11-20",
+     "time": "11:56",
+     "side": "PE",
+     "K": 25600.0,
+     "in": 120.85,
+     "out": 114.65,
+     "why": "time",
+     "net": -8.14
+    },
+    {
+     "day": "2026-11-23",
+     "time": "09:33",
+     "side": "CE",
+     "K": 25600.0,
+     "in": 291.15,
+     "out": 327.3,
+     "why": "time",
+     "net": 33.83
+    },
+    {
+     "day": "2026-11-23",
+     "time": "10:00",
+     "side": "CE",
+     "K": 25600.0,
+     "in": 281.5,
+     "out": 275.95,
+     "why": "time",
+     "net": -7.79
+    },
+    {
+     "day": "2026-11-23",
+     "time": "10:51",
+     "side": "CE",
+     "K": 25550.0,
+     "in": 261.1,
+     "out": 259.7,
+     "why": "time",
+     "net": -3.61
+    },
+    {
+     "day": "2026-11-23",
+     "time": "11:16",
+     "side": "PE",
+     "K": 25650.0,
+     "in": 267.45,
+     "out": 287.55,
+     "why": "time",
+     "net": 17.85
+    }
+   ]
+  },
+  "H4": {
+   "title": "Option volume surge",
+   "hold": 10,
+   "window": [
+    "09:30",
+    "14:45"
+   ],
+   "max_day": 4,
+   "real": {
+    "n": 19,
+    "win_pct": 47.4,
+    "exp_pts": -1.09,
+    "rs_per_lot": -71,
+    "pf": 0.8,
+    "median_pts": -1.44,
+    "total_rs_lot": -1347,
+    "maxdd_rs_lot": 4365,
+    "H1_exp": 2.51,
+    "H1_n": 8,
+    "H2_exp": -3.71,
+    "H2_n": 11
+   },
+   "real_pessimistic_hs1": {
+    "n": 19,
+    "win_pct": 42.1,
+    "exp_pts": -2.09,
+    "rs_per_lot": -136,
+    "pf": 0.65,
+    "median_pts": -2.44,
+    "total_rs_lot": -2582,
+    "maxdd_rs_lot": 4885,
+    "H1_exp": 1.51,
+    "H1_n": 8,
+    "H2_exp": -4.71,
+    "H2_n": 11
+   },
+   "perm_p_side": 0.3772,
+   "stops_hit_pct": 0.0,
+   "no_stop_exp_pts": -1.09,
+   "hold_sensitivity_exp_pts (info only)": {
+    "5min": -5.72,
+    "10min": -1.09,
+    "15min": -1.26,
+    "20min": -3.0,
+    "30min": -2.41
+   },
+   "model_250d": null,
+   "verdict": {
+    "checks": {
+     "exp>0 (hs 0.5)": false,
+     "exp>=0 (hs 1.0)": false,
+     "PF>=1.2": false,
+     "both halves >0": false,
+     "beats random p<0.01": false,
+     "n>=50 real + model n>=200, PF>=1.2": false
+    },
+    "pass": false
+   },
+   "trades": [
+    {
+     "day": "2026-11-17",
+     "time": "10:17",
+     "side": "CE",
+     "K": 25400.0,
+     "in": 205.45,
+     "out": 212.2,
+     "why": "time",
+     "net": 4.63
+    },
+    {
+     "day": "2026-11-17",
+     "time": "11:18",
+     "side": "CE",
+     "K": 25450.0,
+     "in": 207.35,
+     "out": 201.4,
+     "why": "time",
+     "net": -8.05
+    },
+    {
+     "day": "2026-11-17",
+     "time": "11:55",
+     "side": "CE",
+     "K": 25450.0,
+     "in": 222.0,
+     "out": 222.7,
+     "why": "time",
+     "net": -1.44
+    },
+    {
+     "day": "2026-11-17",
+     "time": "12:36",
+     "side": "PE",
+     "K": 25450.0,
+     "in": 160.8,
+     "out": 164.5,
+     "why": "time",
+     "net": 1.67
+    },
+    {
+     "day": "2026-11-18",
+     "time": "09:47",
+     "side": "CE",
+     "K": 25250.0,
+     "in": 171.3,
+     "out": 205.05,
+     "why": "time",
+     "net": 31.66
+    },
+    {
+     "day": "2026-11-18",
+     "time": "11:20",
+     "side": "CE",
+     "K": 25300.0,
+     "in": 168.15,
+     "out": 157.0,
+     "why": "time",
+     "net": -13.17
+    },
+    {
+     "day": "2026-11-18",
+     "time": "11:55",
+     "side": "PE",
+     "K": 25250.0,
+     "in": 182.7,
+     "out": 177.5,
+     "why": "time",
+     "net": -7.26
+    },
+    {
+     "day": "2026-11-18",
+     "time": "13:51",
+     "side": "CE",
+     "K": 25200.0,
+     "in": 172.45,
+     "out": 186.55,
+     "why": "time",
+     "net": 12.03
+    },
+    {
+     "day": "2026-11-19",
+     "time": "10:00",
+     "side": "CE",
+     "K": 25300.0,
+     "in": 145.0,
+     "out": 133.2,
+     "why": "time",
+     "net": -13.78
+    },
+    {
+     "day": "2026-11-19",
+     "time": "10:53",
+     "side": "CE",
+     "K": 25300.0,
+     "in": 166.2,
+     "out": 155.8,
+     "why": "time",
+     "net": -12.42
+    },
+    {
+     "day": "2026-11-19",
+     "time": "11:31",
+     "side": "CE",
+     "K": 25350.0,
+     "in": 145.5,
+     "out": 138.65,
+     "why": "time",
+     "net": -8.84
+    },
+    {
+     "day": "2026-11-19",
+     "time": "13:42",
+     "side": "CE",
+     "K": 25400.0,
+     "in": 145.55,
+     "out": 140.25,
+     "why": "time",
+     "net": -7.29
+    },
+    {
+     "day": "2026-11-20",
+     "time": "10:48",
+     "side": "CE",
+     "K": 25550.0,
+     "in": 126.7,
+     "out": 112.2,
+     "why": "time",
+     "net": -16.44
+    },
+    {
+     "day": "2026-11-20",
+     "time": "11:56",
+     "side": "CE",
+     "K": 25600.0,
+     "in": 119.1,
+     "out": 128.7,
+     "why": "time",
+     "net": 7.64
+    },
+    {
+     "day": "2026-11-20",
+     "time": "12:23",
+     "side": "CE",
+     "K": 25700.0,
+     "in": 118.25,
+     "out": 130.05,
+     "why": "time",
+     "net": 9.84
+    },
+    {
+     "day": "2026-11-20",
+     "time": "14:08",
+     "side": "CE",
+     "K": 25750.0,
+     "in": 128.35,
+     "out": 132.95,
+     "why": "time",
+     "net": 2.63
+    },
+    {
+     "day": "2026-11-23",
+     "time": "09:36",
+     "side": "CE",
+     "K": 25650.0,
+     "in": 279.65,
+     "out": 294.9,
+     "why": "time",
+     "net": 12.98
+    },
+    {
+     "day": "2026-11-23",
+     "time": "10:51",
+     "side": "PE",
+     "K": 25550.0,
+     "in": 268.3,
+     "out": 270.8,
+     "why": "time",
+     "net": 0.27
+    },
+    {
+     "day": "2026-11-23",
+     "time": "11:16",
+     "side": "CE",
+     "K": 25650.0,
+     "in": 264.0,
+     "out": 250.8,
+     "why": "time",
+     "net": -15.4
+    }
+   ]
+  },
+  "H5": {
+   "title": "Opening long straddle 09:20-09:50",
+   "hold": 30,
+   "window": [
+    "09:20",
+    "09:20"
+   ],
+   "max_day": 1,
+   "real": {
+    "n": 5,
+    "win_pct": 20.0,
+    "exp_pts": 3.18,
+    "rs_per_lot": 207,
+    "pf": 1.38,
+    "median_pts": -1.5,
+    "total_rs_lot": 1033,
+    "maxdd_rs_lot": 2706,
+    "H1_exp": -11.56,
+    "H1_n": 2,
+    "H2_exp": 13.01,
+    "H2_n": 3
+   },
+   "real_pessimistic_hs1": {
+    "n": 5,
+    "win_pct": 20.0,
+    "exp_pts": 1.18,
+    "rs_per_lot": 77,
+    "pf": 1.12,
+    "median_pts": -3.5,
+    "total_rs_lot": 383,
+    "maxdd_rs_lot": 3226,
+    "H1_exp": -13.56,
+    "H1_n": 2,
+    "H2_exp": 11.01,
+    "H2_n": 3
+   },
+   "perm_p_time": 0.0233,
+   "random_time_straddle_exp_pts": -4.4,
+   "verdict": {
+    "checks": {
+     "exp>0 (hs 0.5)": true,
+     "exp>=0 (hs 1.0)": true,
+     "PF>=1.2": true,
+     "both halves >0": false,
+     "beats random p<0.01": false,
+     "n>=50 real + model n>=200, PF>=1.2": false
+    },
+    "pass": false
+   },
+   "note": "per straddle (CE + PE), points per unit"
+  }
+ },
+ "random_baseline": {
+  "exp_pts_mean": -1.98,
+  "exp_pts_5_95": [
+   -7.47,
+   3.02
+  ],
+  "note": "random minute 09:30-14:45, random side, 10-min hold, -20% stop, half-spread 0.5"
+ },
+ "passed": []
+}

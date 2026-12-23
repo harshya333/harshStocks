@@ -1,0 +1,186 @@
+{
+ "fitted_at": "2026-11-24T13:43:06",
+ "cost_index_pts": 5.0,
+ "edges": {
+  "EARLY_UP->CE": {
+   "H1": {
+    "n": 134,
+    "win": 0.343,
+    "avg": -5.64,
+    "pf": 0.48
+   },
+   "H2": {
+    "n": 139,
+    "win": 0.309,
+    "avg": -8.96,
+    "pf": 0.4
+   },
+   "validated_edge": false
+  },
+  "CONFIRMED_UP->CE": {
+   "H1": {
+    "n": 49,
+    "win": 0.347,
+    "avg": -3.35,
+    "pf": 0.65
+   },
+   "H2": {
+    "n": 50,
+    "win": 0.32,
+    "avg": -7.55,
+    "pf": 0.47
+   },
+   "validated_edge": false
+  },
+  "FALSE_BREAK_UP->PE": {
+   "H1": {
+    "n": 691,
+    "win": 0.356,
+    "avg": -4.99,
+    "pf": 0.56
+   },
+   "H2": {
+    "n": 663,
+    "win": 0.403,
+    "avg": -3.61,
+    "pf": 0.7
+   },
+   "validated_edge": false
+  },
+  "EXHAUSTION_UP->PE": {
+   "H1": {
+    "n": 307,
+    "win": 0.401,
+    "avg": -2.57,
+    "pf": 0.77
+   },
+   "H2": {
+    "n": 375,
+    "win": 0.379,
+    "avg": -5.13,
+    "pf": 0.65
+   },
+   "validated_edge": false
+  },
+  "REVERSAL_DN->PE": {
+   "H1": {
+    "n": 95,
+    "win": 0.368,
+    "avg": -4.22,
+    "pf": 0.64
+   },
+   "H2": {
+    "n": 107,
+    "win": 0.383,
+    "avg": -3.92,
+    "pf": 0.74
+   },
+   "validated_edge": false
+  },
+  "EARLY_DN->PE": {
+   "H1": {
+    "n": 111,
+    "win": 0.432,
+    "avg": -2.54,
+    "pf": 0.74
+   },
+   "H2": {
+    "n": 140,
+    "win": 0.371,
+    "avg": -6.28,
+    "pf": 0.52
+   },
+   "validated_edge": false
+  },
+  "CONFIRMED_DN->PE": {
+   "H1": {
+    "n": 38,
+    "win": 0.474,
+    "avg": -1.53,
+    "pf": 0.83
+   },
+   "H2": {
+    "n": 50,
+    "win": 0.4,
+    "avg": -5.38,
+    "pf": 0.55
+   },
+   "validated_edge": false
+  },
+  "FALSE_BREAK_DN->CE": {
+   "H1": {
+    "n": 725,
+    "win": 0.389,
+    "avg": -3.95,
+    "pf": 0.64
+   },
+   "H2": {
+    "n": 716,
+    "win": 0.31,
+    "avg": -7.05,
+    "pf": 0.5
+   },
+   "validated_edge": false
+  },
+  "EXHAUSTION_DN->CE": {
+   "H1": {
+    "n": 282,
+    "win": 0.387,
+    "avg": -4.1,
+    "pf": 0.67
+   },
+   "H2": {
+    "n": 409,
+    "win": 0.311,
+    "avg": -8.07,
+    "pf": 0.52
+   },
+   "validated_edge": false
+  },
+  "REVERSAL_UP->CE": {
+   "H1": {
+    "n": 96,
+    "win": 0.24,
+    "avg": -10.11,
+    "pf": 0.33
+   },
+   "H2": {
+    "n": 120,
+    "win": 0.292,
+    "avg": -10.45,
+    "pf": 0.42
+   },
+   "validated_edge": false
+  },
+  "ALL_BARS->CE": {
+   "H1": {
+    "n": 11909,
+    "win": 0.362,
+    "avg": -5.19,
+    "pf": 0.55
+   },
+   "H2": {
+    "n": 11900,
+    "win": 0.348,
+    "avg": -5.84,
+    "pf": 0.58
+   },
+   "validated_edge": false
+  },
+  "ALL_BARS->PE": {
+   "H1": {
+    "n": 11909,
+    "win": 0.37,
+    "avg": -4.93,
+    "pf": 0.57
+   },
+   "H2": {
+    "n": 11900,
+    "win": 0.403,
+    "avg": -3.79,
+    "pf": 0.7
+   },
+   "validated_edge": false
+  }
+ }
+}

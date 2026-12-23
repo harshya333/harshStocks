@@ -1,0 +1,155 @@
+{
+ "generated_at": "2026-11-25T13:24:12",
+ "protocol": "docs/SCALP_RESEARCH.md Part N",
+ "days": 250,
+ "first_day": "2025-11-17",
+ "last_day": "2026-11-23",
+ "rows": 79000,
+ "unconditional": {
+  "Z10": {
+   "target_pct": 0.6,
+   "net_pts": -3.452,
+   "net_pts_pess": -4.451
+  },
+  "Z15": {
+   "target_pct": 0.6,
+   "net_pts": -3.672,
+   "net_pts_pess": -4.669
+  },
+  "Z20": {
+   "target_pct": 0.3,
+   "net_pts": -3.664,
+   "net_pts_pess": -4.661
+  }
+ },
+ "candidates": {
+  "Z10": {
+   "test_days": 130,
+   "first": "2026-05-15",
+   "last": "2026-11-23",
+   "spearman": 0.1438,
+   "spearman_ci_low": 0.0989,
+   "pred_max": -0.965,
+   "pred_p99": -2.169,
+   "trades": {
+    "n": 0
+   },
+   "real_price_check": {
+    "n": 0
+   },
+   "checks": {
+    ">= 200 trades": false,
+    "expectancy > 0 (base)": false,
+    "expectancy >= 0 (pessimistic)": false,
+    "PF >= 1.2": false,
+    "both halves > 0": false,
+    "98.5% day-bootstrap low of expectancy > 0": false,
+    "Spearman > 0 and CI low > 0": true,
+    "real-price expectancy > 0 (if >= 30 real trades)": true
+   },
+   "pass": false,
+   "diag_net_by_pred_decile": [
+    -3.864,
+    -3.591,
+    -3.573,
+    -3.583,
+    -3.496,
+    -3.441,
+    -3.377,
+    -3.339,
+    -3.17,
+    -2.883
+   ]
+  },
+  "Z15": {
+   "test_days": 130,
+   "first": "2026-05-15",
+   "last": "2026-11-23",
+   "spearman": 0.1571,
+   "spearman_ci_low": 0.1131,
+   "pred_max": 0.466,
+   "pred_p99": -1.823,
+   "trades": {
+    "n": 0
+   },
+   "real_price_check": {
+    "n": 0
+   },
+   "checks": {
+    ">= 200 trades": false,
+    "expectancy > 0 (base)": false,
+    "expectancy >= 0 (pessimistic)": false,
+    "PF >= 1.2": false,
+    "both halves > 0": false,
+    "98.5% day-bootstrap low of expectancy > 0": false,
+    "Spearman > 0 and CI low > 0": true,
+    "real-price expectancy > 0 (if >= 30 real trades)": true
+   },
+   "pass": false,
+   "diag_net_by_pred_decile": [
+    -4.191,
+    -3.939,
+    -3.869,
+    -3.815,
+    -3.685,
+    -3.694,
+    -3.582,
+    -3.521,
+    -3.287,
+    -2.976
+   ]
+  },
+  "Z20": {
+   "test_days": 130,
+   "first": "2026-05-15",
+   "last": "2026-11-23",
+   "spearman": 0.1614,
+   "spearman_ci_low": 0.115,
+   "pred_max": 1.012,
+   "pred_p99": -1.793,
+   "trades": {
+    "n": 1,
+    "days_traded": 1,
+    "exp_pts": 8.966,
+    "exp_pts_pessimistic": 7.966,
+    "rs_per_lot_pair": 583,
+    "pf": null,
+    "target_pct": 0.0,
+    "H1_exp": null,
+    "H2_exp": 8.966,
+    "exp_boot_low_98_5": 8.966
+   },
+   "real_price_check": {
+    "n": 1,
+    "days": 1,
+    "exp_real": -3.551,
+    "exp_model_same_trades": 8.966
+   },
+   "checks": {
+    ">= 200 trades": false,
+    "expectancy > 0 (base)": true,
+    "expectancy >= 0 (pessimistic)": true,
+    "PF >= 1.2": false,
+    "both halves > 0": false,
+    "98.5% day-bootstrap low of expectancy > 0": true,
+    "Spearman > 0 and CI low > 0": true,
+    "real-price expectancy > 0 (if >= 30 real trades)": true
+   },
+   "pass": false,
+   "diag_net_by_pred_decile": [
+    -4.257,
+    -3.87,
+    -3.81,
+    -3.806,
+    -3.703,
+    -3.697,
+    -3.596,
+    -3.495,
+    -3.274,
+    -2.982
+   ]
+  }
+ },
+ "status": "FAIL",
+ "chosen": null
+}

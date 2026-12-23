@@ -1,0 +1,5763 @@
+{
+ "generated": "2026-11-25T00:45:15",
+ "session_theta_share": 0.75,
+ "half_spread_pts": 0.5,
+ "lot": 65,
+ "days": [
+  "2025-06-02",
+  "2026-11-23"
+ ],
+ "h2_start": "2026-02-24",
+ "v12": {
+  "thresholds": [
+   0.55,
+   0.55
+  ],
+  "oos_start": "2025-12-04",
+  "holdout_start": "2026-07-08"
+ },
+ "results": {
+  "ORACLE_CE|ATM|nearest": {
+   "ALL": {
+    "n": 7091,
+    "win_rate": 1.0,
+    "avg_win_pts": 12.18,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 12.18,
+    "expectancy_rs_per_lot": 792.0,
+    "ci95_pts": [
+     12.04,
+     12.32
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 5613124.0,
+    "sharpe_daily_ann": 28.85,
+    "trades_per_day": 19.27
+   },
+   "H1": {
+    "n": 3681,
+    "win_rate": 1.0,
+    "avg_win_pts": 10.74,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 10.74,
+    "expectancy_rs_per_lot": 698.0,
+    "ci95_pts": [
+     10.59,
+     10.9
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 2568739.0,
+    "sharpe_daily_ann": 32.6,
+    "trades_per_day": 20.01
+   },
+   "H2": {
+    "n": 3410,
+    "win_rate": 1.0,
+    "avg_win_pts": 13.74,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 13.74,
+    "expectancy_rs_per_lot": 893.0,
+    "ci95_pts": [
+     13.53,
+     13.94
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 3044386.0,
+    "sharpe_daily_ann": 27.43,
+    "trades_per_day": 18.53
+   },
+   "index_proxy_expectancy_pts": 11.15,
+   "avg_premium_paid": 115.9
+  },
+  "ORACLE_CE|ATM|skip0": {
+   "ALL": {
+    "n": 7091,
+    "win_rate": 1.0,
+    "avg_win_pts": 12.29,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 12.29,
+    "expectancy_rs_per_lot": 799.0,
+    "ci95_pts": [
+     12.17,
+     12.41
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 5666204.0,
+    "sharpe_daily_ann": 28.95,
+    "trades_per_day": 19.27
+   },
+   "H1": {
+    "n": 3681,
+    "win_rate": 1.0,
+    "avg_win_pts": 10.83,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 10.83,
+    "expectancy_rs_per_lot": 704.0,
+    "ci95_pts": [
+     10.68,
+     10.99
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 2592309.0,
+    "sharpe_daily_ann": 32.89,
+    "trades_per_day": 20.01
+   },
+   "H2": {
+    "n": 3410,
+    "win_rate": 1.0,
+    "avg_win_pts": 13.87,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 13.87,
+    "expectancy_rs_per_lot": 901.0,
+    "ci95_pts": [
+     13.68,
+     14.08
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 3073894.0,
+    "sharpe_daily_ann": 27.46,
+    "trades_per_day": 18.53
+   },
+   "index_proxy_expectancy_pts": 11.15,
+   "avg_premium_paid": 146.4
+  },
+  "ORACLE_CE|ITM1|nearest": {
+   "ALL": {
+    "n": 7091,
+    "win_rate": 1.0,
+    "avg_win_pts": 14.54,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 14.54,
+    "expectancy_rs_per_lot": 945.0,
+    "ci95_pts": [
+     14.4,
+     14.69
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 6701267.0,
+    "sharpe_daily_ann": 29.61,
+    "trades_per_day": 19.27
+   },
+   "H1": {
+    "n": 3681,
+    "win_rate": 1.0,
+    "avg_win_pts": 13.06,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 13.06,
+    "expectancy_rs_per_lot": 849.0,
+    "ci95_pts": [
+     12.89,
+     13.24
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 3125610.0,
+    "sharpe_daily_ann": 33.08,
+    "trades_per_day": 20.01
+   },
+   "H2": {
+    "n": 3410,
+    "win_rate": 1.0,
+    "avg_win_pts": 16.13,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 16.13,
+    "expectancy_rs_per_lot": 1049.0,
+    "ci95_pts": [
+     15.92,
+     16.36
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 3575657.0,
+    "sharpe_daily_ann": 27.96,
+    "trades_per_day": 18.53
+   },
+   "index_proxy_expectancy_pts": 11.15,
+   "avg_premium_paid": 143.9
+  },
+  "ORACLE_CE|ITM1|skip0": {
+   "ALL": {
+    "n": 7091,
+    "win_rate": 1.0,
+    "avg_win_pts": 13.9,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 13.9,
+    "expectancy_rs_per_lot": 904.0,
+    "ci95_pts": [
+     13.77,
+     14.05
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 6409015.0,
+    "sharpe_daily_ann": 30.07,
+    "trades_per_day": 19.27
+   },
+   "H1": {
+    "n": 3681,
+    "win_rate": 1.0,
+    "avg_win_pts": 12.43,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 12.43,
+    "expectancy_rs_per_lot": 808.0,
+    "ci95_pts": [
+     12.26,
+     12.59
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 2973915.0,
+    "sharpe_daily_ann": 34.0,
+    "trades_per_day": 20.01
+   },
+   "H2": {
+    "n": 3410,
+    "win_rate": 1.0,
+    "avg_win_pts": 15.5,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 15.5,
+    "expectancy_rs_per_lot": 1007.0,
+    "ci95_pts": [
+     15.3,
+     15.7
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 3435100.0,
+    "sharpe_daily_ann": 28.34,
+    "trades_per_day": 18.53
+   },
+   "index_proxy_expectancy_pts": 11.15,
+   "avg_premium_paid": 174.0
+  },
+  "ORACLE_CE|OTM1|nearest": {
+   "ALL": {
+    "n": 7091,
+    "win_rate": 0.997,
+    "avg_win_pts": 9.82,
+    "avg_loss_pts": -0.76,
+    "expectancy_pts": 9.79,
+    "expectancy_rs_per_lot": 636.0,
+    "ci95_pts": [
+     9.68,
+     9.91
+    ],
+    "profit_factor": 4362.74,
+    "realised_rr": 12.96,
+    "max_drawdown_rs_per_lot": 278.0,
+    "total_rs_per_lot": 4512815.0,
+    "sharpe_daily_ann": 26.27,
+    "trades_per_day": 19.27
+   },
+   "H1": {
+    "n": 3681,
+    "win_rate": 0.997,
+    "avg_win_pts": 8.4,
+    "avg_loss_pts": -0.61,
+    "expectancy_pts": 8.37,
+    "expectancy_rs_per_lot": 544.0,
+    "ci95_pts": [
+     8.24,
+     8.51
+    ],
+    "profit_factor": 4244.62,
+    "realised_rr": 13.88,
+    "max_drawdown_rs_per_lot": 195.0,
+    "total_rs_per_lot": 2002814.0,
+    "sharpe_daily_ann": 29.14,
+    "trades_per_day": 20.01
+   },
+   "H2": {
+    "n": 3410,
+    "win_rate": 0.997,
+    "avg_win_pts": 11.36,
+    "avg_loss_pts": -0.96,
+    "expectancy_pts": 11.32,
+    "expectancy_rs_per_lot": 736.0,
+    "ci95_pts": [
+     11.13,
+     11.51
+    ],
+    "profit_factor": 4461.81,
+    "realised_rr": 11.81,
+    "max_drawdown_rs_per_lot": 278.0,
+    "total_rs_per_lot": 2510001.0,
+    "sharpe_daily_ann": 25.67,
+    "trades_per_day": 18.53
+   },
+   "index_proxy_expectancy_pts": 11.15,
+   "avg_premium_paid": 92.3
+  },
+  "ORACLE_CE|OTM1|skip0": {
+   "ALL": {
+    "n": 7091,
+    "win_rate": 1.0,
+    "avg_win_pts": 10.67,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 10.67,
+    "expectancy_rs_per_lot": 693.0,
+    "ci95_pts": [
+     10.55,
+     10.79
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 4915978.0,
+    "sharpe_daily_ann": 27.38,
+    "trades_per_day": 19.27
+   },
+   "H1": {
+    "n": 3681,
+    "win_rate": 1.0,
+    "avg_win_pts": 9.22,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 9.22,
+    "expectancy_rs_per_lot": 599.0,
+    "ci95_pts": [
+     9.08,
+     9.35
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 2205955.0,
+    "sharpe_daily_ann": 31.17,
+    "trades_per_day": 20.01
+   },
+   "H2": {
+    "n": 3410,
+    "win_rate": 1.0,
+    "avg_win_pts": 12.23,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 12.23,
+    "expectancy_rs_per_lot": 795.0,
+    "ci95_pts": [
+     12.06,
+     12.43
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 2710023.0,
+    "sharpe_daily_ann": 26.26,
+    "trades_per_day": 18.53
+   },
+   "index_proxy_expectancy_pts": 11.15,
+   "avg_premium_paid": 121.5
+  },
+  "ORACLE_PE|ATM|nearest": {
+   "ALL": {
+    "n": 7867,
+    "win_rate": 1.0,
+    "avg_win_pts": 10.99,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 10.99,
+    "expectancy_rs_per_lot": 714.0,
+    "ci95_pts": [
+     10.86,
+     11.11
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 5618868.0,
+    "sharpe_daily_ann": 29.22,
+    "trades_per_day": 21.38
+   },
+   "H1": {
+    "n": 3843,
+    "win_rate": 1.0,
+    "avg_win_pts": 9.76,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 9.76,
+    "expectancy_rs_per_lot": 634.0,
+    "ci95_pts": [
+     9.63,
+     9.91
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 2437476.0,
+    "sharpe_daily_ann": 31.37,
+    "trades_per_day": 20.89
+   },
+   "H2": {
+    "n": 4024,
+    "win_rate": 1.0,
+    "avg_win_pts": 12.16,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 12.16,
+    "expectancy_rs_per_lot": 791.0,
+    "ci95_pts": [
+     11.99,
+     12.34
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 3181392.0,
+    "sharpe_daily_ann": 29.8,
+    "trades_per_day": 21.87
+   },
+   "index_proxy_expectancy_pts": 10.9,
+   "avg_premium_paid": 100.4
+  },
+  "ORACLE_PE|ATM|skip0": {
+   "ALL": {
+    "n": 7867,
+    "win_rate": 1.0,
+    "avg_win_pts": 10.73,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 10.73,
+    "expectancy_rs_per_lot": 697.0,
+    "ci95_pts": [
+     10.62,
+     10.84
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 5486868.0,
+    "sharpe_daily_ann": 29.65,
+    "trades_per_day": 21.38
+   },
+   "H1": {
+    "n": 3843,
+    "win_rate": 1.0,
+    "avg_win_pts": 9.46,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 9.46,
+    "expectancy_rs_per_lot": 615.0,
+    "ci95_pts": [
+     9.34,
+     9.6
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 2363971.0,
+    "sharpe_daily_ann": 31.99,
+    "trades_per_day": 20.89
+   },
+   "H2": {
+    "n": 4024,
+    "win_rate": 1.0,
+    "avg_win_pts": 11.94,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 11.94,
+    "expectancy_rs_per_lot": 776.0,
+    "ci95_pts": [
+     11.77,
+     12.1
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 3122896.0,
+    "sharpe_daily_ann": 30.39,
+    "trades_per_day": 21.87
+   },
+   "index_proxy_expectancy_pts": 10.9,
+   "avg_premium_paid": 125.8
+  },
+  "ORACLE_PE|ITM1|nearest": {
+   "ALL": {
+    "n": 7867,
+    "win_rate": 1.0,
+    "avg_win_pts": 13.38,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 13.38,
+    "expectancy_rs_per_lot": 870.0,
+    "ci95_pts": [
+     13.25,
+     13.51
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 6844165.0,
+    "sharpe_daily_ann": 29.82,
+    "trades_per_day": 21.38
+   },
+   "H1": {
+    "n": 3843,
+    "win_rate": 1.0,
+    "avg_win_pts": 12.14,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 12.14,
+    "expectancy_rs_per_lot": 789.0,
+    "ci95_pts": [
+     11.97,
+     12.31
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 3033434.0,
+    "sharpe_daily_ann": 31.29,
+    "trades_per_day": 20.89
+   },
+   "H2": {
+    "n": 4024,
+    "win_rate": 1.0,
+    "avg_win_pts": 14.57,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 14.57,
+    "expectancy_rs_per_lot": 947.0,
+    "ci95_pts": [
+     14.39,
+     14.77
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 3810731.0,
+    "sharpe_daily_ann": 30.32,
+    "trades_per_day": 21.87
+   },
+   "index_proxy_expectancy_pts": 10.9,
+   "avg_premium_paid": 127.0
+  },
+  "ORACLE_PE|ITM1|skip0": {
+   "ALL": {
+    "n": 7867,
+    "win_rate": 1.0,
+    "avg_win_pts": 12.33,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 12.33,
+    "expectancy_rs_per_lot": 801.0,
+    "ci95_pts": [
+     12.21,
+     12.44
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 6303911.0,
+    "sharpe_daily_ann": 30.95,
+    "trades_per_day": 21.38
+   },
+   "H1": {
+    "n": 3843,
+    "win_rate": 1.0,
+    "avg_win_pts": 11.08,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 11.08,
+    "expectancy_rs_per_lot": 720.0,
+    "ci95_pts": [
+     10.94,
+     11.23
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 2766647.0,
+    "sharpe_daily_ann": 33.01,
+    "trades_per_day": 20.89
+   },
+   "H2": {
+    "n": 4024,
+    "win_rate": 1.0,
+    "avg_win_pts": 13.52,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 13.52,
+    "expectancy_rs_per_lot": 879.0,
+    "ci95_pts": [
+     13.33,
+     13.69
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 3537264.0,
+    "sharpe_daily_ann": 31.53,
+    "trades_per_day": 21.87
+   },
+   "index_proxy_expectancy_pts": 10.9,
+   "avg_premium_paid": 151.4
+  },
+  "ORACLE_PE|OTM1|nearest": {
+   "ALL": {
+    "n": 7867,
+    "win_rate": 0.995,
+    "avg_win_pts": 8.65,
+    "avg_loss_pts": -0.66,
+    "expectancy_pts": 8.6,
+    "expectancy_rs_per_lot": 559.0,
+    "ci95_pts": [
+     8.49,
+     8.71
+    ],
+    "profit_factor": 2717.6,
+    "realised_rr": 13.19,
+    "max_drawdown_rs_per_lot": 353.0,
+    "total_rs_per_lot": 4398570.0,
+    "sharpe_daily_ann": 26.58,
+    "trades_per_day": 21.38
+   },
+   "H1": {
+    "n": 3843,
+    "win_rate": 0.996,
+    "avg_win_pts": 7.4,
+    "avg_loss_pts": -0.42,
+    "expectancy_pts": 7.36,
+    "expectancy_rs_per_lot": 479.0,
+    "ci95_pts": [
+     7.24,
+     7.5
+    ],
+    "profit_factor": 4163.8,
+    "realised_rr": 17.41,
+    "max_drawdown_rs_per_lot": 209.0,
+    "total_rs_per_lot": 1839703.0,
+    "sharpe_daily_ann": 28.91,
+    "trades_per_day": 20.89
+   },
+   "H2": {
+    "n": 4024,
+    "win_rate": 0.995,
+    "avg_win_pts": 9.84,
+    "avg_loss_pts": -0.82,
+    "expectancy_pts": 9.78,
+    "expectancy_rs_per_lot": 636.0,
+    "ci95_pts": [
+     9.62,
+     9.95
+    ],
+    "profit_factor": 2174.68,
+    "realised_rr": 11.95,
+    "max_drawdown_rs_per_lot": 353.0,
+    "total_rs_per_lot": 2558867.0,
+    "sharpe_daily_ann": 27.52,
+    "trades_per_day": 21.87
+   },
+   "index_proxy_expectancy_pts": 10.9,
+   "avg_premium_paid": 79.7
+  },
+  "ORACLE_PE|OTM1|skip0": {
+   "ALL": {
+    "n": 7867,
+    "win_rate": 1.0,
+    "avg_win_pts": 9.15,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 9.15,
+    "expectancy_rs_per_lot": 595.0,
+    "ci95_pts": [
+     9.04,
+     9.26
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 4679197.0,
+    "sharpe_daily_ann": 27.86,
+    "trades_per_day": 21.38
+   },
+   "H1": {
+    "n": 3843,
+    "win_rate": 1.0,
+    "avg_win_pts": 7.87,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 7.87,
+    "expectancy_rs_per_lot": 512.0,
+    "ci95_pts": [
+     7.75,
+     8.0
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 1966601.0,
+    "sharpe_daily_ann": 30.38,
+    "trades_per_day": 20.89
+   },
+   "H2": {
+    "n": 4024,
+    "win_rate": 1.0,
+    "avg_win_pts": 10.37,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 10.37,
+    "expectancy_rs_per_lot": 674.0,
+    "ci95_pts": [
+     10.2,
+     10.53
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 2712596.0,
+    "sharpe_daily_ann": 28.84,
+    "trades_per_day": 21.87
+   },
+   "index_proxy_expectancy_pts": 10.9,
+   "avg_premium_paid": 104.9
+  },
+  "RANDOM_CE|ATM|nearest": {
+   "ALL": {
+    "n": 23809,
+    "win_rate": 0.347,
+    "avg_win_pts": 11.16,
+    "avg_loss_pts": -9.83,
+    "expectancy_pts": -2.55,
+    "expectancy_rs_per_lot": -165.0,
+    "ci95_pts": [
+     -2.68,
+     -2.41
+    ],
+    "profit_factor": 0.6,
+    "realised_rr": 1.14,
+    "max_drawdown_rs_per_lot": 3961587.0,
+    "total_rs_per_lot": -3939485.0,
+    "sharpe_daily_ann": -15.39,
+    "trades_per_day": 64.7
+   },
+   "H1": {
+    "n": 11909,
+    "win_rate": 0.356,
+    "avg_win_pts": 9.91,
+    "avg_loss_pts": -9.0,
+    "expectancy_pts": -2.27,
+    "expectancy_rs_per_lot": -147.0,
+    "ci95_pts": [
+     -2.45,
+     -2.09
+    ],
+    "profit_factor": 0.61,
+    "realised_rr": 1.1,
+    "max_drawdown_rs_per_lot": 1779486.0,
+    "total_rs_per_lot": -1753516.0,
+    "sharpe_daily_ann": -16.41,
+    "trades_per_day": 64.72
+   },
+   "H2": {
+    "n": 11900,
+    "win_rate": 0.338,
+    "avg_win_pts": 12.48,
+    "avg_loss_pts": -10.65,
+    "expectancy_pts": -2.83,
+    "expectancy_rs_per_lot": -184.0,
+    "ci95_pts": [
+     -3.05,
+     -2.61
+    ],
+    "profit_factor": 0.6,
+    "realised_rr": 1.17,
+    "max_drawdown_rs_per_lot": 2185129.0,
+    "total_rs_per_lot": -2185969.0,
+    "sharpe_daily_ann": -15.06,
+    "trades_per_day": 64.67
+   },
+   "index_proxy_expectancy_pts": -2.76,
+   "avg_premium_paid": 115.6
+  },
+  "RANDOM_CE|ATM|skip0": {
+   "ALL": {
+    "n": 23809,
+    "win_rate": 0.35,
+    "avg_win_pts": 11.22,
+    "avg_loss_pts": -9.92,
+    "expectancy_pts": -2.53,
+    "expectancy_rs_per_lot": -164.0,
+    "ci95_pts": [
+     -2.67,
+     -2.39
+    ],
+    "profit_factor": 0.61,
+    "realised_rr": 1.13,
+    "max_drawdown_rs_per_lot": 3934195.0,
+    "total_rs_per_lot": -3912093.0,
+    "sharpe_daily_ann": -15.1,
+    "trades_per_day": 64.7
+   },
+   "H1": {
+    "n": 11909,
+    "win_rate": 0.359,
+    "avg_win_pts": 9.95,
+    "avg_loss_pts": -9.12,
+    "expectancy_pts": -2.27,
+    "expectancy_rs_per_lot": -148.0,
+    "ci95_pts": [
+     -2.45,
+     -2.09
+    ],
+    "profit_factor": 0.61,
+    "realised_rr": 1.09,
+    "max_drawdown_rs_per_lot": 1785640.0,
+    "total_rs_per_lot": -1759670.0,
+    "sharpe_daily_ann": -16.41,
+    "trades_per_day": 64.72
+   },
+   "H2": {
+    "n": 11900,
+    "win_rate": 0.341,
+    "avg_win_pts": 12.56,
+    "avg_loss_pts": -10.71,
+    "expectancy_pts": -2.78,
+    "expectancy_rs_per_lot": -181.0,
+    "ci95_pts": [
+     -2.99,
+     -2.58
+    ],
+    "profit_factor": 0.61,
+    "realised_rr": 1.17,
+    "max_drawdown_rs_per_lot": 2151545.0,
+    "total_rs_per_lot": -2152423.0,
+    "sharpe_daily_ann": -14.57,
+    "trades_per_day": 64.67
+   },
+   "index_proxy_expectancy_pts": -2.76,
+   "avg_premium_paid": 146.1
+  },
+  "RANDOM_CE|ITM1|nearest": {
+   "ALL": {
+    "n": 23809,
+    "win_rate": 0.351,
+    "avg_win_pts": 13.2,
+    "avg_loss_pts": -11.23,
+    "expectancy_pts": -2.65,
+    "expectancy_rs_per_lot": -172.0,
+    "ci95_pts": [
+     -2.82,
+     -2.49
+    ],
+    "profit_factor": 0.64,
+    "realised_rr": 1.17,
+    "max_drawdown_rs_per_lot": 4120419.0,
+    "total_rs_per_lot": -4095753.0,
+    "sharpe_daily_ann": -13.73,
+    "trades_per_day": 64.7
+   },
+   "H1": {
+    "n": 11909,
+    "win_rate": 0.36,
+    "avg_win_pts": 11.95,
+    "avg_loss_pts": -10.4,
+    "expectancy_pts": -2.35,
+    "expectancy_rs_per_lot": -153.0,
+    "ci95_pts": [
+     -2.55,
+     -2.13
+    ],
+    "profit_factor": 0.65,
+    "realised_rr": 1.15,
+    "max_drawdown_rs_per_lot": 1846535.0,
+    "total_rs_per_lot": -1817168.0,
+    "sharpe_daily_ann": -14.59,
+    "trades_per_day": 64.72
+   },
+   "H2": {
+    "n": 11900,
+    "win_rate": 0.343,
+    "avg_win_pts": 14.51,
+    "avg_loss_pts": -12.04,
+    "expectancy_pts": -2.95,
+    "expectancy_rs_per_lot": -191.0,
+    "ci95_pts": [
+     -3.19,
+     -2.68
+    ],
+    "profit_factor": 0.63,
+    "realised_rr": 1.2,
+    "max_drawdown_rs_per_lot": 2277583.0,
+    "total_rs_per_lot": -2278585.0,
+    "sharpe_daily_ann": -13.46,
+    "trades_per_day": 64.67
+   },
+   "index_proxy_expectancy_pts": -2.76,
+   "avg_premium_paid": 143.7
+  },
+  "RANDOM_CE|ITM1|skip0": {
+   "ALL": {
+    "n": 23809,
+    "win_rate": 0.353,
+    "avg_win_pts": 12.63,
+    "avg_loss_pts": -10.9,
+    "expectancy_pts": -2.61,
+    "expectancy_rs_per_lot": -170.0,
+    "ci95_pts": [
+     -2.76,
+     -2.45
+    ],
+    "profit_factor": 0.63,
+    "realised_rr": 1.16,
+    "max_drawdown_rs_per_lot": 4060783.0,
+    "total_rs_per_lot": -4036116.0,
+    "sharpe_daily_ann": -14.08,
+    "trades_per_day": 64.7
+   },
+   "H1": {
+    "n": 11909,
+    "win_rate": 0.361,
+    "avg_win_pts": 11.37,
+    "avg_loss_pts": -10.1,
+    "expectancy_pts": -2.34,
+    "expectancy_rs_per_lot": -152.0,
+    "ci95_pts": [
+     -2.54,
+     -2.15
+    ],
+    "profit_factor": 0.64,
+    "realised_rr": 1.13,
+    "max_drawdown_rs_per_lot": 1841749.0,
+    "total_rs_per_lot": -1812382.0,
+    "sharpe_daily_ann": -15.01,
+    "trades_per_day": 64.72
+   },
+   "H2": {
+    "n": 11900,
+    "win_rate": 0.344,
+    "avg_win_pts": 13.95,
+    "avg_loss_pts": -11.68,
+    "expectancy_pts": -2.87,
+    "expectancy_rs_per_lot": -187.0,
+    "ci95_pts": [
+     -3.11,
+     -2.63
+    ],
+    "profit_factor": 0.63,
+    "realised_rr": 1.19,
+    "max_drawdown_rs_per_lot": 2222792.0,
+    "total_rs_per_lot": -2223733.0,
+    "sharpe_daily_ann": -13.71,
+    "trades_per_day": 64.67
+   },
+   "index_proxy_expectancy_pts": -2.76,
+   "avg_premium_paid": 173.7
+  },
+  "RANDOM_CE|OTM1|nearest": {
+   "ALL": {
+    "n": 23809,
+    "win_rate": 0.342,
+    "avg_win_pts": 9.09,
+    "avg_loss_pts": -8.4,
+    "expectancy_pts": -2.42,
+    "expectancy_rs_per_lot": -157.0,
+    "ci95_pts": [
+     -2.54,
+     -2.3
+    ],
+    "profit_factor": 0.56,
+    "realised_rr": 1.08,
+    "max_drawdown_rs_per_lot": 3762808.0,
+    "total_rs_per_lot": -3743251.0,
+    "sharpe_daily_ann": -17.39,
+    "trades_per_day": 64.7
+   },
+   "H1": {
+    "n": 11909,
+    "win_rate": 0.351,
+    "avg_win_pts": 7.82,
+    "avg_loss_pts": -7.57,
+    "expectancy_pts": -2.17,
+    "expectancy_rs_per_lot": -141.0,
+    "ci95_pts": [
+     -2.31,
+     -2.02
+    ],
+    "profit_factor": 0.56,
+    "realised_rr": 1.03,
+    "max_drawdown_rs_per_lot": 1700241.0,
+    "total_rs_per_lot": -1677661.0,
+    "sharpe_daily_ann": -18.75,
+    "trades_per_day": 64.72
+   },
+   "H2": {
+    "n": 11900,
+    "win_rate": 0.333,
+    "avg_win_pts": 10.44,
+    "avg_loss_pts": -9.21,
+    "expectancy_pts": -2.67,
+    "expectancy_rs_per_lot": -174.0,
+    "ci95_pts": [
+     -2.86,
+     -2.49
+    ],
+    "profit_factor": 0.57,
+    "realised_rr": 1.13,
+    "max_drawdown_rs_per_lot": 2064911.0,
+    "total_rs_per_lot": -2065590.0,
+    "sharpe_daily_ann": -16.9,
+    "trades_per_day": 64.67
+   },
+   "index_proxy_expectancy_pts": -2.76,
+   "avg_premium_paid": 92.0
+  },
+  "RANDOM_CE|OTM1|skip0": {
+   "ALL": {
+    "n": 23809,
+    "win_rate": 0.347,
+    "avg_win_pts": 9.78,
+    "avg_loss_pts": -8.94,
+    "expectancy_pts": -2.44,
+    "expectancy_rs_per_lot": -159.0,
+    "ci95_pts": [
+     -2.57,
+     -2.31
+    ],
+    "profit_factor": 0.58,
+    "realised_rr": 1.09,
+    "max_drawdown_rs_per_lot": 3799431.0,
+    "total_rs_per_lot": -3779875.0,
+    "sharpe_daily_ann": -16.33,
+    "trades_per_day": 64.7
+   },
+   "H1": {
+    "n": 11909,
+    "win_rate": 0.357,
+    "avg_win_pts": 8.49,
+    "avg_loss_pts": -8.13,
+    "expectancy_pts": -2.2,
+    "expectancy_rs_per_lot": -143.0,
+    "ci95_pts": [
+     -2.34,
+     -2.04
+    ],
+    "profit_factor": 0.58,
+    "realised_rr": 1.04,
+    "max_drawdown_rs_per_lot": 1726524.0,
+    "total_rs_per_lot": -1703945.0,
+    "sharpe_daily_ann": -18.18,
+    "trades_per_day": 64.72
+   },
+   "H2": {
+    "n": 11900,
+    "win_rate": 0.338,
+    "avg_win_pts": 11.13,
+    "avg_loss_pts": -9.73,
+    "expectancy_pts": -2.68,
+    "expectancy_rs_per_lot": -174.0,
+    "ci95_pts": [
+     -2.86,
+     -2.47
+    ],
+    "profit_factor": 0.58,
+    "realised_rr": 1.14,
+    "max_drawdown_rs_per_lot": 2075116.0,
+    "total_rs_per_lot": -2075930.0,
+    "sharpe_daily_ann": -15.56,
+    "trades_per_day": 64.67
+   },
+   "index_proxy_expectancy_pts": -2.76,
+   "avg_premium_paid": 121.2
+  },
+  "RANDOM_PE|ATM|nearest": {
+   "ALL": {
+    "n": 23809,
+    "win_rate": 0.376,
+    "avg_win_pts": 10.21,
+    "avg_loss_pts": -9.28,
+    "expectancy_pts": -1.94,
+    "expectancy_rs_per_lot": -126.0,
+    "ci95_pts": [
+     -2.08,
+     -1.81
+    ],
+    "profit_factor": 0.66,
+    "realised_rr": 1.1,
+    "max_drawdown_rs_per_lot": 3044919.0,
+    "total_rs_per_lot": -3008811.0,
+    "sharpe_daily_ann": -11.81,
+    "trades_per_day": 64.7
+   },
+   "H1": {
+    "n": 11909,
+    "win_rate": 0.361,
+    "avg_win_pts": 9.16,
+    "avg_loss_pts": -8.45,
+    "expectancy_pts": -2.09,
+    "expectancy_rs_per_lot": -136.0,
+    "ci95_pts": [
+     -2.25,
+     -1.93
+    ],
+    "profit_factor": 0.61,
+    "realised_rr": 1.08,
+    "max_drawdown_rs_per_lot": 1616923.0,
+    "total_rs_per_lot": -1617852.0,
+    "sharpe_daily_ann": -16.62,
+    "trades_per_day": 64.72
+   },
+   "H2": {
+    "n": 11900,
+    "win_rate": 0.392,
+    "avg_win_pts": 11.18,
+    "avg_loss_pts": -10.15,
+    "expectancy_pts": -1.8,
+    "expectancy_rs_per_lot": -117.0,
+    "ci95_pts": [
+     -2.0,
+     -1.6
+    ],
+    "profit_factor": 0.71,
+    "realised_rr": 1.1,
+    "max_drawdown_rs_per_lot": 1473865.0,
+    "total_rs_per_lot": -1390958.0,
+    "sharpe_daily_ann": -9.18,
+    "trades_per_day": 64.67
+   },
+   "index_proxy_expectancy_pts": -2.18,
+   "avg_premium_paid": 102.2
+  },
+  "RANDOM_PE|ATM|skip0": {
+   "ALL": {
+    "n": 23809,
+    "win_rate": 0.379,
+    "avg_win_pts": 9.94,
+    "avg_loss_pts": -9.15,
+    "expectancy_pts": -1.92,
+    "expectancy_rs_per_lot": -125.0,
+    "ci95_pts": [
+     -2.05,
+     -1.79
+    ],
+    "profit_factor": 0.66,
+    "realised_rr": 1.09,
+    "max_drawdown_rs_per_lot": 3001511.0,
+    "total_rs_per_lot": -2966369.0,
+    "sharpe_daily_ann": -11.92,
+    "trades_per_day": 64.7
+   },
+   "H1": {
+    "n": 11909,
+    "win_rate": 0.363,
+    "avg_win_pts": 8.87,
+    "avg_loss_pts": -8.34,
+    "expectancy_pts": -2.09,
+    "expectancy_rs_per_lot": -136.0,
+    "ci95_pts": [
+     -2.26,
+     -1.92
+    ],
+    "profit_factor": 0.61,
+    "realised_rr": 1.06,
+    "max_drawdown_rs_per_lot": 1619953.0,
+    "total_rs_per_lot": -1620882.0,
+    "sharpe_daily_ann": -16.95,
+    "trades_per_day": 64.72
+   },
+   "H2": {
+    "n": 11900,
+    "win_rate": 0.395,
+    "avg_win_pts": 10.93,
+    "avg_loss_pts": -10.01,
+    "expectancy_pts": -1.74,
+    "expectancy_rs_per_lot": -113.0,
+    "ci95_pts": [
+     -1.93,
+     -1.54
+    ],
+    "profit_factor": 0.71,
+    "realised_rr": 1.09,
+    "max_drawdown_rs_per_lot": 1419067.0,
+    "total_rs_per_lot": -1345487.0,
+    "sharpe_daily_ann": -9.12,
+    "trades_per_day": 64.67
+   },
+   "index_proxy_expectancy_pts": -2.18,
+   "avg_premium_paid": 125.9
+  },
+  "RANDOM_PE|ITM1|nearest": {
+   "ALL": {
+    "n": 23809,
+    "win_rate": 0.381,
+    "avg_win_pts": 12.32,
+    "avg_loss_pts": -10.67,
+    "expectancy_pts": -1.9,
+    "expectancy_rs_per_lot": -124.0,
+    "ci95_pts": [
+     -2.06,
+     -1.76
+    ],
+    "profit_factor": 0.71,
+    "realised_rr": 1.15,
+    "max_drawdown_rs_per_lot": 2992783.0,
+    "total_rs_per_lot": -2943842.0,
+    "sharpe_daily_ann": -9.87,
+    "trades_per_day": 64.7
+   },
+   "H1": {
+    "n": 11909,
+    "win_rate": 0.366,
+    "avg_win_pts": 11.3,
+    "avg_loss_pts": -9.82,
+    "expectancy_pts": -2.1,
+    "expectancy_rs_per_lot": -137.0,
+    "ci95_pts": [
+     -2.29,
+     -1.89
+    ],
+    "profit_factor": 0.66,
+    "realised_rr": 1.15,
+    "max_drawdown_rs_per_lot": 1625819.0,
+    "total_rs_per_lot": -1625732.0,
+    "sharpe_daily_ann": -14.29,
+    "trades_per_day": 64.72
+   },
+   "H2": {
+    "n": 11900,
+    "win_rate": 0.397,
+    "avg_win_pts": 13.25,
+    "avg_loss_pts": -11.56,
+    "expectancy_pts": -1.7,
+    "expectancy_rs_per_lot": -111.0,
+    "ci95_pts": [
+     -1.97,
+     -1.44
+    ],
+    "profit_factor": 0.76,
+    "realised_rr": 1.15,
+    "max_drawdown_rs_per_lot": 1435972.0,
+    "total_rs_per_lot": -1318111.0,
+    "sharpe_daily_ann": -7.43,
+    "trades_per_day": 64.67
+   },
+   "index_proxy_expectancy_pts": -2.18,
+   "avg_premium_paid": 128.8
+  },
+  "RANDOM_PE|ITM1|skip0": {
+   "ALL": {
+    "n": 23809,
+    "win_rate": 0.382,
+    "avg_win_pts": 11.36,
+    "avg_loss_pts": -10.14,
+    "expectancy_pts": -1.92,
+    "expectancy_rs_per_lot": -125.0,
+    "ci95_pts": [
+     -2.07,
+     -1.78
+    ],
+    "profit_factor": 0.69,
+    "realised_rr": 1.12,
+    "max_drawdown_rs_per_lot": 3015695.0,
+    "total_rs_per_lot": -2977688.0,
+    "sharpe_daily_ann": -10.73,
+    "trades_per_day": 64.7
+   },
+   "H1": {
+    "n": 11909,
+    "win_rate": 0.366,
+    "avg_win_pts": 10.32,
+    "avg_loss_pts": -9.32,
+    "expectancy_pts": -2.13,
+    "expectancy_rs_per_lot": -139.0,
+    "ci95_pts": [
+     -2.31,
+     -1.94
+    ],
+    "profit_factor": 0.64,
+    "realised_rr": 1.11,
+    "max_drawdown_rs_per_lot": 1650227.0,
+    "total_rs_per_lot": -1650139.0,
+    "sharpe_daily_ann": -15.2,
+    "trades_per_day": 64.72
+   },
+   "H2": {
+    "n": 11900,
+    "win_rate": 0.398,
+    "avg_win_pts": 12.31,
+    "avg_loss_pts": -11.01,
+    "expectancy_pts": -1.72,
+    "expectancy_rs_per_lot": -112.0,
+    "ci95_pts": [
+     -1.93,
+     -1.49
+    ],
+    "profit_factor": 0.74,
+    "realised_rr": 1.12,
+    "max_drawdown_rs_per_lot": 1411506.0,
+    "total_rs_per_lot": -1327548.0,
+    "sharpe_daily_ann": -8.14,
+    "trades_per_day": 64.67
+   },
+   "index_proxy_expectancy_pts": -2.18,
+   "avg_premium_paid": 151.5
+  },
+  "RANDOM_PE|OTM1|nearest": {
+   "ALL": {
+    "n": 23809,
+    "win_rate": 0.37,
+    "avg_win_pts": 8.12,
+    "avg_loss_pts": -7.9,
+    "expectancy_pts": -1.98,
+    "expectancy_rs_per_lot": -129.0,
+    "ci95_pts": [
+     -2.09,
+     -1.87
+    ],
+    "profit_factor": 0.6,
+    "realised_rr": 1.03,
+    "max_drawdown_rs_per_lot": 3087165.0,
+    "total_rs_per_lot": -3063516.0,
+    "sharpe_daily_ann": -14.35,
+    "trades_per_day": 64.7
+   },
+   "H1": {
+    "n": 11909,
+    "win_rate": 0.354,
+    "avg_win_pts": 7.03,
+    "avg_loss_pts": -7.09,
+    "expectancy_pts": -2.08,
+    "expectancy_rs_per_lot": -135.0,
+    "ci95_pts": [
+     -2.22,
+     -1.94
+    ],
+    "profit_factor": 0.54,
+    "realised_rr": 0.99,
+    "max_drawdown_rs_per_lot": 1612383.0,
+    "total_rs_per_lot": -1613588.0,
+    "sharpe_daily_ann": -19.76,
+    "trades_per_day": 64.72
+   },
+   "H2": {
+    "n": 11900,
+    "win_rate": 0.385,
+    "avg_win_pts": 9.13,
+    "avg_loss_pts": -8.75,
+    "expectancy_pts": -1.87,
+    "expectancy_rs_per_lot": -122.0,
+    "ci95_pts": [
+     -2.06,
+     -1.69
+    ],
+    "profit_factor": 0.65,
+    "realised_rr": 1.04,
+    "max_drawdown_rs_per_lot": 1497063.0,
+    "total_rs_per_lot": -1449928.0,
+    "sharpe_daily_ann": -11.42,
+    "trades_per_day": 64.67
+   },
+   "index_proxy_expectancy_pts": -2.18,
+   "avg_premium_paid": 81.5
+  },
+  "RANDOM_PE|OTM1|skip0": {
+   "ALL": {
+    "n": 23809,
+    "win_rate": 0.375,
+    "avg_win_pts": 8.53,
+    "avg_loss_pts": -8.19,
+    "expectancy_pts": -1.92,
+    "expectancy_rs_per_lot": -125.0,
+    "ci95_pts": [
+     -2.04,
+     -1.81
+    ],
+    "profit_factor": 0.63,
+    "realised_rr": 1.04,
+    "max_drawdown_rs_per_lot": 3000911.0,
+    "total_rs_per_lot": -2968491.0,
+    "sharpe_daily_ann": -13.42,
+    "trades_per_day": 64.7
+   },
+   "H1": {
+    "n": 11909,
+    "win_rate": 0.359,
+    "avg_win_pts": 7.43,
+    "avg_loss_pts": -7.38,
+    "expectancy_pts": -2.06,
+    "expectancy_rs_per_lot": -134.0,
+    "ci95_pts": [
+     -2.2,
+     -1.92
+    ],
+    "profit_factor": 0.56,
+    "realised_rr": 1.01,
+    "max_drawdown_rs_per_lot": 1597160.0,
+    "total_rs_per_lot": -1598366.0,
+    "sharpe_daily_ann": -19.25,
+    "trades_per_day": 64.72
+   },
+   "H2": {
+    "n": 11900,
+    "win_rate": 0.391,
+    "avg_win_pts": 9.55,
+    "avg_loss_pts": -9.05,
+    "expectancy_pts": -1.77,
+    "expectancy_rs_per_lot": -115.0,
+    "ci95_pts": [
+     -1.94,
+     -1.6
+    ],
+    "profit_factor": 0.68,
+    "realised_rr": 1.06,
+    "max_drawdown_rs_per_lot": 1433381.0,
+    "total_rs_per_lot": -1370126.0,
+    "sharpe_daily_ann": -10.34,
+    "trades_per_day": 64.67
+   },
+   "index_proxy_expectancy_pts": -2.18,
+   "avg_premium_paid": 105.0
+  },
+  "STAGE_CONFIRMED_DN|ATM|nearest": {
+   "ALL": {
+    "n": 88,
+    "win_rate": 0.432,
+    "avg_win_pts": 7.93,
+    "avg_loss_pts": -8.86,
+    "expectancy_pts": -1.61,
+    "expectancy_rs_per_lot": -105.0,
+    "ci95_pts": [
+     -3.29,
+     0.13
+    ],
+    "profit_factor": 0.68,
+    "realised_rr": 0.89,
+    "max_drawdown_rs_per_lot": 12127.0,
+    "total_rs_per_lot": -9208.0,
+    "sharpe_daily_ann": -3.09,
+    "trades_per_day": 1.09
+   },
+   "H1": {
+    "n": 38,
+    "win_rate": 0.474,
+    "avg_win_pts": 7.76,
+    "avg_loss_pts": -7.89,
+    "expectancy_pts": -0.48,
+    "expectancy_rs_per_lot": -31.0,
+    "ci95_pts": [
+     -3.15,
+     2.25
+    ],
+    "profit_factor": 0.89,
+    "realised_rr": 0.98,
+    "max_drawdown_rs_per_lot": 2697.0,
+    "total_rs_per_lot": -1174.0,
+    "sharpe_daily_ann": -0.99,
+    "trades_per_day": 1.06
+   },
+   "H2": {
+    "n": 50,
+    "win_rate": 0.4,
+    "avg_win_pts": 8.07,
+    "avg_loss_pts": -9.5,
+    "expectancy_pts": -2.47,
+    "expectancy_rs_per_lot": -161.0,
+    "ci95_pts": [
+     -5.02,
+     -0.17
+    ],
+    "profit_factor": 0.57,
+    "realised_rr": 0.85,
+    "max_drawdown_rs_per_lot": 9305.0,
+    "total_rs_per_lot": -8034.0,
+    "sharpe_daily_ann": -4.52,
+    "trades_per_day": 1.11
+   },
+   "index_proxy_expectancy_pts": -1.86,
+   "avg_premium_paid": 92.3
+  },
+  "STAGE_CONFIRMED_DN|ATM|skip0": {
+   "ALL": {
+    "n": 88,
+    "win_rate": 0.432,
+    "avg_win_pts": 7.7,
+    "avg_loss_pts": -8.69,
+    "expectancy_pts": -1.61,
+    "expectancy_rs_per_lot": -105.0,
+    "ci95_pts": [
+     -3.38,
+     0.25
+    ],
+    "profit_factor": 0.67,
+    "realised_rr": 0.89,
+    "max_drawdown_rs_per_lot": 11811.0,
+    "total_rs_per_lot": -9213.0,
+    "sharpe_daily_ann": -3.18,
+    "trades_per_day": 1.09
+   },
+   "H1": {
+    "n": 38,
+    "win_rate": 0.474,
+    "avg_win_pts": 7.61,
+    "avg_loss_pts": -7.77,
+    "expectancy_pts": -0.48,
+    "expectancy_rs_per_lot": -31.0,
+    "ci95_pts": [
+     -3.13,
+     1.88
+    ],
+    "profit_factor": 0.88,
+    "realised_rr": 0.98,
+    "max_drawdown_rs_per_lot": 2697.0,
+    "total_rs_per_lot": -1191.0,
+    "sharpe_daily_ann": -1.02,
+    "trades_per_day": 1.06
+   },
+   "H2": {
+    "n": 50,
+    "win_rate": 0.4,
+    "avg_win_pts": 7.77,
+    "avg_loss_pts": -9.3,
+    "expectancy_pts": -2.47,
+    "expectancy_rs_per_lot": -160.0,
+    "ci95_pts": [
+     -4.95,
+     0.2
+    ],
+    "profit_factor": 0.56,
+    "realised_rr": 0.84,
+    "max_drawdown_rs_per_lot": 8833.0,
+    "total_rs_per_lot": -8022.0,
+    "sharpe_daily_ann": -4.68,
+    "trades_per_day": 1.11
+   },
+   "index_proxy_expectancy_pts": -1.86,
+   "avg_premium_paid": 122.1
+  },
+  "STAGE_CONFIRMED_DN|ITM1|nearest": {
+   "ALL": {
+    "n": 88,
+    "win_rate": 0.432,
+    "avg_win_pts": 10.17,
+    "avg_loss_pts": -10.12,
+    "expectancy_pts": -1.36,
+    "expectancy_rs_per_lot": -88.0,
+    "ci95_pts": [
+     -3.55,
+     0.96
+    ],
+    "profit_factor": 0.76,
+    "realised_rr": 1.0,
+    "max_drawdown_rs_per_lot": 13002.0,
+    "total_rs_per_lot": -7780.0,
+    "sharpe_daily_ann": -2.16,
+    "trades_per_day": 1.09
+   },
+   "H1": {
+    "n": 38,
+    "win_rate": 0.474,
+    "avg_win_pts": 9.9,
+    "avg_loss_pts": -8.95,
+    "expectancy_pts": -0.02,
+    "expectancy_rs_per_lot": -1.0,
+    "ci95_pts": [
+     -3.0,
+     3.38
+    ],
+    "profit_factor": 1.0,
+    "realised_rr": 1.11,
+    "max_drawdown_rs_per_lot": 3070.0,
+    "total_rs_per_lot": -55.0,
+    "sharpe_daily_ann": -0.04,
+    "trades_per_day": 1.06
+   },
+   "H2": {
+    "n": 50,
+    "win_rate": 0.4,
+    "avg_win_pts": 10.42,
+    "avg_loss_pts": -10.91,
+    "expectancy_pts": -2.38,
+    "expectancy_rs_per_lot": -154.0,
+    "ci95_pts": [
+     -5.48,
+     0.91
+    ],
+    "profit_factor": 0.64,
+    "realised_rr": 0.96,
+    "max_drawdown_rs_per_lot": 10363.0,
+    "total_rs_per_lot": -7725.0,
+    "sharpe_daily_ann": -3.6,
+    "trades_per_day": 1.11
+   },
+   "index_proxy_expectancy_pts": -1.86,
+   "avg_premium_paid": 119.0
+  },
+  "STAGE_CONFIRMED_DN|ITM1|skip0": {
+   "ALL": {
+    "n": 88,
+    "win_rate": 0.432,
+    "avg_win_pts": 9.03,
+    "avg_loss_pts": -9.58,
+    "expectancy_pts": -1.54,
+    "expectancy_rs_per_lot": -100.0,
+    "ci95_pts": [
+     -3.64,
+     0.48
+    ],
+    "profit_factor": 0.72,
+    "realised_rr": 0.94,
+    "max_drawdown_rs_per_lot": 12531.0,
+    "total_rs_per_lot": -8812.0,
+    "sharpe_daily_ann": -2.69,
+    "trades_per_day": 1.09
+   },
+   "H1": {
+    "n": 38,
+    "win_rate": 0.474,
+    "avg_win_pts": 9.06,
+    "avg_loss_pts": -8.72,
+    "expectancy_pts": -0.3,
+    "expectancy_rs_per_lot": -20.0,
+    "ci95_pts": [
+     -3.25,
+     2.53
+    ],
+    "profit_factor": 0.93,
+    "realised_rr": 1.04,
+    "max_drawdown_rs_per_lot": 3070.0,
+    "total_rs_per_lot": -742.0,
+    "sharpe_daily_ann": -0.55,
+    "trades_per_day": 1.06
+   },
+   "H2": {
+    "n": 50,
+    "win_rate": 0.4,
+    "avg_win_pts": 9.01,
+    "avg_loss_pts": -10.15,
+    "expectancy_pts": -2.48,
+    "expectancy_rs_per_lot": -161.0,
+    "ci95_pts": [
+     -5.32,
+     0.17
+    ],
+    "profit_factor": 0.59,
+    "realised_rr": 0.89,
+    "max_drawdown_rs_per_lot": 9543.0,
+    "total_rs_per_lot": -8070.0,
+    "sharpe_daily_ann": -4.21,
+    "trades_per_day": 1.11
+   },
+   "index_proxy_expectancy_pts": -1.86,
+   "avg_premium_paid": 147.5
+  },
+  "STAGE_CONFIRMED_DN|OTM1|nearest": {
+   "ALL": {
+    "n": 88,
+    "win_rate": 0.432,
+    "avg_win_pts": 5.7,
+    "avg_loss_pts": -7.57,
+    "expectancy_pts": -1.84,
+    "expectancy_rs_per_lot": -120.0,
+    "ci95_pts": [
+     -3.32,
+     -0.35
+    ],
+    "profit_factor": 0.57,
+    "realised_rr": 0.75,
+    "max_drawdown_rs_per_lot": 11783.0,
+    "total_rs_per_lot": -10522.0,
+    "sharpe_daily_ann": -4.38,
+    "trades_per_day": 1.09
+   },
+   "H1": {
+    "n": 38,
+    "win_rate": 0.474,
+    "avg_win_pts": 5.7,
+    "avg_loss_pts": -6.83,
+    "expectancy_pts": -0.9,
+    "expectancy_rs_per_lot": -58.0,
+    "ci95_pts": [
+     -2.92,
+     1.18
+    ],
+    "profit_factor": 0.75,
+    "realised_rr": 0.83,
+    "max_drawdown_rs_per_lot": 2990.0,
+    "total_rs_per_lot": -2211.0,
+    "sharpe_daily_ann": -2.31,
+    "trades_per_day": 1.06
+   },
+   "H2": {
+    "n": 50,
+    "win_rate": 0.4,
+    "avg_win_pts": 5.71,
+    "avg_loss_pts": -8.07,
+    "expectancy_pts": -2.56,
+    "expectancy_rs_per_lot": -166.0,
+    "ci95_pts": [
+     -4.4,
+     -0.24
+    ],
+    "profit_factor": 0.47,
+    "realised_rr": 0.71,
+    "max_drawdown_rs_per_lot": 8329.0,
+    "total_rs_per_lot": -8311.0,
+    "sharpe_daily_ann": -5.82,
+    "trades_per_day": 1.11
+   },
+   "index_proxy_expectancy_pts": -1.86,
+   "avg_premium_paid": 71.8
+  },
+  "STAGE_CONFIRMED_DN|OTM1|skip0": {
+   "ALL": {
+    "n": 88,
+    "win_rate": 0.432,
+    "avg_win_pts": 6.39,
+    "avg_loss_pts": -7.82,
+    "expectancy_pts": -1.68,
+    "expectancy_rs_per_lot": -110.0,
+    "ci95_pts": [
+     -3.27,
+     -0.16
+    ],
+    "profit_factor": 0.62,
+    "realised_rr": 0.82,
+    "max_drawdown_rs_per_lot": 11149.0,
+    "total_rs_per_lot": -9637.0,
+    "sharpe_daily_ann": -3.8,
+    "trades_per_day": 1.09
+   },
+   "H1": {
+    "n": 38,
+    "win_rate": 0.474,
+    "avg_win_pts": 6.2,
+    "avg_loss_pts": -6.84,
+    "expectancy_pts": -0.67,
+    "expectancy_rs_per_lot": -43.0,
+    "ci95_pts": [
+     -2.78,
+     1.65
+    ],
+    "profit_factor": 0.82,
+    "realised_rr": 0.91,
+    "max_drawdown_rs_per_lot": 2502.0,
+    "total_rs_per_lot": -1644.0,
+    "sharpe_daily_ann": -1.66,
+    "trades_per_day": 1.06
+   },
+   "H2": {
+    "n": 50,
+    "win_rate": 0.4,
+    "avg_win_pts": 6.56,
+    "avg_loss_pts": -8.47,
+    "expectancy_pts": -2.46,
+    "expectancy_rs_per_lot": -160.0,
+    "ci95_pts": [
+     -4.67,
+     -0.09
+    ],
+    "profit_factor": 0.52,
+    "realised_rr": 0.77,
+    "max_drawdown_rs_per_lot": 8161.0,
+    "total_rs_per_lot": -7993.0,
+    "sharpe_daily_ann": -5.25,
+    "trades_per_day": 1.11
+   },
+   "index_proxy_expectancy_pts": -1.86,
+   "avg_premium_paid": 101.3
+  },
+  "STAGE_CONFIRMED_UP|ATM|nearest": {
+   "ALL": {
+    "n": 99,
+    "win_rate": 0.323,
+    "avg_win_pts": 10.69,
+    "avg_loss_pts": -8.98,
+    "expectancy_pts": -2.62,
+    "expectancy_rs_per_lot": -171.0,
+    "ci95_pts": [
+     -4.61,
+     -0.72
+    ],
+    "profit_factor": 0.57,
+    "realised_rr": 1.19,
+    "max_drawdown_rs_per_lot": 17524.0,
+    "total_rs_per_lot": -16882.0,
+    "sharpe_daily_ann": -4.7,
+    "trades_per_day": 1.11
+   },
+   "H1": {
+    "n": 49,
+    "win_rate": 0.347,
+    "avg_win_pts": 10.08,
+    "avg_loss_pts": -7.42,
+    "expectancy_pts": -1.35,
+    "expectancy_rs_per_lot": -88.0,
+    "ci95_pts": [
+     -3.94,
+     1.19
+    ],
+    "profit_factor": 0.72,
+    "realised_rr": 1.36,
+    "max_drawdown_rs_per_lot": 8080.0,
+    "total_rs_per_lot": -4298.0,
+    "sharpe_daily_ann": -2.5,
+    "trades_per_day": 1.09
+   },
+   "H2": {
+    "n": 50,
+    "win_rate": 0.3,
+    "avg_win_pts": 11.38,
+    "avg_loss_pts": -10.41,
+    "expectancy_pts": -3.87,
+    "expectancy_rs_per_lot": -252.0,
+    "ci95_pts": [
+     -6.67,
+     -0.7
+    ],
+    "profit_factor": 0.47,
+    "realised_rr": 1.09,
+    "max_drawdown_rs_per_lot": 14391.0,
+    "total_rs_per_lot": -12583.0,
+    "sharpe_daily_ann": -6.81,
+    "trades_per_day": 1.14
+   },
+   "index_proxy_expectancy_pts": -2.74,
+   "avg_premium_paid": 127.4
+  },
+  "STAGE_CONFIRMED_UP|ATM|skip0": {
+   "ALL": {
+    "n": 99,
+    "win_rate": 0.323,
+    "avg_win_pts": 10.97,
+    "avg_loss_pts": -9.03,
+    "expectancy_pts": -2.56,
+    "expectancy_rs_per_lot": -167.0,
+    "ci95_pts": [
+     -4.59,
+     -0.52
+    ],
+    "profit_factor": 0.58,
+    "realised_rr": 1.21,
+    "max_drawdown_rs_per_lot": 17146.0,
+    "total_rs_per_lot": -16504.0,
+    "sharpe_daily_ann": -4.53,
+    "trades_per_day": 1.11
+   },
+   "H1": {
+    "n": 49,
+    "win_rate": 0.347,
+    "avg_win_pts": 10.28,
+    "avg_loss_pts": -7.48,
+    "expectancy_pts": -1.32,
+    "expectancy_rs_per_lot": -86.0,
+    "ci95_pts": [
+     -3.67,
+     1.32
+    ],
+    "profit_factor": 0.73,
+    "realised_rr": 1.37,
+    "max_drawdown_rs_per_lot": 8120.0,
+    "total_rs_per_lot": -4206.0,
+    "sharpe_daily_ann": -2.42,
+    "trades_per_day": 1.09
+   },
+   "H2": {
+    "n": 50,
+    "win_rate": 0.3,
+    "avg_win_pts": 11.74,
+    "avg_loss_pts": -10.44,
+    "expectancy_pts": -3.78,
+    "expectancy_rs_per_lot": -246.0,
+    "ci95_pts": [
+     -6.72,
+     -0.59
+    ],
+    "profit_factor": 0.48,
+    "realised_rr": 1.12,
+    "max_drawdown_rs_per_lot": 14172.0,
+    "total_rs_per_lot": -12297.0,
+    "sharpe_daily_ann": -6.53,
+    "trades_per_day": 1.14
+   },
+   "index_proxy_expectancy_pts": -2.74,
+   "avg_premium_paid": 148.7
+  },
+  "STAGE_CONFIRMED_UP|ITM1|nearest": {
+   "ALL": {
+    "n": 99,
+    "win_rate": 0.333,
+    "avg_win_pts": 12.19,
+    "avg_loss_pts": -10.12,
+    "expectancy_pts": -2.68,
+    "expectancy_rs_per_lot": -174.0,
+    "ci95_pts": [
+     -4.78,
+     -0.39
+    ],
+    "profit_factor": 0.6,
+    "realised_rr": 1.2,
+    "max_drawdown_rs_per_lot": 18008.0,
+    "total_rs_per_lot": -17269.0,
+    "sharpe_daily_ann": -4.21,
+    "trades_per_day": 1.11
+   },
+   "H1": {
+    "n": 49,
+    "win_rate": 0.367,
+    "avg_win_pts": 11.32,
+    "avg_loss_pts": -8.57,
+    "expectancy_pts": -1.27,
+    "expectancy_rs_per_lot": -82.0,
+    "ci95_pts": [
+     -4.1,
+     1.8
+    ],
+    "profit_factor": 0.77,
+    "realised_rr": 1.32,
+    "max_drawdown_rs_per_lot": 8726.0,
+    "total_rs_per_lot": -4030.0,
+    "sharpe_daily_ann": -2.04,
+    "trades_per_day": 1.09
+   },
+   "H2": {
+    "n": 50,
+    "win_rate": 0.3,
+    "avg_win_pts": 13.22,
+    "avg_loss_pts": -11.49,
+    "expectancy_pts": -4.07,
+    "expectancy_rs_per_lot": -265.0,
+    "ci95_pts": [
+     -7.43,
+     -0.66
+    ],
+    "profit_factor": 0.49,
+    "realised_rr": 1.15,
+    "max_drawdown_rs_per_lot": 15574.0,
+    "total_rs_per_lot": -13239.0,
+    "sharpe_daily_ann": -6.29,
+    "trades_per_day": 1.14
+   },
+   "index_proxy_expectancy_pts": -2.74,
+   "avg_premium_paid": 155.2
+  },
+  "STAGE_CONFIRMED_UP|ITM1|skip0": {
+   "ALL": {
+    "n": 99,
+    "win_rate": 0.333,
+    "avg_win_pts": 11.99,
+    "avg_loss_pts": -9.99,
+    "expectancy_pts": -2.66,
+    "expectancy_rs_per_lot": -173.0,
+    "ci95_pts": [
+     -4.71,
+     -0.32
+    ],
+    "profit_factor": 0.6,
+    "realised_rr": 1.2,
+    "max_drawdown_rs_per_lot": 17868.0,
+    "total_rs_per_lot": -17129.0,
+    "sharpe_daily_ann": -4.24,
+    "trades_per_day": 1.11
+   },
+   "H1": {
+    "n": 49,
+    "win_rate": 0.367,
+    "avg_win_pts": 11.05,
+    "avg_loss_pts": -8.44,
+    "expectancy_pts": -1.28,
+    "expectancy_rs_per_lot": -83.0,
+    "ci95_pts": [
+     -4.16,
+     1.71
+    ],
+    "profit_factor": 0.76,
+    "realised_rr": 1.31,
+    "max_drawdown_rs_per_lot": 8590.0,
+    "total_rs_per_lot": -4075.0,
+    "sharpe_daily_ann": -2.1,
+    "trades_per_day": 1.09
+   },
+   "H2": {
+    "n": 50,
+    "win_rate": 0.3,
+    "avg_win_pts": 13.12,
+    "avg_loss_pts": -11.36,
+    "expectancy_pts": -4.02,
+    "expectancy_rs_per_lot": -261.0,
+    "ci95_pts": [
+     -7.22,
+     -0.61
+    ],
+    "profit_factor": 0.49,
+    "realised_rr": 1.15,
+    "max_drawdown_rs_per_lot": 15367.0,
+    "total_rs_per_lot": -13054.0,
+    "sharpe_daily_ann": -6.3,
+    "trades_per_day": 1.14
+   },
+   "index_proxy_expectancy_pts": -2.74,
+   "avg_premium_paid": 176.3
+  },
+  "STAGE_CONFIRMED_UP|OTM1|nearest": {
+   "ALL": {
+    "n": 99,
+    "win_rate": 0.313,
+    "avg_win_pts": 9.11,
+    "avg_loss_pts": -7.86,
+    "expectancy_pts": -2.55,
+    "expectancy_rs_per_lot": -166.0,
+    "ci95_pts": [
+     -4.25,
+     -0.86
+    ],
+    "profit_factor": 0.53,
+    "realised_rr": 1.16,
+    "max_drawdown_rs_per_lot": 16944.0,
+    "total_rs_per_lot": -16395.0,
+    "sharpe_daily_ann": -5.3,
+    "trades_per_day": 1.11
+   },
+   "H1": {
+    "n": 49,
+    "win_rate": 0.347,
+    "avg_win_pts": 8.16,
+    "avg_loss_pts": -6.52,
+    "expectancy_pts": -1.43,
+    "expectancy_rs_per_lot": -93.0,
+    "ci95_pts": [
+     -3.32,
+     0.87
+    ],
+    "profit_factor": 0.67,
+    "realised_rr": 1.25,
+    "max_drawdown_rs_per_lot": 7405.0,
+    "total_rs_per_lot": -4540.0,
+    "sharpe_daily_ann": -3.09,
+    "trades_per_day": 1.09
+   },
+   "H2": {
+    "n": 50,
+    "win_rate": 0.28,
+    "avg_win_pts": 10.26,
+    "avg_loss_pts": -9.06,
+    "expectancy_pts": -3.65,
+    "expectancy_rs_per_lot": -237.0,
+    "ci95_pts": [
+     -6.33,
+     -0.96
+    ],
+    "profit_factor": 0.44,
+    "realised_rr": 1.13,
+    "max_drawdown_rs_per_lot": 13462.0,
+    "total_rs_per_lot": -11855.0,
+    "sharpe_daily_ann": -7.41,
+    "trades_per_day": 1.14
+   },
+   "index_proxy_expectancy_pts": -2.74,
+   "avg_premium_paid": 103.3
+  },
+  "STAGE_CONFIRMED_UP|OTM1|skip0": {
+   "ALL": {
+    "n": 99,
+    "win_rate": 0.313,
+    "avg_win_pts": 9.87,
+    "avg_loss_pts": -8.09,
+    "expectancy_pts": -2.46,
+    "expectancy_rs_per_lot": -160.0,
+    "ci95_pts": [
+     -4.21,
+     -0.69
+    ],
+    "profit_factor": 0.56,
+    "realised_rr": 1.22,
+    "max_drawdown_rs_per_lot": 16397.0,
+    "total_rs_per_lot": -15848.0,
+    "sharpe_daily_ann": -4.87,
+    "trades_per_day": 1.11
+   },
+   "H1": {
+    "n": 49,
+    "win_rate": 0.347,
+    "avg_win_pts": 8.85,
+    "avg_loss_pts": -6.79,
+    "expectancy_pts": -1.36,
+    "expectancy_rs_per_lot": -89.0,
+    "ci95_pts": [
+     -3.48,
+     0.93
+    ],
+    "profit_factor": 0.69,
+    "realised_rr": 1.3,
+    "max_drawdown_rs_per_lot": 7645.0,
+    "total_rs_per_lot": -4341.0,
+    "sharpe_daily_ann": -2.82,
+    "trades_per_day": 1.09
+   },
+   "H2": {
+    "n": 50,
+    "win_rate": 0.28,
+    "avg_win_pts": 11.11,
+    "avg_loss_pts": -9.24,
+    "expectancy_pts": -3.54,
+    "expectancy_rs_per_lot": -230.0,
+    "ci95_pts": [
+     -6.21,
+     -0.61
+    ],
+    "profit_factor": 0.47,
+    "realised_rr": 1.2,
+    "max_drawdown_rs_per_lot": 13115.0,
+    "total_rs_per_lot": -11507.0,
+    "sharpe_daily_ann": -6.8,
+    "trades_per_day": 1.14
+   },
+   "index_proxy_expectancy_pts": -2.74,
+   "avg_premium_paid": 123.7
+  },
+  "STAGE_EARLY_DN|ATM|nearest": {
+   "ALL": {
+    "n": 251,
+    "win_rate": 0.386,
+    "avg_win_pts": 9.01,
+    "avg_loss_pts": -8.92,
+    "expectancy_pts": -1.99,
+    "expectancy_rs_per_lot": -130.0,
+    "ci95_pts": [
+     -3.14,
+     -0.81
+    ],
+    "profit_factor": 0.64,
+    "realised_rr": 1.01,
+    "max_drawdown_rs_per_lot": 34849.0,
+    "total_rs_per_lot": -32512.0,
+    "sharpe_daily_ann": -4.01,
+    "trades_per_day": 1.39
+   },
+   "H1": {
+    "n": 111,
+    "win_rate": 0.432,
+    "avg_win_pts": 8.64,
+    "avg_loss_pts": -7.89,
+    "expectancy_pts": -0.74,
+    "expectancy_rs_per_lot": -48.0,
+    "ci95_pts": [
+     -2.26,
+     0.75
+    ],
+    "profit_factor": 0.83,
+    "realised_rr": 1.1,
+    "max_drawdown_rs_per_lot": 7520.0,
+    "total_rs_per_lot": -5332.0,
+    "sharpe_daily_ann": -1.44,
+    "trades_per_day": 1.37
+   },
+   "H2": {
+    "n": 140,
+    "win_rate": 0.35,
+    "avg_win_pts": 9.37,
+    "avg_loss_pts": -9.64,
+    "expectancy_pts": -2.99,
+    "expectancy_rs_per_lot": -194.0,
+    "ci95_pts": [
+     -4.56,
+     -1.38
+    ],
+    "profit_factor": 0.52,
+    "realised_rr": 0.97,
+    "max_drawdown_rs_per_lot": 29218.0,
+    "total_rs_per_lot": -27179.0,
+    "sharpe_daily_ann": -6.25,
+    "trades_per_day": 1.41
+   },
+   "index_proxy_expectancy_pts": -2.28,
+   "avg_premium_paid": 98.2
+  },
+  "STAGE_EARLY_DN|ATM|skip0": {
+   "ALL": {
+    "n": 251,
+    "win_rate": 0.39,
+    "avg_win_pts": 8.61,
+    "avg_loss_pts": -8.81,
+    "expectancy_pts": -2.01,
+    "expectancy_rs_per_lot": -130.0,
+    "ci95_pts": [
+     -3.07,
+     -0.83
+    ],
+    "profit_factor": 0.63,
+    "realised_rr": 0.98,
+    "max_drawdown_rs_per_lot": 34466.0,
+    "total_rs_per_lot": -32741.0,
+    "sharpe_daily_ann": -4.16,
+    "trades_per_day": 1.39
+   },
+   "H1": {
+    "n": 111,
+    "win_rate": 0.432,
+    "avg_win_pts": 8.27,
+    "avg_loss_pts": -7.77,
+    "expectancy_pts": -0.84,
+    "expectancy_rs_per_lot": -54.0,
+    "ci95_pts": [
+     -2.44,
+     0.63
+    ],
+    "profit_factor": 0.81,
+    "realised_rr": 1.06,
+    "max_drawdown_rs_per_lot": 7559.0,
+    "total_rs_per_lot": -6025.0,
+    "sharpe_daily_ann": -1.67,
+    "trades_per_day": 1.37
+   },
+   "H2": {
+    "n": 140,
+    "win_rate": 0.357,
+    "avg_win_pts": 8.93,
+    "avg_loss_pts": -9.53,
+    "expectancy_pts": -2.94,
+    "expectancy_rs_per_lot": -191.0,
+    "ci95_pts": [
+     -4.44,
+     -1.34
+    ],
+    "profit_factor": 0.52,
+    "realised_rr": 0.94,
+    "max_drawdown_rs_per_lot": 28396.0,
+    "total_rs_per_lot": -26716.0,
+    "sharpe_daily_ann": -6.35,
+    "trades_per_day": 1.41
+   },
+   "index_proxy_expectancy_pts": -2.28,
+   "avg_premium_paid": 123.0
+  },
+  "STAGE_EARLY_DN|ITM1|nearest": {
+   "ALL": {
+    "n": 251,
+    "win_rate": 0.394,
+    "avg_win_pts": 11.14,
+    "avg_loss_pts": -10.22,
+    "expectancy_pts": -1.79,
+    "expectancy_rs_per_lot": -117.0,
+    "ci95_pts": [
+     -3.07,
+     -0.44
+    ],
+    "profit_factor": 0.71,
+    "realised_rr": 1.09,
+    "max_drawdown_rs_per_lot": 33417.0,
+    "total_rs_per_lot": -29276.0,
+    "sharpe_daily_ann": -3.04,
+    "trades_per_day": 1.39
+   },
+   "H1": {
+    "n": 111,
+    "win_rate": 0.441,
+    "avg_win_pts": 10.75,
+    "avg_loss_pts": -9.19,
+    "expectancy_pts": -0.39,
+    "expectancy_rs_per_lot": -25.0,
+    "ci95_pts": [
+     -2.4,
+     1.6
+    ],
+    "profit_factor": 0.92,
+    "realised_rr": 1.17,
+    "max_drawdown_rs_per_lot": 7745.0,
+    "total_rs_per_lot": -2800.0,
+    "sharpe_daily_ann": -0.63,
+    "trades_per_day": 1.37
+   },
+   "H2": {
+    "n": 140,
+    "win_rate": 0.357,
+    "avg_win_pts": 11.52,
+    "avg_loss_pts": -10.92,
+    "expectancy_pts": -2.91,
+    "expectancy_rs_per_lot": -189.0,
+    "ci95_pts": [
+     -4.84,
+     -1.04
+    ],
+    "profit_factor": 0.59,
+    "realised_rr": 1.05,
+    "max_drawdown_rs_per_lot": 29280.0,
+    "total_rs_per_lot": -26475.0,
+    "sharpe_daily_ann": -5.18,
+    "trades_per_day": 1.41
+   },
+   "index_proxy_expectancy_pts": -2.28,
+   "avg_premium_paid": 124.9
+  },
+  "STAGE_EARLY_DN|ITM1|skip0": {
+   "ALL": {
+    "n": 251,
+    "win_rate": 0.402,
+    "avg_win_pts": 9.73,
+    "avg_loss_pts": -9.89,
+    "expectancy_pts": -2.0,
+    "expectancy_rs_per_lot": -130.0,
+    "ci95_pts": [
+     -3.32,
+     -0.66
+    ],
+    "profit_factor": 0.66,
+    "realised_rr": 0.98,
+    "max_drawdown_rs_per_lot": 35348.0,
+    "total_rs_per_lot": -32552.0,
+    "sharpe_daily_ann": -3.66,
+    "trades_per_day": 1.39
+   },
+   "H1": {
+    "n": 111,
+    "win_rate": 0.441,
+    "avg_win_pts": 9.55,
+    "avg_loss_pts": -8.79,
+    "expectancy_pts": -0.69,
+    "expectancy_rs_per_lot": -45.0,
+    "ci95_pts": [
+     -2.43,
+     1.21
+    ],
+    "profit_factor": 0.86,
+    "realised_rr": 1.09,
+    "max_drawdown_rs_per_lot": 8030.0,
+    "total_rs_per_lot": -4994.0,
+    "sharpe_daily_ann": -1.2,
+    "trades_per_day": 1.37
+   },
+   "H2": {
+    "n": 140,
+    "win_rate": 0.371,
+    "avg_win_pts": 9.9,
+    "avg_loss_pts": -10.67,
+    "expectancy_pts": -3.03,
+    "expectancy_rs_per_lot": -197.0,
+    "ci95_pts": [
+     -4.6,
+     -1.12
+    ],
+    "profit_factor": 0.55,
+    "realised_rr": 0.93,
+    "max_drawdown_rs_per_lot": 29378.0,
+    "total_rs_per_lot": -27558.0,
+    "sharpe_daily_ann": -5.89,
+    "trades_per_day": 1.41
+   },
+   "index_proxy_expectancy_pts": -2.28,
+   "avg_premium_paid": 148.5
+  },
+  "STAGE_EARLY_DN|OTM1|nearest": {
+   "ALL": {
+    "n": 251,
+    "win_rate": 0.386,
+    "avg_win_pts": 6.66,
+    "avg_loss_pts": -7.76,
+    "expectancy_pts": -2.19,
+    "expectancy_rs_per_lot": -142.0,
+    "ci95_pts": [
+     -3.13,
+     -1.22
+    ],
+    "profit_factor": 0.54,
+    "realised_rr": 0.86,
+    "max_drawdown_rs_per_lot": 36685.0,
+    "total_rs_per_lot": -35668.0,
+    "sharpe_daily_ann": -5.35,
+    "trades_per_day": 1.39
+   },
+   "H1": {
+    "n": 111,
+    "win_rate": 0.432,
+    "avg_win_pts": 6.29,
+    "avg_loss_pts": -6.74,
+    "expectancy_pts": -1.11,
+    "expectancy_rs_per_lot": -72.0,
+    "ci95_pts": [
+     -2.44,
+     0.13
+    ],
+    "profit_factor": 0.71,
+    "realised_rr": 0.93,
+    "max_drawdown_rs_per_lot": 7911.0,
+    "total_rs_per_lot": -7983.0,
+    "sharpe_daily_ann": -2.68,
+    "trades_per_day": 1.37
+   },
+   "H2": {
+    "n": 140,
+    "win_rate": 0.35,
+    "avg_win_pts": 7.02,
+    "avg_loss_pts": -8.46,
+    "expectancy_pts": -3.04,
+    "expectancy_rs_per_lot": -198.0,
+    "ci95_pts": [
+     -4.39,
+     -1.73
+    ],
+    "profit_factor": 0.45,
+    "realised_rr": 0.83,
+    "max_drawdown_rs_per_lot": 28896.0,
+    "total_rs_per_lot": -27685.0,
+    "sharpe_daily_ann": -7.63,
+    "trades_per_day": 1.41
+   },
+   "index_proxy_expectancy_pts": -2.28,
+   "avg_premium_paid": 77.5
+  },
+  "STAGE_EARLY_DN|OTM1|skip0": {
+   "ALL": {
+    "n": 251,
+    "win_rate": 0.39,
+    "avg_win_pts": 7.21,
+    "avg_loss_pts": -7.94,
+    "expectancy_pts": -2.02,
+    "expectancy_rs_per_lot": -132.0,
+    "ci95_pts": [
+     -2.96,
+     -1.07
+    ],
+    "profit_factor": 0.58,
+    "realised_rr": 0.91,
+    "max_drawdown_rs_per_lot": 34343.0,
+    "total_rs_per_lot": -33033.0,
+    "sharpe_daily_ann": -4.8,
+    "trades_per_day": 1.39
+   },
+   "H1": {
+    "n": 111,
+    "win_rate": 0.432,
+    "avg_win_pts": 6.8,
+    "avg_loss_pts": -6.91,
+    "expectancy_pts": -0.98,
+    "expectancy_rs_per_lot": -64.0,
+    "ci95_pts": [
+     -2.35,
+     0.35
+    ],
+    "profit_factor": 0.75,
+    "realised_rr": 0.98,
+    "max_drawdown_rs_per_lot": 7772.0,
+    "total_rs_per_lot": -7093.0,
+    "sharpe_daily_ann": -2.3,
+    "trades_per_day": 1.37
+   },
+   "H2": {
+    "n": 140,
+    "win_rate": 0.357,
+    "avg_win_pts": 7.61,
+    "avg_loss_pts": -8.66,
+    "expectancy_pts": -2.85,
+    "expectancy_rs_per_lot": -185.0,
+    "ci95_pts": [
+     -4.21,
+     -1.56
+    ],
+    "profit_factor": 0.49,
+    "realised_rr": 0.88,
+    "max_drawdown_rs_per_lot": 27476.0,
+    "total_rs_per_lot": -25940.0,
+    "sharpe_daily_ann": -6.91,
+    "trades_per_day": 1.41
+   },
+   "index_proxy_expectancy_pts": -2.28,
+   "avg_premium_paid": 102.0
+  },
+  "STAGE_EARLY_UP|ATM|nearest": {
+   "ALL": {
+    "n": 273,
+    "win_rate": 0.308,
+    "avg_win_pts": 9.48,
+    "avg_loss_pts": -9.48,
+    "expectancy_pts": -3.65,
+    "expectancy_rs_per_lot": -237.0,
+    "ci95_pts": [
+     -4.82,
+     -2.48
+    ],
+    "profit_factor": 0.44,
+    "realised_rr": 1.0,
+    "max_drawdown_rs_per_lot": 64617.0,
+    "total_rs_per_lot": -64732.0,
+    "sharpe_daily_ann": -6.96,
+    "trades_per_day": 1.45
+   },
+   "H1": {
+    "n": 134,
+    "win_rate": 0.336,
+    "avg_win_pts": 8.33,
+    "avg_loss_pts": -8.28,
+    "expectancy_pts": -2.71,
+    "expectancy_rs_per_lot": -176.0,
+    "ci95_pts": [
+     -4.07,
+     -1.25
+    ],
+    "profit_factor": 0.51,
+    "realised_rr": 1.01,
+    "max_drawdown_rs_per_lot": 24929.0,
+    "total_rs_per_lot": -23567.0,
+    "sharpe_daily_ann": -5.9,
+    "trades_per_day": 1.49
+   },
+   "H2": {
+    "n": 139,
+    "win_rate": 0.281,
+    "avg_win_pts": 10.81,
+    "avg_loss_pts": -10.55,
+    "expectancy_pts": -4.56,
+    "expectancy_rs_per_lot": -296.0,
+    "ci95_pts": [
+     -6.28,
+     -2.79
+    ],
+    "profit_factor": 0.4,
+    "realised_rr": 1.02,
+    "max_drawdown_rs_per_lot": 41591.0,
+    "total_rs_per_lot": -41165.0,
+    "sharpe_daily_ann": -7.85,
+    "trades_per_day": 1.42
+   },
+   "index_proxy_expectancy_pts": -3.67,
+   "avg_premium_paid": 123.0
+  },
+  "STAGE_EARLY_UP|ATM|skip0": {
+   "ALL": {
+    "n": 273,
+    "win_rate": 0.308,
+    "avg_win_pts": 9.76,
+    "avg_loss_pts": -9.54,
+    "expectancy_pts": -3.6,
+    "expectancy_rs_per_lot": -234.0,
+    "ci95_pts": [
+     -4.77,
+     -2.4
+    ],
+    "profit_factor": 0.45,
+    "realised_rr": 1.02,
+    "max_drawdown_rs_per_lot": 63734.0,
+    "total_rs_per_lot": -63849.0,
+    "sharpe_daily_ann": -6.76,
+    "trades_per_day": 1.45
+   },
+   "H1": {
+    "n": 134,
+    "win_rate": 0.336,
+    "avg_win_pts": 8.47,
+    "avg_loss_pts": -8.31,
+    "expectancy_pts": -2.68,
+    "expectancy_rs_per_lot": -174.0,
+    "ci95_pts": [
+     -4.04,
+     -1.23
+    ],
+    "profit_factor": 0.52,
+    "realised_rr": 1.02,
+    "max_drawdown_rs_per_lot": 24683.0,
+    "total_rs_per_lot": -23321.0,
+    "sharpe_daily_ann": -5.8,
+    "trades_per_day": 1.49
+   },
+   "H2": {
+    "n": 139,
+    "win_rate": 0.281,
+    "avg_win_pts": 11.25,
+    "avg_loss_pts": -10.62,
+    "expectancy_pts": -4.49,
+    "expectancy_rs_per_lot": -292.0,
+    "ci95_pts": [
+     -6.27,
+     -2.72
+    ],
+    "profit_factor": 0.41,
+    "realised_rr": 1.06,
+    "max_drawdown_rs_per_lot": 40951.0,
+    "total_rs_per_lot": -40527.0,
+    "sharpe_daily_ann": -7.57,
+    "trades_per_day": 1.42
+   },
+   "index_proxy_expectancy_pts": -3.67,
+   "avg_premium_paid": 145.5
+  },
+  "STAGE_EARLY_UP|ITM1|nearest": {
+   "ALL": {
+    "n": 273,
+    "win_rate": 0.315,
+    "avg_win_pts": 11.19,
+    "avg_loss_pts": -10.72,
+    "expectancy_pts": -3.82,
+    "expectancy_rs_per_lot": -248.0,
+    "ci95_pts": [
+     -5.12,
+     -2.53
+    ],
+    "profit_factor": 0.48,
+    "realised_rr": 1.04,
+    "max_drawdown_rs_per_lot": 67599.0,
+    "total_rs_per_lot": -67706.0,
+    "sharpe_daily_ann": -6.3,
+    "trades_per_day": 1.45
+   },
+   "H1": {
+    "n": 134,
+    "win_rate": 0.336,
+    "avg_win_pts": 10.28,
+    "avg_loss_pts": -9.27,
+    "expectancy_pts": -2.7,
+    "expectancy_rs_per_lot": -176.0,
+    "ci95_pts": [
+     -4.46,
+     -1.05
+    ],
+    "profit_factor": 0.56,
+    "realised_rr": 1.11,
+    "max_drawdown_rs_per_lot": 25084.0,
+    "total_rs_per_lot": -23529.0,
+    "sharpe_daily_ann": -5.01,
+    "trades_per_day": 1.49
+   },
+   "H2": {
+    "n": 139,
+    "win_rate": 0.295,
+    "avg_win_pts": 12.2,
+    "avg_loss_pts": -12.04,
+    "expectancy_pts": -4.89,
+    "expectancy_rs_per_lot": -318.0,
+    "ci95_pts": [
+     -6.91,
+     -2.92
+    ],
+    "profit_factor": 0.42,
+    "realised_rr": 1.01,
+    "max_drawdown_rs_per_lot": 44579.0,
+    "total_rs_per_lot": -44177.0,
+    "sharpe_daily_ann": -7.38,
+    "trades_per_day": 1.42
+   },
+   "index_proxy_expectancy_pts": -3.67,
+   "avg_premium_paid": 150.9
+  },
+  "STAGE_EARLY_UP|ITM1|skip0": {
+   "ALL": {
+    "n": 273,
+    "win_rate": 0.315,
+    "avg_win_pts": 10.87,
+    "avg_loss_pts": -10.53,
+    "expectancy_pts": -3.79,
+    "expectancy_rs_per_lot": -246.0,
+    "ci95_pts": [
+     -5.06,
+     -2.33
+    ],
+    "profit_factor": 0.47,
+    "realised_rr": 1.03,
+    "max_drawdown_rs_per_lot": 67085.0,
+    "total_rs_per_lot": -67193.0,
+    "sharpe_daily_ann": -6.42,
+    "trades_per_day": 1.45
+   },
+   "H1": {
+    "n": 134,
+    "win_rate": 0.336,
+    "avg_win_pts": 9.75,
+    "avg_loss_pts": -9.11,
+    "expectancy_pts": -2.78,
+    "expectancy_rs_per_lot": -180.0,
+    "ci95_pts": [
+     -4.32,
+     -1.1
+    ],
+    "profit_factor": 0.54,
+    "realised_rr": 1.07,
+    "max_drawdown_rs_per_lot": 25730.0,
+    "total_rs_per_lot": -24175.0,
+    "sharpe_daily_ann": -5.36,
+    "trades_per_day": 1.49
+   },
+   "H2": {
+    "n": 139,
+    "win_rate": 0.295,
+    "avg_win_pts": 12.1,
+    "avg_loss_pts": -11.82,
+    "expectancy_pts": -4.76,
+    "expectancy_rs_per_lot": -309.0,
+    "ci95_pts": [
+     -6.63,
+     -2.8
+    ],
+    "profit_factor": 0.43,
+    "realised_rr": 1.02,
+    "max_drawdown_rs_per_lot": 43507.0,
+    "total_rs_per_lot": -43018.0,
+    "sharpe_daily_ann": -7.29,
+    "trades_per_day": 1.42
+   },
+   "index_proxy_expectancy_pts": -3.67,
+   "avg_premium_paid": 173.1
+  },
+  "STAGE_EARLY_UP|OTM1|nearest": {
+   "ALL": {
+    "n": 273,
+    "win_rate": 0.297,
+    "avg_win_pts": 7.87,
+    "avg_loss_pts": -8.24,
+    "expectancy_pts": -3.46,
+    "expectancy_rs_per_lot": -225.0,
+    "ci95_pts": [
+     -4.42,
+     -2.5
+    ],
+    "profit_factor": 0.4,
+    "realised_rr": 0.96,
+    "max_drawdown_rs_per_lot": 61242.0,
+    "total_rs_per_lot": -61363.0,
+    "sharpe_daily_ann": -7.75,
+    "trades_per_day": 1.45
+   },
+   "H1": {
+    "n": 134,
+    "win_rate": 0.328,
+    "avg_win_pts": 6.53,
+    "avg_loss_pts": -7.21,
+    "expectancy_pts": -2.7,
+    "expectancy_rs_per_lot": -175.0,
+    "ci95_pts": [
+     -3.77,
+     -1.51
+    ],
+    "profit_factor": 0.44,
+    "realised_rr": 0.91,
+    "max_drawdown_rs_per_lot": 24656.0,
+    "total_rs_per_lot": -23488.0,
+    "sharpe_daily_ann": -7.08,
+    "trades_per_day": 1.49
+   },
+   "H2": {
+    "n": 139,
+    "win_rate": 0.266,
+    "avg_win_pts": 9.46,
+    "avg_loss_pts": -9.15,
+    "expectancy_pts": -4.19,
+    "expectancy_rs_per_lot": -272.0,
+    "ci95_pts": [
+     -5.78,
+     -2.6
+    ],
+    "profit_factor": 0.38,
+    "realised_rr": 1.03,
+    "max_drawdown_rs_per_lot": 38331.0,
+    "total_rs_per_lot": -37875.0,
+    "sharpe_daily_ann": -8.34,
+    "trades_per_day": 1.42
+   },
+   "index_proxy_expectancy_pts": -3.67,
+   "avg_premium_paid": 99.0
+  },
+  "STAGE_EARLY_UP|OTM1|skip0": {
+   "ALL": {
+    "n": 273,
+    "win_rate": 0.304,
+    "avg_win_pts": 8.5,
+    "avg_loss_pts": -8.6,
+    "expectancy_pts": -3.4,
+    "expectancy_rs_per_lot": -221.0,
+    "ci95_pts": [
+     -4.39,
+     -2.31
+    ],
+    "profit_factor": 0.43,
+    "realised_rr": 0.99,
+    "max_drawdown_rs_per_lot": 60236.0,
+    "total_rs_per_lot": -60357.0,
+    "sharpe_daily_ann": -7.18,
+    "trades_per_day": 1.45
+   },
+   "H1": {
+    "n": 134,
+    "win_rate": 0.336,
+    "avg_win_pts": 7.18,
+    "avg_loss_pts": -7.5,
+    "expectancy_pts": -2.57,
+    "expectancy_rs_per_lot": -167.0,
+    "ci95_pts": [
+     -3.78,
+     -1.29
+    ],
+    "profit_factor": 0.48,
+    "realised_rr": 0.96,
+    "max_drawdown_rs_per_lot": 23562.0,
+    "total_rs_per_lot": -22393.0,
+    "sharpe_daily_ann": -6.34,
+    "trades_per_day": 1.49
+   },
+   "H2": {
+    "n": 139,
+    "win_rate": 0.273,
+    "avg_win_pts": 10.06,
+    "avg_loss_pts": -9.57,
+    "expectancy_pts": -4.2,
+    "expectancy_rs_per_lot": -273.0,
+    "ci95_pts": [
+     -5.66,
+     -2.59
+    ],
+    "profit_factor": 0.4,
+    "realised_rr": 1.05,
+    "max_drawdown_rs_per_lot": 38321.0,
+    "total_rs_per_lot": -37964.0,
+    "sharpe_daily_ann": -7.9,
+    "trades_per_day": 1.42
+   },
+   "index_proxy_expectancy_pts": -3.67,
+   "avg_premium_paid": 120.6
+  },
+  "V12_MODEL_CE|ATM|nearest": {
+   "ALL": {
+    "n": 20,
+    "win_rate": 0.3,
+    "avg_win_pts": 10.87,
+    "avg_loss_pts": -10.52,
+    "expectancy_pts": -4.1,
+    "expectancy_rs_per_lot": -267.0,
+    "ci95_pts": [
+     -8.79,
+     0.74
+    ],
+    "profit_factor": 0.44,
+    "realised_rr": 1.03,
+    "max_drawdown_rs_per_lot": 6655.0,
+    "total_rs_per_lot": -5333.0,
+    "sharpe_daily_ann": -7.37,
+    "trades_per_day": 2.0
+   },
+   "H1": {
+    "n": 11,
+    "win_rate": 0.364,
+    "avg_win_pts": 6.71,
+    "avg_loss_pts": -8.44,
+    "expectancy_pts": -2.93,
+    "expectancy_rs_per_lot": -191.0,
+    "ci95_pts": [
+     -7.28,
+     1.46
+    ],
+    "profit_factor": 0.45,
+    "realised_rr": 0.79,
+    "max_drawdown_rs_per_lot": 2642.0,
+    "total_rs_per_lot": -2096.0,
+    "sharpe_daily_ann": -8.71,
+    "trades_per_day": 1.83
+   },
+   "H2": {
+    "n": 9,
+    "win_rate": 0.222,
+    "avg_win_pts": 19.18,
+    "avg_loss_pts": -12.6,
+    "expectancy_pts": -5.53,
+    "expectancy_rs_per_lot": -360.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.44,
+    "realised_rr": 1.52,
+    "max_drawdown_rs_per_lot": 3064.0,
+    "total_rs_per_lot": -3237.0,
+    "sharpe_daily_ann": -7.28,
+    "trades_per_day": 2.25
+   },
+   "index_proxy_expectancy_pts": -4.42,
+   "avg_premium_paid": 101.0
+  },
+  "V12_MODEL_CE|ATM|skip0": {
+   "ALL": {
+    "n": 20,
+    "win_rate": 0.3,
+    "avg_win_pts": 10.87,
+    "avg_loss_pts": -10.59,
+    "expectancy_pts": -4.15,
+    "expectancy_rs_per_lot": -270.0,
+    "ci95_pts": [
+     -8.49,
+     0.83
+    ],
+    "profit_factor": 0.44,
+    "realised_rr": 1.03,
+    "max_drawdown_rs_per_lot": 6721.0,
+    "total_rs_per_lot": -5399.0,
+    "sharpe_daily_ann": -7.38,
+    "trades_per_day": 2.0
+   },
+   "H1": {
+    "n": 11,
+    "win_rate": 0.364,
+    "avg_win_pts": 6.71,
+    "avg_loss_pts": -8.44,
+    "expectancy_pts": -2.93,
+    "expectancy_rs_per_lot": -191.0,
+    "ci95_pts": [
+     -7.04,
+     1.88
+    ],
+    "profit_factor": 0.45,
+    "realised_rr": 0.79,
+    "max_drawdown_rs_per_lot": 2642.0,
+    "total_rs_per_lot": -2096.0,
+    "sharpe_daily_ann": -8.71,
+    "trades_per_day": 1.83
+   },
+   "H2": {
+    "n": 9,
+    "win_rate": 0.222,
+    "avg_win_pts": 19.18,
+    "avg_loss_pts": -12.74,
+    "expectancy_pts": -5.65,
+    "expectancy_rs_per_lot": -367.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.43,
+    "realised_rr": 1.51,
+    "max_drawdown_rs_per_lot": 3132.0,
+    "total_rs_per_lot": -3303.0,
+    "sharpe_daily_ann": -7.35,
+    "trades_per_day": 2.25
+   },
+   "index_proxy_expectancy_pts": -4.42,
+   "avg_premium_paid": 123.6
+  },
+  "V12_MODEL_CE|ITM1|nearest": {
+   "ALL": {
+    "n": 20,
+    "win_rate": 0.3,
+    "avg_win_pts": 12.6,
+    "avg_loss_pts": -12.21,
+    "expectancy_pts": -4.77,
+    "expectancy_rs_per_lot": -310.0,
+    "ci95_pts": [
+     -9.72,
+     1.23
+    ],
+    "profit_factor": 0.44,
+    "realised_rr": 1.03,
+    "max_drawdown_rs_per_lot": 7809.0,
+    "total_rs_per_lot": -6195.0,
+    "sharpe_daily_ann": -7.15,
+    "trades_per_day": 2.0
+   },
+   "H1": {
+    "n": 11,
+    "win_rate": 0.364,
+    "avg_win_pts": 8.14,
+    "avg_loss_pts": -9.67,
+    "expectancy_pts": -3.19,
+    "expectancy_rs_per_lot": -207.0,
+    "ci95_pts": [
+     -8.02,
+     1.95
+    ],
+    "profit_factor": 0.48,
+    "realised_rr": 0.84,
+    "max_drawdown_rs_per_lot": 2977.0,
+    "total_rs_per_lot": -2281.0,
+    "sharpe_daily_ann": -8.0,
+    "trades_per_day": 1.83
+   },
+   "H2": {
+    "n": 9,
+    "win_rate": 0.222,
+    "avg_win_pts": 21.52,
+    "avg_loss_pts": -14.75,
+    "expectancy_pts": -6.69,
+    "expectancy_rs_per_lot": -435.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.42,
+    "realised_rr": 1.46,
+    "max_drawdown_rs_per_lot": 3664.0,
+    "total_rs_per_lot": -3913.0,
+    "sharpe_daily_ann": -7.38,
+    "trades_per_day": 2.25
+   },
+   "index_proxy_expectancy_pts": -4.42,
+   "avg_premium_paid": 129.0
+  },
+  "V12_MODEL_CE|ITM1|skip0": {
+   "ALL": {
+    "n": 20,
+    "win_rate": 0.3,
+    "avg_win_pts": 12.6,
+    "avg_loss_pts": -11.71,
+    "expectancy_pts": -4.41,
+    "expectancy_rs_per_lot": -287.0,
+    "ci95_pts": [
+     -9.35,
+     1.35
+    ],
+    "profit_factor": 0.46,
+    "realised_rr": 1.08,
+    "max_drawdown_rs_per_lot": 7353.0,
+    "total_rs_per_lot": -5739.0,
+    "sharpe_daily_ann": -7.08,
+    "trades_per_day": 2.0
+   },
+   "H1": {
+    "n": 11,
+    "win_rate": 0.364,
+    "avg_win_pts": 8.14,
+    "avg_loss_pts": -9.67,
+    "expectancy_pts": -3.19,
+    "expectancy_rs_per_lot": -207.0,
+    "ci95_pts": [
+     -8.5,
+     2.36
+    ],
+    "profit_factor": 0.48,
+    "realised_rr": 0.84,
+    "max_drawdown_rs_per_lot": 2977.0,
+    "total_rs_per_lot": -2281.0,
+    "sharpe_daily_ann": -8.0,
+    "trades_per_day": 1.83
+   },
+   "H2": {
+    "n": 9,
+    "win_rate": 0.222,
+    "avg_win_pts": 21.52,
+    "avg_loss_pts": -13.75,
+    "expectancy_pts": -5.91,
+    "expectancy_rs_per_lot": -384.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.45,
+    "realised_rr": 1.57,
+    "max_drawdown_rs_per_lot": 3361.0,
+    "total_rs_per_lot": -3457.0,
+    "sharpe_daily_ann": -7.01,
+    "trades_per_day": 2.25
+   },
+   "index_proxy_expectancy_pts": -4.42,
+   "avg_premium_paid": 151.4
+  },
+  "V12_MODEL_CE|OTM1|nearest": {
+   "ALL": {
+    "n": 20,
+    "win_rate": 0.3,
+    "avg_win_pts": 9.1,
+    "avg_loss_pts": -8.79,
+    "expectancy_pts": -3.42,
+    "expectancy_rs_per_lot": -222.0,
+    "ci95_pts": [
+     -7.14,
+     0.96
+    ],
+    "profit_factor": 0.44,
+    "realised_rr": 1.04,
+    "max_drawdown_rs_per_lot": 5485.0,
+    "total_rs_per_lot": -4449.0,
+    "sharpe_daily_ann": -7.6,
+    "trades_per_day": 2.0
+   },
+   "H1": {
+    "n": 11,
+    "win_rate": 0.364,
+    "avg_win_pts": 5.24,
+    "avg_loss_pts": -7.18,
+    "expectancy_pts": -2.66,
+    "expectancy_rs_per_lot": -173.0,
+    "ci95_pts": [
+     -6.47,
+     0.93
+    ],
+    "profit_factor": 0.42,
+    "realised_rr": 0.73,
+    "max_drawdown_rs_per_lot": 2310.0,
+    "total_rs_per_lot": -1904.0,
+    "sharpe_daily_ann": -9.78,
+    "trades_per_day": 1.83
+   },
+   "H2": {
+    "n": 9,
+    "win_rate": 0.222,
+    "avg_win_pts": 16.82,
+    "avg_loss_pts": -10.4,
+    "expectancy_pts": -4.35,
+    "expectancy_rs_per_lot": -283.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.46,
+    "realised_rr": 1.62,
+    "max_drawdown_rs_per_lot": 2457.0,
+    "total_rs_per_lot": -2544.0,
+    "sharpe_daily_ann": -7.02,
+    "trades_per_day": 2.25
+   },
+   "index_proxy_expectancy_pts": -4.42,
+   "avg_premium_paid": 77.8
+  },
+  "V12_MODEL_CE|OTM1|skip0": {
+   "ALL": {
+    "n": 20,
+    "win_rate": 0.3,
+    "avg_win_pts": 9.1,
+    "avg_loss_pts": -9.45,
+    "expectancy_pts": -3.89,
+    "expectancy_rs_per_lot": -253.0,
+    "ci95_pts": [
+     -7.65,
+     0.22
+    ],
+    "profit_factor": 0.41,
+    "realised_rr": 0.96,
+    "max_drawdown_rs_per_lot": 6090.0,
+    "total_rs_per_lot": -5053.0,
+    "sharpe_daily_ann": -7.76,
+    "trades_per_day": 2.0
+   },
+   "H1": {
+    "n": 11,
+    "win_rate": 0.364,
+    "avg_win_pts": 5.24,
+    "avg_loss_pts": -7.18,
+    "expectancy_pts": -2.66,
+    "expectancy_rs_per_lot": -173.0,
+    "ci95_pts": [
+     -6.09,
+     1.16
+    ],
+    "profit_factor": 0.42,
+    "realised_rr": 0.73,
+    "max_drawdown_rs_per_lot": 2310.0,
+    "total_rs_per_lot": -1904.0,
+    "sharpe_daily_ann": -9.78,
+    "trades_per_day": 1.83
+   },
+   "H2": {
+    "n": 9,
+    "win_rate": 0.222,
+    "avg_win_pts": 16.82,
+    "avg_loss_pts": -11.73,
+    "expectancy_pts": -5.38,
+    "expectancy_rs_per_lot": -350.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.41,
+    "realised_rr": 1.43,
+    "max_drawdown_rs_per_lot": 2901.0,
+    "total_rs_per_lot": -3149.0,
+    "sharpe_daily_ann": -7.77,
+    "trades_per_day": 2.25
+   },
+   "index_proxy_expectancy_pts": -4.42,
+   "avg_premium_paid": 99.4
+  },
+  "V12_MODEL_PE|ATM|nearest": {
+   "ALL": {
+    "n": 9,
+    "win_rate": 0.333,
+    "avg_win_pts": 7.37,
+    "avg_loss_pts": -6.72,
+    "expectancy_pts": -2.02,
+    "expectancy_rs_per_lot": -132.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.55,
+    "realised_rr": 1.1,
+    "max_drawdown_rs_per_lot": 963.0,
+    "total_rs_per_lot": -1185.0,
+    "sharpe_daily_ann": -5.15,
+    "trades_per_day": 1.29
+   },
+   "H1": {
+    "n": 7,
+    "win_rate": 0.286,
+    "avg_win_pts": 7.38,
+    "avg_loss_pts": -6.98,
+    "expectancy_pts": -2.88,
+    "expectancy_rs_per_lot": -187.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.42,
+    "realised_rr": 1.06,
+    "max_drawdown_rs_per_lot": 963.0,
+    "total_rs_per_lot": -1309.0,
+    "sharpe_daily_ann": -7.79,
+    "trades_per_day": 1.4
+   },
+   "H2": {
+    "n": 2,
+    "win_rate": 0.5,
+    "avg_win_pts": 7.34,
+    "avg_loss_pts": -5.42,
+    "expectancy_pts": 0.96,
+    "expectancy_rs_per_lot": 62.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 1.35,
+    "realised_rr": 1.35,
+    "max_drawdown_rs_per_lot": 353.0,
+    "total_rs_per_lot": 125.0,
+    "sharpe_daily_ann": 1.69,
+    "trades_per_day": 1.0
+   },
+   "index_proxy_expectancy_pts": -1.96,
+   "avg_premium_paid": 51.0
+  },
+  "V12_MODEL_PE|ATM|skip0": {
+   "ALL": {
+    "n": 9,
+    "win_rate": 0.333,
+    "avg_win_pts": 8.15,
+    "avg_loss_pts": -6.57,
+    "expectancy_pts": -1.66,
+    "expectancy_rs_per_lot": -108.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.62,
+    "realised_rr": 1.24,
+    "max_drawdown_rs_per_lot": 903.0,
+    "total_rs_per_lot": -973.0,
+    "sharpe_daily_ann": -4.0,
+    "trades_per_day": 1.29
+   },
+   "H1": {
+    "n": 7,
+    "win_rate": 0.286,
+    "avg_win_pts": 7.95,
+    "avg_loss_pts": -6.8,
+    "expectancy_pts": -2.58,
+    "expectancy_rs_per_lot": -168.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.47,
+    "realised_rr": 1.17,
+    "max_drawdown_rs_per_lot": 903.0,
+    "total_rs_per_lot": -1175.0,
+    "sharpe_daily_ann": -6.67,
+    "trades_per_day": 1.4
+   },
+   "H2": {
+    "n": 2,
+    "win_rate": 0.5,
+    "avg_win_pts": 8.53,
+    "avg_loss_pts": -5.42,
+    "expectancy_pts": 1.55,
+    "expectancy_rs_per_lot": 101.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 1.57,
+    "realised_rr": 1.57,
+    "max_drawdown_rs_per_lot": 353.0,
+    "total_rs_per_lot": 202.0,
+    "sharpe_daily_ann": 2.5,
+    "trades_per_day": 1.0
+   },
+   "index_proxy_expectancy_pts": -1.96,
+   "avg_premium_paid": 99.7
+  },
+  "V12_MODEL_PE|ITM1|nearest": {
+   "ALL": {
+    "n": 9,
+    "win_rate": 0.333,
+    "avg_win_pts": 12.56,
+    "avg_loss_pts": -8.34,
+    "expectancy_pts": -1.37,
+    "expectancy_rs_per_lot": -89.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.75,
+    "realised_rr": 1.51,
+    "max_drawdown_rs_per_lot": 1329.0,
+    "total_rs_per_lot": -803.0,
+    "sharpe_daily_ann": -2.26,
+    "trades_per_day": 1.29
+   },
+   "H1": {
+    "n": 7,
+    "win_rate": 0.286,
+    "avg_win_pts": 12.34,
+    "avg_loss_pts": -8.73,
+    "expectancy_pts": -2.71,
+    "expectancy_rs_per_lot": -176.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.57,
+    "realised_rr": 1.41,
+    "max_drawdown_rs_per_lot": 1329.0,
+    "total_rs_per_lot": -1233.0,
+    "sharpe_daily_ann": -4.67,
+    "trades_per_day": 1.4
+   },
+   "H2": {
+    "n": 2,
+    "win_rate": 0.5,
+    "avg_win_pts": 13.02,
+    "avg_loss_pts": -6.39,
+    "expectancy_pts": 3.31,
+    "expectancy_rs_per_lot": 215.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 2.04,
+    "realised_rr": 2.04,
+    "max_drawdown_rs_per_lot": 415.0,
+    "total_rs_per_lot": 431.0,
+    "sharpe_daily_ann": 3.83,
+    "trades_per_day": 1.0
+   },
+   "index_proxy_expectancy_pts": -1.96,
+   "avg_premium_paid": 77.7
+  },
+  "V12_MODEL_PE|ITM1|skip0": {
+   "ALL": {
+    "n": 9,
+    "win_rate": 0.333,
+    "avg_win_pts": 9.35,
+    "avg_loss_pts": -7.52,
+    "expectancy_pts": -1.9,
+    "expectancy_rs_per_lot": -123.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.62,
+    "realised_rr": 1.24,
+    "max_drawdown_rs_per_lot": 1010.0,
+    "total_rs_per_lot": -1111.0,
+    "sharpe_daily_ann": -4.13,
+    "trades_per_day": 1.29
+   },
+   "H1": {
+    "n": 7,
+    "win_rate": 0.286,
+    "avg_win_pts": 9.38,
+    "avg_loss_pts": -7.75,
+    "expectancy_pts": -2.85,
+    "expectancy_rs_per_lot": -185.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.48,
+    "realised_rr": 1.21,
+    "max_drawdown_rs_per_lot": 1010.0,
+    "total_rs_per_lot": -1298.0,
+    "sharpe_daily_ann": -6.66,
+    "trades_per_day": 1.4
+   },
+   "H2": {
+    "n": 2,
+    "win_rate": 0.5,
+    "avg_win_pts": 9.28,
+    "avg_loss_pts": -6.39,
+    "expectancy_pts": 1.44,
+    "expectancy_rs_per_lot": 94.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 1.45,
+    "realised_rr": 1.45,
+    "max_drawdown_rs_per_lot": 415.0,
+    "total_rs_per_lot": 188.0,
+    "sharpe_daily_ann": 2.07,
+    "trades_per_day": 1.0
+   },
+   "index_proxy_expectancy_pts": -1.96,
+   "avg_premium_paid": 125.6
+  },
+  "V12_MODEL_PE|OTM1|nearest": {
+   "ALL": {
+    "n": 9,
+    "win_rate": 0.333,
+    "avg_win_pts": 2.88,
+    "avg_loss_pts": -5.12,
+    "expectancy_pts": -2.45,
+    "expectancy_rs_per_lot": -159.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.28,
+    "realised_rr": 0.56,
+    "max_drawdown_rs_per_lot": 1020.0,
+    "total_rs_per_lot": -1435.0,
+    "sharpe_daily_ann": -11.4,
+    "trades_per_day": 1.29
+   },
+   "H1": {
+    "n": 7,
+    "win_rate": 0.286,
+    "avg_win_pts": 3.06,
+    "avg_loss_pts": -5.24,
+    "expectancy_pts": -2.87,
+    "expectancy_rs_per_lot": -186.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.23,
+    "realised_rr": 0.58,
+    "max_drawdown_rs_per_lot": 890.0,
+    "total_rs_per_lot": -1305.0,
+    "sharpe_daily_ann": -14.4,
+    "trades_per_day": 1.4
+   },
+   "H2": {
+    "n": 2,
+    "win_rate": 0.5,
+    "avg_win_pts": 2.5,
+    "avg_loss_pts": -4.5,
+    "expectancy_pts": -1.0,
+    "expectancy_rs_per_lot": -65.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.55,
+    "realised_rr": 0.55,
+    "max_drawdown_rs_per_lot": 292.0,
+    "total_rs_per_lot": -130.0,
+    "sharpe_daily_ann": -3.21,
+    "trades_per_day": 1.0
+   },
+   "index_proxy_expectancy_pts": -1.96,
+   "avg_premium_paid": 33.3
+  },
+  "V12_MODEL_PE|OTM1|skip0": {
+   "ALL": {
+    "n": 9,
+    "win_rate": 0.333,
+    "avg_win_pts": 6.96,
+    "avg_loss_pts": -5.64,
+    "expectancy_pts": -1.44,
+    "expectancy_rs_per_lot": -93.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.62,
+    "realised_rr": 1.23,
+    "max_drawdown_rs_per_lot": 801.0,
+    "total_rs_per_lot": -841.0,
+    "sharpe_daily_ann": -3.86,
+    "trades_per_day": 1.29
+   },
+   "H1": {
+    "n": 7,
+    "win_rate": 0.286,
+    "avg_win_pts": 6.55,
+    "avg_loss_pts": -5.87,
+    "expectancy_pts": -2.32,
+    "expectancy_rs_per_lot": -151.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.45,
+    "realised_rr": 1.12,
+    "max_drawdown_rs_per_lot": 801.0,
+    "total_rs_per_lot": -1055.0,
+    "sharpe_daily_ann": -6.69,
+    "trades_per_day": 1.4
+   },
+   "H2": {
+    "n": 2,
+    "win_rate": 0.5,
+    "avg_win_pts": 7.79,
+    "avg_loss_pts": -4.5,
+    "expectancy_pts": 1.65,
+    "expectancy_rs_per_lot": 107.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 1.73,
+    "realised_rr": 1.73,
+    "max_drawdown_rs_per_lot": 292.0,
+    "total_rs_per_lot": 214.0,
+    "sharpe_daily_ann": 3.01,
+    "trades_per_day": 1.0
+   },
+   "index_proxy_expectancy_pts": -1.96,
+   "avg_premium_paid": 79.6
+  }
+ },
+ "model_vs_real": {
+  "ORACLE_CE|ATM|nearest": {
+   "n": 87,
+   "real": {
+    "n": 87,
+    "win_rate": 1.0,
+    "avg_win_pts": 19.66,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 19.66,
+    "expectancy_rs_per_lot": 1278.0,
+    "ci95_pts": [
+     18.01,
+     21.55
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 111175.0,
+    "sharpe_daily_ann": 39.31,
+    "trades_per_day": 21.75
+   },
+   "model_same_trades": {
+    "n": 87,
+    "win_rate": 1.0,
+    "avg_win_pts": 15.57,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 15.57,
+    "expectancy_rs_per_lot": 1012.0,
+    "ci95_pts": [
+     14.51,
+     16.65
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 88022.0,
+    "sharpe_daily_ann": 44.86,
+    "trades_per_day": 21.75
+   },
+   "mean_abs_err_entry_premium": 8.16,
+   "mean_err_pnl_pts": -4.09,
+   "corr_pnl": 0.71
+  },
+  "ORACLE_CE|ATM|skip0": {
+   "n": 115,
+   "real": {
+    "n": 115,
+    "win_rate": 1.0,
+    "avg_win_pts": 17.7,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 17.7,
+    "expectancy_rs_per_lot": 1151.0,
+    "ci95_pts": [
+     16.49,
+     19.01
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 132330.0,
+    "sharpe_daily_ann": 38.22,
+    "trades_per_day": 23.0
+   },
+   "model_same_trades": {
+    "n": 115,
+    "win_rate": 1.0,
+    "avg_win_pts": 14.81,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 14.81,
+    "expectancy_rs_per_lot": 963.0,
+    "ci95_pts": [
+     14.07,
+     15.61
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 110707.0,
+    "sharpe_daily_ann": 49.7,
+    "trades_per_day": 23.0
+   },
+   "mean_abs_err_entry_premium": 8.12,
+   "mean_err_pnl_pts": -2.89,
+   "corr_pnl": 0.589
+  },
+  "ORACLE_CE|ITM1|nearest": {
+   "n": 87,
+   "real": {
+    "n": 87,
+    "win_rate": 1.0,
+    "avg_win_pts": 22.47,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 22.47,
+    "expectancy_rs_per_lot": 1461.0,
+    "ci95_pts": [
+     20.5,
+     24.63
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 127081.0,
+    "sharpe_daily_ann": 40.93,
+    "trades_per_day": 21.75
+   },
+   "model_same_trades": {
+    "n": 87,
+    "win_rate": 1.0,
+    "avg_win_pts": 17.82,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 17.82,
+    "expectancy_rs_per_lot": 1158.0,
+    "ci95_pts": [
+     16.72,
+     19.17
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 100753.0,
+    "sharpe_daily_ann": 47.19,
+    "trades_per_day": 21.75
+   },
+   "mean_abs_err_entry_premium": 8.67,
+   "mean_err_pnl_pts": -4.66,
+   "corr_pnl": 0.735
+  },
+  "ORACLE_CE|ITM1|skip0": {
+   "n": 115,
+   "real": {
+    "n": 115,
+    "win_rate": 1.0,
+    "avg_win_pts": 19.88,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 19.88,
+    "expectancy_rs_per_lot": 1292.0,
+    "ci95_pts": [
+     18.52,
+     21.3
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 148578.0,
+    "sharpe_daily_ann": 37.22,
+    "trades_per_day": 23.0
+   },
+   "model_same_trades": {
+    "n": 115,
+    "win_rate": 1.0,
+    "avg_win_pts": 16.48,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 16.48,
+    "expectancy_rs_per_lot": 1072.0,
+    "ci95_pts": [
+     15.67,
+     17.35
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 123224.0,
+    "sharpe_daily_ann": 46.37,
+    "trades_per_day": 23.0
+   },
+   "mean_abs_err_entry_premium": 8.5,
+   "mean_err_pnl_pts": -3.39,
+   "corr_pnl": 0.577
+  },
+  "ORACLE_CE|OTM1|nearest": {
+   "n": 87,
+   "real": {
+    "n": 87,
+    "win_rate": 1.0,
+    "avg_win_pts": 16.64,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 16.64,
+    "expectancy_rs_per_lot": 1081.0,
+    "ci95_pts": [
+     15.19,
+     18.13
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 94088.0,
+    "sharpe_daily_ann": 36.32,
+    "trades_per_day": 21.75
+   },
+   "model_same_trades": {
+    "n": 87,
+    "win_rate": 1.0,
+    "avg_win_pts": 13.27,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 13.27,
+    "expectancy_rs_per_lot": 863.0,
+    "ci95_pts": [
+     12.38,
+     14.2
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 75051.0,
+    "sharpe_daily_ann": 41.01,
+    "trades_per_day": 21.75
+   },
+   "mean_abs_err_entry_premium": 7.74,
+   "mean_err_pnl_pts": -3.37,
+   "corr_pnl": 0.685
+  },
+  "ORACLE_CE|OTM1|skip0": {
+   "n": 115,
+   "real": {
+    "n": 115,
+    "win_rate": 1.0,
+    "avg_win_pts": 15.67,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 15.67,
+    "expectancy_rs_per_lot": 1019.0,
+    "ci95_pts": [
+     14.48,
+     16.9
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 117155.0,
+    "sharpe_daily_ann": 40.67,
+    "trades_per_day": 23.0
+   },
+   "model_same_trades": {
+    "n": 115,
+    "win_rate": 1.0,
+    "avg_win_pts": 13.13,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 13.13,
+    "expectancy_rs_per_lot": 853.0,
+    "ci95_pts": [
+     12.47,
+     13.93
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 98121.0,
+    "sharpe_daily_ann": 54.17,
+    "trades_per_day": 23.0
+   },
+   "mean_abs_err_entry_premium": 7.51,
+   "mean_err_pnl_pts": -2.55,
+   "corr_pnl": 0.596
+  },
+  "ORACLE_PE|ATM|nearest": {
+   "n": 81,
+   "real": {
+    "n": 81,
+    "win_rate": 1.0,
+    "avg_win_pts": 16.39,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 16.39,
+    "expectancy_rs_per_lot": 1065.0,
+    "ci95_pts": [
+     14.91,
+     17.95
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 86289.0,
+    "sharpe_daily_ann": 21.5,
+    "trades_per_day": 20.25
+   },
+   "model_same_trades": {
+    "n": 81,
+    "win_rate": 1.0,
+    "avg_win_pts": 17.56,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 17.56,
+    "expectancy_rs_per_lot": 1141.0,
+    "ci95_pts": [
+     16.1,
+     19.05
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 92430.0,
+    "sharpe_daily_ann": 19.67,
+    "trades_per_day": 20.25
+   },
+   "mean_abs_err_entry_premium": 13.86,
+   "mean_err_pnl_pts": 1.17,
+   "corr_pnl": 0.558
+  },
+  "ORACLE_PE|ATM|skip0": {
+   "n": 101,
+   "real": {
+    "n": 101,
+    "win_rate": 1.0,
+    "avg_win_pts": 15.61,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 15.61,
+    "expectancy_rs_per_lot": 1014.0,
+    "ci95_pts": [
+     14.19,
+     17.05
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 102453.0,
+    "sharpe_daily_ann": 21.89,
+    "trades_per_day": 20.2
+   },
+   "model_same_trades": {
+    "n": 101,
+    "win_rate": 1.0,
+    "avg_win_pts": 15.31,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 15.31,
+    "expectancy_rs_per_lot": 995.0,
+    "ci95_pts": [
+     14.23,
+     16.53
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 100537.0,
+    "sharpe_daily_ann": 20.47,
+    "trades_per_day": 20.2
+   },
+   "mean_abs_err_entry_premium": 17.29,
+   "mean_err_pnl_pts": -0.29,
+   "corr_pnl": 0.591
+  },
+  "ORACLE_PE|ITM1|nearest": {
+   "n": 81,
+   "real": {
+    "n": 81,
+    "win_rate": 1.0,
+    "avg_win_pts": 19.76,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 19.76,
+    "expectancy_rs_per_lot": 1284.0,
+    "ci95_pts": [
+     18.04,
+     21.48
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 104040.0,
+    "sharpe_daily_ann": 19.96,
+    "trades_per_day": 20.25
+   },
+   "model_same_trades": {
+    "n": 81,
+    "win_rate": 1.0,
+    "avg_win_pts": 21.13,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 21.13,
+    "expectancy_rs_per_lot": 1373.0,
+    "ci95_pts": [
+     19.32,
+     22.93
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 111236.0,
+    "sharpe_daily_ann": 18.55,
+    "trades_per_day": 20.25
+   },
+   "mean_abs_err_entry_premium": 15.16,
+   "mean_err_pnl_pts": 1.37,
+   "corr_pnl": 0.653
+  },
+  "ORACLE_PE|ITM1|skip0": {
+   "n": 101,
+   "real": {
+    "n": 101,
+    "win_rate": 1.0,
+    "avg_win_pts": 17.01,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 17.01,
+    "expectancy_rs_per_lot": 1106.0,
+    "ci95_pts": [
+     15.6,
+     18.6
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 111700.0,
+    "sharpe_daily_ann": 22.57,
+    "trades_per_day": 20.2
+   },
+   "model_same_trades": {
+    "n": 101,
+    "win_rate": 1.0,
+    "avg_win_pts": 16.86,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 16.86,
+    "expectancy_rs_per_lot": 1096.0,
+    "ci95_pts": [
+     15.72,
+     18.1
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 110677.0,
+    "sharpe_daily_ann": 21.16,
+    "trades_per_day": 20.2
+   },
+   "mean_abs_err_entry_premium": 18.42,
+   "mean_err_pnl_pts": -0.16,
+   "corr_pnl": 0.585
+  },
+  "ORACLE_PE|OTM1|nearest": {
+   "n": 81,
+   "real": {
+    "n": 81,
+    "win_rate": 1.0,
+    "avg_win_pts": 12.8,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 12.8,
+    "expectancy_rs_per_lot": 832.0,
+    "ci95_pts": [
+     11.54,
+     14.09
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 67396.0,
+    "sharpe_daily_ann": 23.2,
+    "trades_per_day": 20.25
+   },
+   "model_same_trades": {
+    "n": 81,
+    "win_rate": 1.0,
+    "avg_win_pts": 13.99,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 13.99,
+    "expectancy_rs_per_lot": 909.0,
+    "ci95_pts": [
+     12.87,
+     15.17
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 73646.0,
+    "sharpe_daily_ann": 21.2,
+    "trades_per_day": 20.25
+   },
+   "mean_abs_err_entry_premium": 11.5,
+   "mean_err_pnl_pts": 1.19,
+   "corr_pnl": 0.489
+  },
+  "ORACLE_PE|OTM1|skip0": {
+   "n": 101,
+   "real": {
+    "n": 101,
+    "win_rate": 1.0,
+    "avg_win_pts": 14.09,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 14.09,
+    "expectancy_rs_per_lot": 916.0,
+    "ci95_pts": [
+     12.81,
+     15.5
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 92479.0,
+    "sharpe_daily_ann": 20.86,
+    "trades_per_day": 20.2
+   },
+   "model_same_trades": {
+    "n": 101,
+    "win_rate": 1.0,
+    "avg_win_pts": 13.78,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 13.78,
+    "expectancy_rs_per_lot": 896.0,
+    "ci95_pts": [
+     12.74,
+     14.91
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 90485.0,
+    "sharpe_daily_ann": 19.68,
+    "trades_per_day": 20.2
+   },
+   "mean_abs_err_entry_premium": 15.08,
+   "mean_err_pnl_pts": -0.3,
+   "corr_pnl": 0.615
+  },
+  "RANDOM_CE|ATM|nearest": {
+   "n": 260,
+   "real": {
+    "n": 260,
+    "win_rate": 0.4,
+    "avg_win_pts": 17.68,
+    "avg_loss_pts": -14.03,
+    "expectancy_pts": -1.35,
+    "expectancy_rs_per_lot": -87.0,
+    "ci95_pts": [
+     -3.4,
+     0.73
+    ],
+    "profit_factor": 0.84,
+    "realised_rr": 1.26,
+    "max_drawdown_rs_per_lot": 53337.0,
+    "total_rs_per_lot": -22735.0,
+    "sharpe_daily_ann": -2.7,
+    "trades_per_day": 65.0
+   },
+   "model_same_trades": {
+    "n": 260,
+    "win_rate": 0.381,
+    "avg_win_pts": 14.57,
+    "avg_loss_pts": -13.64,
+    "expectancy_pts": -2.9,
+    "expectancy_rs_per_lot": -188.0,
+    "ci95_pts": [
+     -4.71,
+     -0.97
+    ],
+    "profit_factor": 0.66,
+    "realised_rr": 1.07,
+    "max_drawdown_rs_per_lot": 51654.0,
+    "total_rs_per_lot": -48953.0,
+    "sharpe_daily_ann": -7.26,
+    "trades_per_day": 65.0
+   },
+   "mean_abs_err_entry_premium": 7.52,
+   "mean_err_pnl_pts": -1.55,
+   "corr_pnl": 0.953
+  },
+  "RANDOM_CE|ATM|skip0": {
+   "n": 325,
+   "real": {
+    "n": 325,
+    "win_rate": 0.409,
+    "avg_win_pts": 16.41,
+    "avg_loss_pts": -12.63,
+    "expectancy_pts": -0.74,
+    "expectancy_rs_per_lot": -48.0,
+    "ci95_pts": [
+     -2.36,
+     0.98
+    ],
+    "profit_factor": 0.9,
+    "realised_rr": 1.3,
+    "max_drawdown_rs_per_lot": 51937.0,
+    "total_rs_per_lot": -15660.0,
+    "sharpe_daily_ann": -1.72,
+    "trades_per_day": 65.0
+   },
+   "model_same_trades": {
+    "n": 325,
+    "win_rate": 0.403,
+    "avg_win_pts": 13.81,
+    "avg_loss_pts": -13.07,
+    "expectancy_pts": -2.24,
+    "expectancy_rs_per_lot": -145.0,
+    "ci95_pts": [
+     -3.66,
+     -0.79
+    ],
+    "profit_factor": 0.71,
+    "realised_rr": 1.06,
+    "max_drawdown_rs_per_lot": 61033.0,
+    "total_rs_per_lot": -47245.0,
+    "sharpe_daily_ann": -6.04,
+    "trades_per_day": 65.0
+   },
+   "mean_abs_err_entry_premium": 8.44,
+   "mean_err_pnl_pts": -1.5,
+   "corr_pnl": 0.947
+  },
+  "RANDOM_CE|ITM1|nearest": {
+   "n": 260,
+   "real": {
+    "n": 260,
+    "win_rate": 0.4,
+    "avg_win_pts": 20.32,
+    "avg_loss_pts": -16.1,
+    "expectancy_pts": -1.53,
+    "expectancy_rs_per_lot": -100.0,
+    "ci95_pts": [
+     -3.98,
+     0.77
+    ],
+    "profit_factor": 0.84,
+    "realised_rr": 1.26,
+    "max_drawdown_rs_per_lot": 63941.0,
+    "total_rs_per_lot": -25908.0,
+    "sharpe_daily_ann": -2.59,
+    "trades_per_day": 65.0
+   },
+   "model_same_trades": {
+    "n": 260,
+    "win_rate": 0.385,
+    "avg_win_pts": 16.53,
+    "avg_loss_pts": -15.64,
+    "expectancy_pts": -3.27,
+    "expectancy_rs_per_lot": -212.0,
+    "ci95_pts": [
+     -5.31,
+     -1.2
+    ],
+    "profit_factor": 0.66,
+    "realised_rr": 1.06,
+    "max_drawdown_rs_per_lot": 61488.0,
+    "total_rs_per_lot": -55222.0,
+    "sharpe_daily_ann": -6.84,
+    "trades_per_day": 65.0
+   },
+   "mean_abs_err_entry_premium": 7.97,
+   "mean_err_pnl_pts": -1.73,
+   "corr_pnl": 0.956
+  },
+  "RANDOM_CE|ITM1|skip0": {
+   "n": 325,
+   "real": {
+    "n": 325,
+    "win_rate": 0.415,
+    "avg_win_pts": 18.22,
+    "avg_loss_pts": -13.76,
+    "expectancy_pts": -0.48,
+    "expectancy_rs_per_lot": -31.0,
+    "ci95_pts": [
+     -2.35,
+     1.38
+    ],
+    "profit_factor": 0.94,
+    "realised_rr": 1.32,
+    "max_drawdown_rs_per_lot": 55117.0,
+    "total_rs_per_lot": -10055.0,
+    "sharpe_daily_ann": -1.01,
+    "trades_per_day": 65.0
+   },
+   "model_same_trades": {
+    "n": 325,
+    "win_rate": 0.403,
+    "avg_win_pts": 15.41,
+    "avg_loss_pts": -14.04,
+    "expectancy_pts": -2.17,
+    "expectancy_rs_per_lot": -141.0,
+    "ci95_pts": [
+     -3.71,
+     -0.49
+    ],
+    "profit_factor": 0.74,
+    "realised_rr": 1.1,
+    "max_drawdown_rs_per_lot": 60901.0,
+    "total_rs_per_lot": -45757.0,
+    "sharpe_daily_ann": -5.42,
+    "trades_per_day": 65.0
+   },
+   "mean_abs_err_entry_premium": 9.12,
+   "mean_err_pnl_pts": -1.69,
+   "corr_pnl": 0.946
+  },
+  "RANDOM_CE|OTM1|nearest": {
+   "n": 260,
+   "real": {
+    "n": 260,
+    "win_rate": 0.392,
+    "avg_win_pts": 15.22,
+    "avg_loss_pts": -11.79,
+    "expectancy_pts": -1.19,
+    "expectancy_rs_per_lot": -78.0,
+    "ci95_pts": [
+     -2.98,
+     0.74
+    ],
+    "profit_factor": 0.83,
+    "realised_rr": 1.29,
+    "max_drawdown_rs_per_lot": 43261.0,
+    "total_rs_per_lot": -20156.0,
+    "sharpe_daily_ann": -2.92,
+    "trades_per_day": 65.0
+   },
+   "model_same_trades": {
+    "n": 260,
+    "win_rate": 0.381,
+    "avg_win_pts": 12.41,
+    "avg_loss_pts": -11.66,
+    "expectancy_pts": -2.5,
+    "expectancy_rs_per_lot": -162.0,
+    "ci95_pts": [
+     -3.87,
+     -0.83
+    ],
+    "profit_factor": 0.65,
+    "realised_rr": 1.06,
+    "max_drawdown_rs_per_lot": 42623.0,
+    "total_rs_per_lot": -42215.0,
+    "sharpe_daily_ann": -7.84,
+    "trades_per_day": 65.0
+   },
+   "mean_abs_err_entry_premium": 7.24,
+   "mean_err_pnl_pts": -1.31,
+   "corr_pnl": 0.949
+  },
+  "RANDOM_CE|OTM1|skip0": {
+   "n": 325,
+   "real": {
+    "n": 325,
+    "win_rate": 0.409,
+    "avg_win_pts": 14.48,
+    "avg_loss_pts": -11.61,
+    "expectancy_pts": -0.93,
+    "expectancy_rs_per_lot": -61.0,
+    "ci95_pts": [
+     -2.44,
+     0.75
+    ],
+    "profit_factor": 0.86,
+    "realised_rr": 1.25,
+    "max_drawdown_rs_per_lot": 49115.0,
+    "total_rs_per_lot": -19735.0,
+    "sharpe_daily_ann": -2.37,
+    "trades_per_day": 65.0
+   },
+   "model_same_trades": {
+    "n": 325,
+    "win_rate": 0.403,
+    "avg_win_pts": 12.21,
+    "avg_loss_pts": -12.1,
+    "expectancy_pts": -2.3,
+    "expectancy_rs_per_lot": -150.0,
+    "ci95_pts": [
+     -3.6,
+     -0.87
+    ],
+    "profit_factor": 0.68,
+    "realised_rr": 1.01,
+    "max_drawdown_rs_per_lot": 61075.0,
+    "total_rs_per_lot": -48641.0,
+    "sharpe_daily_ann": -6.74,
+    "trades_per_day": 65.0
+   },
+   "mean_abs_err_entry_premium": 7.31,
+   "mean_err_pnl_pts": -1.37,
+   "corr_pnl": 0.946
+  },
+  "RANDOM_PE|ATM|nearest": {
+   "n": 260,
+   "real": {
+    "n": 260,
+    "win_rate": 0.385,
+    "avg_win_pts": 14.32,
+    "avg_loss_pts": -14.65,
+    "expectancy_pts": -3.51,
+    "expectancy_rs_per_lot": -228.0,
+    "ci95_pts": [
+     -5.36,
+     -1.83
+    ],
+    "profit_factor": 0.61,
+    "realised_rr": 0.98,
+    "max_drawdown_rs_per_lot": 93535.0,
+    "total_rs_per_lot": -59298.0,
+    "sharpe_daily_ann": -6.95,
+    "trades_per_day": 65.0
+   },
+   "model_same_trades": {
+    "n": 260,
+    "win_rate": 0.385,
+    "avg_win_pts": 15.63,
+    "avg_loss_pts": -11.28,
+    "expectancy_pts": -0.93,
+    "expectancy_rs_per_lot": -61.0,
+    "ci95_pts": [
+     -2.66,
+     0.82
+    ],
+    "profit_factor": 0.87,
+    "realised_rr": 1.39,
+    "max_drawdown_rs_per_lot": 65582.0,
+    "total_rs_per_lot": -15768.0,
+    "sharpe_daily_ann": -1.88,
+    "trades_per_day": 65.0
+   },
+   "mean_abs_err_entry_premium": 15.0,
+   "mean_err_pnl_pts": 2.58,
+   "corr_pnl": 0.945
+  },
+  "RANDOM_PE|ATM|skip0": {
+   "n": 325,
+   "real": {
+    "n": 325,
+    "win_rate": 0.372,
+    "avg_win_pts": 14.42,
+    "avg_loss_pts": -13.87,
+    "expectancy_pts": -3.34,
+    "expectancy_rs_per_lot": -217.0,
+    "ci95_pts": [
+     -4.9,
+     -1.68
+    ],
+    "profit_factor": 0.62,
+    "realised_rr": 1.04,
+    "max_drawdown_rs_per_lot": 99692.0,
+    "total_rs_per_lot": -70522.0,
+    "sharpe_daily_ann": -7.38,
+    "trades_per_day": 65.0
+   },
+   "model_same_trades": {
+    "n": 325,
+    "win_rate": 0.385,
+    "avg_win_pts": 13.76,
+    "avg_loss_pts": -11.12,
+    "expectancy_pts": -1.55,
+    "expectancy_rs_per_lot": -101.0,
+    "ci95_pts": [
+     -2.94,
+     -0.2
+    ],
+    "profit_factor": 0.77,
+    "realised_rr": 1.24,
+    "max_drawdown_rs_per_lot": 68441.0,
+    "total_rs_per_lot": -32763.0,
+    "sharpe_daily_ann": -3.59,
+    "trades_per_day": 65.0
+   },
+   "mean_abs_err_entry_premium": 17.45,
+   "mean_err_pnl_pts": 1.79,
+   "corr_pnl": 0.94
+  },
+  "RANDOM_PE|ITM1|nearest": {
+   "n": 260,
+   "real": {
+    "n": 260,
+    "win_rate": 0.385,
+    "avg_win_pts": 17.65,
+    "avg_loss_pts": -16.56,
+    "expectancy_pts": -3.4,
+    "expectancy_rs_per_lot": -221.0,
+    "ci95_pts": [
+     -5.49,
+     -1.16
+    ],
+    "profit_factor": 0.67,
+    "realised_rr": 1.07,
+    "max_drawdown_rs_per_lot": 103490.0,
+    "total_rs_per_lot": -57534.0,
+    "sharpe_daily_ann": -5.58,
+    "trades_per_day": 65.0
+   },
+   "model_same_trades": {
+    "n": 260,
+    "win_rate": 0.396,
+    "avg_win_pts": 18.54,
+    "avg_loss_pts": -12.88,
+    "expectancy_pts": -0.43,
+    "expectancy_rs_per_lot": -28.0,
+    "ci95_pts": [
+     -2.45,
+     1.7
+    ],
+    "profit_factor": 0.94,
+    "realised_rr": 1.44,
+    "max_drawdown_rs_per_lot": 71874.0,
+    "total_rs_per_lot": -7311.0,
+    "sharpe_daily_ann": -0.72,
+    "trades_per_day": 65.0
+   },
+   "mean_abs_err_entry_premium": 16.39,
+   "mean_err_pnl_pts": 2.97,
+   "corr_pnl": 0.951
+  },
+  "RANDOM_PE|ITM1|skip0": {
+   "n": 325,
+   "real": {
+    "n": 325,
+    "win_rate": 0.372,
+    "avg_win_pts": 15.72,
+    "avg_loss_pts": -15.21,
+    "expectancy_pts": -3.69,
+    "expectancy_rs_per_lot": -240.0,
+    "ci95_pts": [
+     -5.51,
+     -2.03
+    ],
+    "profit_factor": 0.61,
+    "realised_rr": 1.03,
+    "max_drawdown_rs_per_lot": 109456.0,
+    "total_rs_per_lot": -78029.0,
+    "sharpe_daily_ann": -7.42,
+    "trades_per_day": 65.0
+   },
+   "model_same_trades": {
+    "n": 325,
+    "win_rate": 0.385,
+    "avg_win_pts": 15.16,
+    "avg_loss_pts": -12.15,
+    "expectancy_pts": -1.65,
+    "expectancy_rs_per_lot": -107.0,
+    "ci95_pts": [
+     -3.16,
+     -0.16
+    ],
+    "profit_factor": 0.78,
+    "realised_rr": 1.25,
+    "max_drawdown_rs_per_lot": 73419.0,
+    "total_rs_per_lot": -34822.0,
+    "sharpe_daily_ann": -3.5,
+    "trades_per_day": 65.0
+   },
+   "mean_abs_err_entry_premium": 18.61,
+   "mean_err_pnl_pts": 2.05,
+   "corr_pnl": 0.942
+  },
+  "RANDOM_PE|OTM1|nearest": {
+   "n": 260,
+   "real": {
+    "n": 260,
+    "win_rate": 0.373,
+    "avg_win_pts": 11.29,
+    "avg_loss_pts": -12.52,
+    "expectancy_pts": -3.64,
+    "expectancy_rs_per_lot": -236.0,
+    "ci95_pts": [
+     -5.25,
+     -2.07
+    ],
+    "profit_factor": 0.54,
+    "realised_rr": 0.9,
+    "max_drawdown_rs_per_lot": 83088.0,
+    "total_rs_per_lot": -61468.0,
+    "sharpe_daily_ann": -9.07,
+    "trades_per_day": 65.0
+   },
+   "model_same_trades": {
+    "n": 260,
+    "win_rate": 0.381,
+    "avg_win_pts": 12.37,
+    "avg_loss_pts": -9.91,
+    "expectancy_pts": -1.43,
+    "expectancy_rs_per_lot": -93.0,
+    "ci95_pts": [
+     -2.85,
+     -0.08
+    ],
+    "profit_factor": 0.77,
+    "realised_rr": 1.25,
+    "max_drawdown_rs_per_lot": 59541.0,
+    "total_rs_per_lot": -24114.0,
+    "sharpe_daily_ann": -3.59,
+    "trades_per_day": 65.0
+   },
+   "mean_abs_err_entry_premium": 12.76,
+   "mean_err_pnl_pts": 2.21,
+   "corr_pnl": 0.935
+  },
+  "RANDOM_PE|OTM1|skip0": {
+   "n": 325,
+   "real": {
+    "n": 325,
+    "win_rate": 0.372,
+    "avg_win_pts": 13.05,
+    "avg_loss_pts": -12.51,
+    "expectancy_pts": -3.0,
+    "expectancy_rs_per_lot": -195.0,
+    "ci95_pts": [
+     -4.42,
+     -1.43
+    ],
+    "profit_factor": 0.62,
+    "realised_rr": 1.04,
+    "max_drawdown_rs_per_lot": 89943.0,
+    "total_rs_per_lot": -63312.0,
+    "sharpe_daily_ann": -7.36,
+    "trades_per_day": 65.0
+   },
+   "model_same_trades": {
+    "n": 325,
+    "win_rate": 0.385,
+    "avg_win_pts": 12.38,
+    "avg_loss_pts": -10.12,
+    "expectancy_pts": -1.47,
+    "expectancy_rs_per_lot": -95.0,
+    "ci95_pts": [
+     -2.68,
+     -0.14
+    ],
+    "profit_factor": 0.76,
+    "realised_rr": 1.22,
+    "max_drawdown_rs_per_lot": 63915.0,
+    "total_rs_per_lot": -31011.0,
+    "sharpe_daily_ann": -3.72,
+    "trades_per_day": 65.0
+   },
+   "mean_abs_err_entry_premium": 15.51,
+   "mean_err_pnl_pts": 1.53,
+   "corr_pnl": 0.939
+  },
+  "STAGE_EARLY_UP|ATM|skip0": {
+   "n": 5,
+   "real": {
+    "n": 5,
+    "win_rate": 0.0,
+    "avg_win_pts": 0.0,
+    "avg_loss_pts": -12.32,
+    "expectancy_pts": -12.32,
+    "expectancy_rs_per_lot": -801.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 3484.0,
+    "total_rs_per_lot": -4004.0,
+    "sharpe_daily_ann": -25.24,
+    "trades_per_day": 1.25
+   },
+   "model_same_trades": {
+    "n": 5,
+    "win_rate": 0.0,
+    "avg_win_pts": 0.0,
+    "avg_loss_pts": -12.42,
+    "expectancy_pts": -12.42,
+    "expectancy_rs_per_lot": -808.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 3230.0,
+    "total_rs_per_lot": -4038.0,
+    "sharpe_daily_ann": -38.63,
+    "trades_per_day": 1.25
+   },
+   "mean_abs_err_entry_premium": 6.99,
+   "mean_err_pnl_pts": -0.1,
+   "corr_pnl": 0.774
+  },
+  "STAGE_EARLY_UP|ITM1|skip0": {
+   "n": 5,
+   "real": {
+    "n": 5,
+    "win_rate": 0.0,
+    "avg_win_pts": 0.0,
+    "avg_loss_pts": -13.12,
+    "expectancy_pts": -13.12,
+    "expectancy_rs_per_lot": -853.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 3744.0,
+    "total_rs_per_lot": -4264.0,
+    "sharpe_daily_ann": -23.56,
+    "trades_per_day": 1.25
+   },
+   "model_same_trades": {
+    "n": 5,
+    "win_rate": 0.0,
+    "avg_win_pts": 0.0,
+    "avg_loss_pts": -13.53,
+    "expectancy_pts": -13.53,
+    "expectancy_rs_per_lot": -879.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 3538.0,
+    "total_rs_per_lot": -4397.0,
+    "sharpe_daily_ann": -37.11,
+    "trades_per_day": 1.25
+   },
+   "mean_abs_err_entry_premium": 7.5,
+   "mean_err_pnl_pts": -0.41,
+   "corr_pnl": 0.826
+  },
+  "STAGE_EARLY_UP|OTM1|skip0": {
+   "n": 5,
+   "real": {
+    "n": 5,
+    "win_rate": 0.0,
+    "avg_win_pts": 0.0,
+    "avg_loss_pts": -10.9,
+    "expectancy_pts": -10.9,
+    "expectancy_rs_per_lot": -708.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 3102.0,
+    "total_rs_per_lot": -3542.0,
+    "sharpe_daily_ann": -24.5,
+    "trades_per_day": 1.25
+   },
+   "model_same_trades": {
+    "n": 5,
+    "win_rate": 0.0,
+    "avg_win_pts": 0.0,
+    "avg_loss_pts": -11.29,
+    "expectancy_pts": -11.29,
+    "expectancy_rs_per_lot": -734.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 2915.0,
+    "total_rs_per_lot": -3670.0,
+    "sharpe_daily_ann": -40.77,
+    "trades_per_day": 1.25
+   },
+   "mean_abs_err_entry_premium": 6.42,
+   "mean_err_pnl_pts": -0.4,
+   "corr_pnl": 0.734
+  }
+ },
+ "by_dte": {
+  "RANDOM_CE": {
+   "0": {
+    "n": 5070,
+    "win_rate": 0.321,
+    "avg_win_pts": 11.96,
+    "avg_loss_pts": -9.88,
+    "expectancy_pts": -2.86,
+    "expectancy_rs_per_lot": -186.0,
+    "ci95_pts": [
+     -3.16,
+     -2.55
+    ],
+    "profit_factor": 0.57,
+    "realised_rr": 1.21,
+    "max_drawdown_rs_per_lot": 944430.0,
+    "total_rs_per_lot": -942872.0,
+    "sharpe_daily_ann": -15.98,
+    "trades_per_day": 65.0
+   },
+   "1": {
+    "n": 5010,
+    "win_rate": 0.349,
+    "avg_win_pts": 10.73,
+    "avg_loss_pts": -9.39,
+    "expectancy_pts": -2.36,
+    "expectancy_rs_per_lot": -153.0,
+    "ci95_pts": [
+     -2.66,
+     -2.07
+    ],
+    "profit_factor": 0.61,
+    "realised_rr": 1.14,
+    "max_drawdown_rs_per_lot": 778407.0,
+    "total_rs_per_lot": -768834.0,
+    "sharpe_daily_ann": -14.72,
+    "trades_per_day": 64.23
+   },
+   "2": {
+    "n": 5069,
+    "win_rate": 0.353,
+    "avg_win_pts": 10.98,
+    "avg_loss_pts": -9.97,
+    "expectancy_pts": -2.58,
+    "expectancy_rs_per_lot": -168.0,
+    "ci95_pts": [
+     -2.86,
+     -2.28
+    ],
+    "profit_factor": 0.6,
+    "realised_rr": 1.1,
+    "max_drawdown_rs_per_lot": 867103.0,
+    "total_rs_per_lot": -850984.0,
+    "sharpe_daily_ann": -16.52,
+    "trades_per_day": 64.99
+   },
+   "3": {
+    "n": 4940,
+    "win_rate": 0.345,
+    "avg_win_pts": 11.42,
+    "avg_loss_pts": -10.0,
+    "expectancy_pts": -2.6,
+    "expectancy_rs_per_lot": -169.0,
+    "ci95_pts": [
+     -2.92,
+     -2.3
+    ],
+    "profit_factor": 0.6,
+    "realised_rr": 1.14,
+    "max_drawdown_rs_per_lot": 858327.0,
+    "total_rs_per_lot": -836092.0,
+    "sharpe_daily_ann": -16.86,
+    "trades_per_day": 65.0
+   },
+   "4": {
+    "n": 3655,
+    "win_rate": 0.375,
+    "avg_win_pts": 10.61,
+    "avg_loss_pts": -9.91,
+    "expectancy_pts": -2.22,
+    "expectancy_rs_per_lot": -144.0,
+    "ci95_pts": [
+     -2.57,
+     -1.88
+    ],
+    "profit_factor": 0.64,
+    "realised_rr": 1.07,
+    "max_drawdown_rs_per_lot": 546874.0,
+    "total_rs_per_lot": -526829.0,
+    "sharpe_daily_ann": -12.21,
+    "trades_per_day": 64.12
+   },
+   "5": {
+    "n": 65,
+    "win_rate": 0.338,
+    "avg_win_pts": 14.4,
+    "avg_loss_pts": -12.33,
+    "expectancy_pts": -3.28,
+    "expectancy_rs_per_lot": -213.0,
+    "ci95_pts": [
+     -6.25,
+     0.13
+    ],
+    "profit_factor": 0.6,
+    "realised_rr": 1.17,
+    "max_drawdown_rs_per_lot": 16980.0,
+    "total_rs_per_lot": -13876.0,
+    "sharpe_daily_ann": null,
+    "trades_per_day": 65.0
+   }
+  },
+  "RANDOM_PE": {
+   "0": {
+    "n": 5070,
+    "win_rate": 0.393,
+    "avg_win_pts": 11.21,
+    "avg_loss_pts": -9.96,
+    "expectancy_pts": -1.64,
+    "expectancy_rs_per_lot": -107.0,
+    "ci95_pts": [
+     -1.97,
+     -1.33
+    ],
+    "profit_factor": 0.73,
+    "realised_rr": 1.13,
+    "max_drawdown_rs_per_lot": 587505.0,
+    "total_rs_per_lot": -541132.0,
+    "sharpe_daily_ann": -8.77,
+    "trades_per_day": 65.0
+   },
+   "1": {
+    "n": 5010,
+    "win_rate": 0.36,
+    "avg_win_pts": 9.84,
+    "avg_loss_pts": -9.09,
+    "expectancy_pts": -2.28,
+    "expectancy_rs_per_lot": -148.0,
+    "ci95_pts": [
+     -2.55,
+     -2.01
+    ],
+    "profit_factor": 0.61,
+    "realised_rr": 1.08,
+    "max_drawdown_rs_per_lot": 743442.0,
+    "total_rs_per_lot": -742527.0,
+    "sharpe_daily_ann": -14.45,
+    "trades_per_day": 64.23
+   },
+   "2": {
+    "n": 5069,
+    "win_rate": 0.373,
+    "avg_win_pts": 10.09,
+    "avg_loss_pts": -9.13,
+    "expectancy_pts": -1.96,
+    "expectancy_rs_per_lot": -127.0,
+    "ci95_pts": [
+     -2.24,
+     -1.67
+    ],
+    "profit_factor": 0.66,
+    "realised_rr": 1.11,
+    "max_drawdown_rs_per_lot": 650043.0,
+    "total_rs_per_lot": -644551.0,
+    "sharpe_daily_ann": -12.64,
+    "trades_per_day": 64.99
+   },
+   "3": {
+    "n": 4940,
+    "win_rate": 0.396,
+    "avg_win_pts": 9.84,
+    "avg_loss_pts": -9.23,
+    "expectancy_pts": -1.67,
+    "expectancy_rs_per_lot": -109.0,
+    "ci95_pts": [
+     -1.95,
+     -1.39
+    ],
+    "profit_factor": 0.7,
+    "realised_rr": 1.07,
+    "max_drawdown_rs_per_lot": 554630.0,
+    "total_rs_per_lot": -537648.0,
+    "sharpe_daily_ann": -11.62,
+    "trades_per_day": 65.0
+   },
+   "4": {
+    "n": 3655,
+    "win_rate": 0.354,
+    "avg_win_pts": 9.85,
+    "avg_loss_pts": -8.89,
+    "expectancy_pts": -2.26,
+    "expectancy_rs_per_lot": -147.0,
+    "ci95_pts": [
+     -2.57,
+     -1.95
+    ],
+    "profit_factor": 0.61,
+    "realised_rr": 1.11,
+    "max_drawdown_rs_per_lot": 553676.0,
+    "total_rs_per_lot": -536758.0,
+    "sharpe_daily_ann": -12.5,
+    "trades_per_day": 64.12
+   },
+   "5": {
+    "n": 65,
+    "win_rate": 0.4,
+    "avg_win_pts": 12.9,
+    "avg_loss_pts": -11.05,
+    "expectancy_pts": -1.47,
+    "expectancy_rs_per_lot": -95.0,
+    "ci95_pts": [
+     -4.25,
+     1.55
+    ],
+    "profit_factor": 0.78,
+    "realised_rr": 1.17,
+    "max_drawdown_rs_per_lot": 14704.0,
+    "total_rs_per_lot": -6195.0,
+    "sharpe_daily_ann": null,
+    "trades_per_day": 65.0
+   }
+  },
+  "V12_MODEL_CE": {
+   "0": {
+    "n": 3,
+    "win_rate": 0.0,
+    "avg_win_pts": 0.0,
+    "avg_loss_pts": -12.4,
+    "expectancy_pts": -12.4,
+    "expectancy_rs_per_lot": -806.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 1468.0,
+    "total_rs_per_lot": -2418.0,
+    "sharpe_daily_ann": null,
+    "trades_per_day": 3.0
+   },
+   "1": {
+    "n": 10,
+    "win_rate": 0.3,
+    "avg_win_pts": 15.59,
+    "avg_loss_pts": -9.42,
+    "expectancy_pts": -1.92,
+    "expectancy_rs_per_lot": -125.0,
+    "ci95_pts": [
+     -9.27,
+     6.12
+    ],
+    "profit_factor": 0.71,
+    "realised_rr": 1.66,
+    "max_drawdown_rs_per_lot": 2567.0,
+    "total_rs_per_lot": -1245.0,
+    "sharpe_daily_ann": -3.47,
+    "trades_per_day": 2.0
+   },
+   "2": {
+    "n": 3,
+    "win_rate": 0.667,
+    "avg_win_pts": 4.71,
+    "avg_loss_pts": -10.19,
+    "expectancy_pts": -0.26,
+    "expectancy_rs_per_lot": -17.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.92,
+    "realised_rr": 0.46,
+    "max_drawdown_rs_per_lot": 662.0,
+    "total_rs_per_lot": -50.0,
+    "sharpe_daily_ann": -0.44,
+    "trades_per_day": 1.5
+   },
+   "3": {
+    "n": 4,
+    "win_rate": 0.25,
+    "avg_win_pts": 9.03,
+    "avg_loss_pts": -11.32,
+    "expectancy_pts": -6.23,
+    "expectancy_rs_per_lot": -405.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.27,
+    "realised_rr": 0.8,
+    "max_drawdown_rs_per_lot": 1595.0,
+    "total_rs_per_lot": -1620.0,
+    "sharpe_daily_ann": -11.58,
+    "trades_per_day": 2.0
+   }
+  },
+  "V12_MODEL_PE": {
+   "0": {
+    "n": 3,
+    "win_rate": 0.667,
+    "avg_win_pts": 8.94,
+    "avg_loss_pts": -8.68,
+    "expectancy_pts": 3.06,
+    "expectancy_rs_per_lot": 199.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 2.06,
+    "realised_rr": 1.03,
+    "max_drawdown_rs_per_lot": 564.0,
+    "total_rs_per_lot": 597.0,
+    "sharpe_daily_ann": 4.73,
+    "trades_per_day": 1.0
+   },
+   "1": {
+    "n": 5,
+    "win_rate": 0.2,
+    "avg_win_pts": 4.23,
+    "avg_loss_pts": -6.12,
+    "expectancy_pts": -4.05,
+    "expectancy_rs_per_lot": -263.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.17,
+    "realised_rr": 0.69,
+    "max_drawdown_rs_per_lot": 1179.0,
+    "total_rs_per_lot": -1317.0,
+    "sharpe_daily_ann": -62.0,
+    "trades_per_day": 1.67
+   },
+   "3": {
+    "n": 1,
+    "win_rate": 0.0,
+    "avg_win_pts": 0.0,
+    "avg_loss_pts": -7.15,
+    "expectancy_pts": -7.15,
+    "expectancy_rs_per_lot": -465.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": -465.0,
+    "sharpe_daily_ann": null,
+    "trades_per_day": 1.0
+   }
+  },
+  "ORACLE_CE": {
+   "0": {
+    "n": 1484,
+    "win_rate": 1.0,
+    "avg_win_pts": 12.6,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 12.6,
+    "expectancy_rs_per_lot": 819.0,
+    "ci95_pts": [
+     12.26,
+     12.94
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 1215456.0,
+    "sharpe_daily_ann": 24.87,
+    "trades_per_day": 19.03
+   },
+   "1": {
+    "n": 1504,
+    "win_rate": 1.0,
+    "avg_win_pts": 11.75,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 11.75,
+    "expectancy_rs_per_lot": 764.0,
+    "ci95_pts": [
+     11.45,
+     12.04
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 1148848.0,
+    "sharpe_daily_ann": 25.32,
+    "trades_per_day": 19.28
+   },
+   "2": {
+    "n": 1524,
+    "win_rate": 1.0,
+    "avg_win_pts": 12.09,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 12.09,
+    "expectancy_rs_per_lot": 786.0,
+    "ci95_pts": [
+     11.83,
+     12.37
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 1197621.0,
+    "sharpe_daily_ann": 31.99,
+    "trades_per_day": 19.54
+   },
+   "3": {
+    "n": 1437,
+    "win_rate": 1.0,
+    "avg_win_pts": 12.53,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 12.53,
+    "expectancy_rs_per_lot": 815.0,
+    "ci95_pts": [
+     12.29,
+     12.76
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 1170663.0,
+    "sharpe_daily_ann": 32.52,
+    "trades_per_day": 18.91
+   },
+   "4": {
+    "n": 1121,
+    "win_rate": 1.0,
+    "avg_win_pts": 11.81,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 11.81,
+    "expectancy_rs_per_lot": 767.0,
+    "ci95_pts": [
+     11.51,
+     12.1
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 860340.0,
+    "sharpe_daily_ann": 33.31,
+    "trades_per_day": 19.67
+   },
+   "5": {
+    "n": 21,
+    "win_rate": 1.0,
+    "avg_win_pts": 14.8,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 14.8,
+    "expectancy_rs_per_lot": 962.0,
+    "ci95_pts": [
+     13.2,
+     16.48
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 20196.0,
+    "sharpe_daily_ann": null,
+    "trades_per_day": 21.0
+   }
+  },
+  "ORACLE_PE": {
+   "0": {
+    "n": 1825,
+    "win_rate": 1.0,
+    "avg_win_pts": 11.74,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 11.74,
+    "expectancy_rs_per_lot": 763.0,
+    "ci95_pts": [
+     11.44,
+     12.06
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 1392654.0,
+    "sharpe_daily_ann": 32.27,
+    "trades_per_day": 23.4
+   },
+   "1": {
+    "n": 1556,
+    "win_rate": 1.0,
+    "avg_win_pts": 10.64,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 10.64,
+    "expectancy_rs_per_lot": 692.0,
+    "ci95_pts": [
+     10.36,
+     10.9
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 1076156.0,
+    "sharpe_daily_ann": 28.75,
+    "trades_per_day": 19.95
+   },
+   "2": {
+    "n": 1639,
+    "win_rate": 1.0,
+    "avg_win_pts": 10.96,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 10.96,
+    "expectancy_rs_per_lot": 712.0,
+    "ci95_pts": [
+     10.71,
+     11.21
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 1167419.0,
+    "sharpe_daily_ann": 27.25,
+    "trades_per_day": 21.01
+   },
+   "3": {
+    "n": 1699,
+    "win_rate": 1.0,
+    "avg_win_pts": 10.68,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 10.68,
+    "expectancy_rs_per_lot": 694.0,
+    "ci95_pts": [
+     10.45,
+     10.89
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 1179154.0,
+    "sharpe_daily_ann": 32.56,
+    "trades_per_day": 22.36
+   },
+   "4": {
+    "n": 1125,
+    "win_rate": 1.0,
+    "avg_win_pts": 10.7,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 10.7,
+    "expectancy_rs_per_lot": 696.0,
+    "ci95_pts": [
+     10.46,
+     10.94
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 782563.0,
+    "sharpe_daily_ann": 26.38,
+    "trades_per_day": 19.74
+   },
+   "5": {
+    "n": 23,
+    "win_rate": 1.0,
+    "avg_win_pts": 13.99,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 13.99,
+    "expectancy_rs_per_lot": 910.0,
+    "ci95_pts": [
+     12.38,
+     15.75
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 20921.0,
+    "sharpe_daily_ann": null,
+    "trades_per_day": 23.0
+   }
+  }
+ },
+ "by_hour": {
+  "RANDOM_CE": {
+   "9": {
+    "n": 2562,
+    "win_rate": 0.365,
+    "avg_win_pts": 14.66,
+    "avg_loss_pts": -12.14,
+    "expectancy_pts": -2.37,
+    "expectancy_rs_per_lot": -154.0,
+    "ci95_pts": [
+     -2.87,
+     -1.83
+    ],
+    "profit_factor": 0.69,
+    "realised_rr": 1.21,
+    "max_drawdown_rs_per_lot": 432033.0,
+    "total_rs_per_lot": -394398.0,
+    "sharpe_daily_ann": -4.62,
+    "trades_per_day": 7.0
+   },
+   "10": {
+    "n": 4392,
+    "win_rate": 0.343,
+    "avg_win_pts": 12.8,
+    "avg_loss_pts": -10.96,
+    "expectancy_pts": -2.82,
+    "expectancy_rs_per_lot": -183.0,
+    "ci95_pts": [
+     -3.16,
+     -2.46
+    ],
+    "profit_factor": 0.61,
+    "realised_rr": 1.17,
+    "max_drawdown_rs_per_lot": 824410.0,
+    "total_rs_per_lot": -805181.0,
+    "sharpe_daily_ann": -7.03,
+    "trades_per_day": 12.0
+   },
+   "11": {
+    "n": 4393,
+    "win_rate": 0.356,
+    "avg_win_pts": 10.92,
+    "avg_loss_pts": -9.59,
+    "expectancy_pts": -2.29,
+    "expectancy_rs_per_lot": -149.0,
+    "ci95_pts": [
+     -2.64,
+     -2.0
+    ],
+    "profit_factor": 0.63,
+    "realised_rr": 1.14,
+    "max_drawdown_rs_per_lot": 677416.0,
+    "total_rs_per_lot": -653617.0,
+    "sharpe_daily_ann": -6.41,
+    "trades_per_day": 11.97
+   },
+   "12": {
+    "n": 4391,
+    "win_rate": 0.349,
+    "avg_win_pts": 9.68,
+    "avg_loss_pts": -9.1,
+    "expectancy_pts": -2.54,
+    "expectancy_rs_per_lot": -165.0,
+    "ci95_pts": [
+     -2.84,
+     -2.26
+    ],
+    "profit_factor": 0.57,
+    "realised_rr": 1.06,
+    "max_drawdown_rs_per_lot": 731461.0,
+    "total_rs_per_lot": -724343.0,
+    "sharpe_daily_ann": -8.21,
+    "trades_per_day": 12.0
+   },
+   "13": {
+    "n": 4396,
+    "win_rate": 0.336,
+    "avg_win_pts": 9.61,
+    "avg_loss_pts": -8.91,
+    "expectancy_pts": -2.69,
+    "expectancy_rs_per_lot": -175.0,
+    "ci95_pts": [
+     -2.97,
+     -2.43
+    ],
+    "profit_factor": 0.55,
+    "realised_rr": 1.08,
+    "max_drawdown_rs_per_lot": 780563.0,
+    "total_rs_per_lot": -768530.0,
+    "sharpe_daily_ann": -9.52,
+    "trades_per_day": 11.98
+   },
+   "14": {
+    "n": 3675,
+    "win_rate": 0.34,
+    "avg_win_pts": 10.53,
+    "avg_loss_pts": -9.19,
+    "expectancy_pts": -2.48,
+    "expectancy_rs_per_lot": -161.0,
+    "ci95_pts": [
+     -2.8,
+     -2.17
+    ],
+    "profit_factor": 0.59,
+    "realised_rr": 1.15,
+    "max_drawdown_rs_per_lot": 594261.0,
+    "total_rs_per_lot": -593418.0,
+    "sharpe_daily_ann": -8.2,
+    "trades_per_day": 9.99
+   }
+  },
+  "RANDOM_PE": {
+   "9": {
+    "n": 2562,
+    "win_rate": 0.381,
+    "avg_win_pts": 14.37,
+    "avg_loss_pts": -11.35,
+    "expectancy_pts": -1.54,
+    "expectancy_rs_per_lot": -100.0,
+    "ci95_pts": [
+     -2.07,
+     -1.01
+    ],
+    "profit_factor": 0.78,
+    "realised_rr": 1.27,
+    "max_drawdown_rs_per_lot": 265256.0,
+    "total_rs_per_lot": -256294.0,
+    "sharpe_daily_ann": -3.0,
+    "trades_per_day": 7.0
+   },
+   "10": {
+    "n": 4392,
+    "win_rate": 0.38,
+    "avg_win_pts": 11.88,
+    "avg_loss_pts": -10.22,
+    "expectancy_pts": -1.83,
+    "expectancy_rs_per_lot": -119.0,
+    "ci95_pts": [
+     -2.19,
+     -1.49
+    ],
+    "profit_factor": 0.71,
+    "realised_rr": 1.16,
+    "max_drawdown_rs_per_lot": 538741.0,
+    "total_rs_per_lot": -521759.0,
+    "sharpe_daily_ann": -4.71,
+    "trades_per_day": 12.0
+   },
+   "11": {
+    "n": 4393,
+    "win_rate": 0.372,
+    "avg_win_pts": 9.67,
+    "avg_loss_pts": -9.17,
+    "expectancy_pts": -2.17,
+    "expectancy_rs_per_lot": -141.0,
+    "ci95_pts": [
+     -2.48,
+     -1.89
+    ],
+    "profit_factor": 0.62,
+    "realised_rr": 1.05,
+    "max_drawdown_rs_per_lot": 628519.0,
+    "total_rs_per_lot": -620006.0,
+    "sharpe_daily_ann": -6.65,
+    "trades_per_day": 11.97
+   },
+   "12": {
+    "n": 4391,
+    "win_rate": 0.373,
+    "avg_win_pts": 8.87,
+    "avg_loss_pts": -8.48,
+    "expectancy_pts": -2.01,
+    "expectancy_rs_per_lot": -131.0,
+    "ci95_pts": [
+     -2.26,
+     -1.75
+    ],
+    "profit_factor": 0.62,
+    "realised_rr": 1.05,
+    "max_drawdown_rs_per_lot": 581290.0,
+    "total_rs_per_lot": -574537.0,
+    "sharpe_daily_ann": -7.04,
+    "trades_per_day": 12.0
+   },
+   "13": {
+    "n": 4396,
+    "win_rate": 0.379,
+    "avg_win_pts": 8.78,
+    "avg_loss_pts": -8.53,
+    "expectancy_pts": -1.98,
+    "expectancy_rs_per_lot": -129.0,
+    "ci95_pts": [
+     -2.24,
+     -1.69
+    ],
+    "profit_factor": 0.63,
+    "realised_rr": 1.03,
+    "max_drawdown_rs_per_lot": 565714.0,
+    "total_rs_per_lot": -565665.0,
+    "sharpe_daily_ann": -7.01,
+    "trades_per_day": 11.98
+   },
+   "14": {
+    "n": 3675,
+    "win_rate": 0.377,
+    "avg_win_pts": 9.19,
+    "avg_loss_pts": -8.71,
+    "expectancy_pts": -1.97,
+    "expectancy_rs_per_lot": -128.0,
+    "ci95_pts": [
+     -2.28,
+     -1.66
+    ],
+    "profit_factor": 0.64,
+    "realised_rr": 1.06,
+    "max_drawdown_rs_per_lot": 476987.0,
+    "total_rs_per_lot": -470550.0,
+    "sharpe_daily_ann": -7.1,
+    "trades_per_day": 9.99
+   }
+  },
+  "V12_MODEL_CE": {
+   "11": {
+    "n": 4,
+    "win_rate": 0.25,
+    "avg_win_pts": 21.81,
+    "avg_loss_pts": -11.14,
+    "expectancy_pts": -2.91,
+    "expectancy_rs_per_lot": -189.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.65,
+    "realised_rr": 1.96,
+    "max_drawdown_rs_per_lot": 950.0,
+    "total_rs_per_lot": -756.0,
+    "sharpe_daily_ann": -2.71,
+    "trades_per_day": 1.0
+   },
+   "12": {
+    "n": 5,
+    "win_rate": 0.2,
+    "avg_win_pts": 5.04,
+    "avg_loss_pts": -10.32,
+    "expectancy_pts": -7.25,
+    "expectancy_rs_per_lot": -471.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.12,
+    "realised_rr": 0.49,
+    "max_drawdown_rs_per_lot": 2682.0,
+    "total_rs_per_lot": -2355.0,
+    "sharpe_daily_ann": -15.4,
+    "trades_per_day": 1.0
+   },
+   "13": {
+    "n": 9,
+    "win_rate": 0.444,
+    "avg_win_pts": 9.59,
+    "avg_loss_pts": -10.11,
+    "expectancy_pts": -1.36,
+    "expectancy_rs_per_lot": -88.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.76,
+    "realised_rr": 0.95,
+    "max_drawdown_rs_per_lot": 2700.0,
+    "total_rs_per_lot": -794.0,
+    "sharpe_daily_ann": -2.11,
+    "trades_per_day": 1.29
+   },
+   "14": {
+    "n": 2,
+    "win_rate": 0.0,
+    "avg_win_pts": 0.0,
+    "avg_loss_pts": -10.99,
+    "expectancy_pts": -10.99,
+    "expectancy_rs_per_lot": -715.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 803.0,
+    "total_rs_per_lot": -1429.0,
+    "sharpe_daily_ann": -91.17,
+    "trades_per_day": 1.0
+   }
+  },
+  "V12_MODEL_PE": {
+   "13": {
+    "n": 2,
+    "win_rate": 0.0,
+    "avg_win_pts": 0.0,
+    "avg_loss_pts": -5.89,
+    "expectancy_pts": -5.89,
+    "expectancy_rs_per_lot": -383.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 353.0,
+    "total_rs_per_lot": -766.0,
+    "sharpe_daily_ann": -142.23,
+    "trades_per_day": 1.0
+   },
+   "14": {
+    "n": 7,
+    "win_rate": 0.429,
+    "avg_win_pts": 7.37,
+    "avg_loss_pts": -7.14,
+    "expectancy_pts": -0.92,
+    "expectancy_rs_per_lot": -60.0,
+    "ci95_pts": [
+     NaN,
+     NaN
+    ],
+    "profit_factor": 0.77,
+    "realised_rr": 1.03,
+    "max_drawdown_rs_per_lot": 963.0,
+    "total_rs_per_lot": -419.0,
+    "sharpe_daily_ann": -2.11,
+    "trades_per_day": 1.17
+   }
+  },
+  "ORACLE_CE": {
+   "9": {
+    "n": 765,
+    "win_rate": 1.0,
+    "avg_win_pts": 16.47,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 16.47,
+    "expectancy_rs_per_lot": 1071.0,
+    "ci95_pts": [
+     16.03,
+     16.91
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 818972.0,
+    "sharpe_daily_ann": 22.86,
+    "trades_per_day": 2.75
+   },
+   "10": {
+    "n": 1144,
+    "win_rate": 1.0,
+    "avg_win_pts": 15.1,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 15.1,
+    "expectancy_rs_per_lot": 982.0,
+    "ci95_pts": [
+     14.77,
+     15.46
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 1123096.0,
+    "sharpe_daily_ann": 22.56,
+    "trades_per_day": 3.89
+   },
+   "11": {
+    "n": 1268,
+    "win_rate": 1.0,
+    "avg_win_pts": 12.3,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 12.3,
+    "expectancy_rs_per_lot": 799.0,
+    "ci95_pts": [
+     12.01,
+     12.59
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 1013561.0,
+    "sharpe_daily_ann": 19.5,
+    "trades_per_day": 4.08
+   },
+   "12": {
+    "n": 1338,
+    "win_rate": 1.0,
+    "avg_win_pts": 10.53,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 10.53,
+    "expectancy_rs_per_lot": 684.0,
+    "ci95_pts": [
+     10.29,
+     10.78
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 915835.0,
+    "sharpe_daily_ann": 19.73,
+    "trades_per_day": 4.17
+   },
+   "13": {
+    "n": 1388,
+    "win_rate": 1.0,
+    "avg_win_pts": 10.0,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 10.0,
+    "expectancy_rs_per_lot": 650.0,
+    "ci95_pts": [
+     9.77,
+     10.21
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 901896.0,
+    "sharpe_daily_ann": 20.85,
+    "trades_per_day": 4.18
+   },
+   "14": {
+    "n": 1188,
+    "win_rate": 1.0,
+    "avg_win_pts": 10.87,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 10.87,
+    "expectancy_rs_per_lot": 707.0,
+    "ci95_pts": [
+     10.62,
+     11.16
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 839764.0,
+    "sharpe_daily_ann": 19.41,
+    "trades_per_day": 3.5
+   }
+  },
+  "ORACLE_PE": {
+   "9": {
+    "n": 851,
+    "win_rate": 1.0,
+    "avg_win_pts": 15.35,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 15.35,
+    "expectancy_rs_per_lot": 998.0,
+    "ci95_pts": [
+     14.84,
+     15.88
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 849069.0,
+    "sharpe_daily_ann": 22.14,
+    "trades_per_day": 2.97
+   },
+   "10": {
+    "n": 1326,
+    "win_rate": 1.0,
+    "avg_win_pts": 13.61,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 13.61,
+    "expectancy_rs_per_lot": 885.0,
+    "ci95_pts": [
+     13.31,
+     13.92
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 1173412.0,
+    "sharpe_daily_ann": 21.95,
+    "trades_per_day": 4.31
+   },
+   "11": {
+    "n": 1358,
+    "win_rate": 1.0,
+    "avg_win_pts": 10.86,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 10.86,
+    "expectancy_rs_per_lot": 706.0,
+    "ci95_pts": [
+     10.64,
+     11.11
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 958234.0,
+    "sharpe_daily_ann": 22.33,
+    "trades_per_day": 4.42
+   },
+   "12": {
+    "n": 1448,
+    "win_rate": 1.0,
+    "avg_win_pts": 9.58,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 9.58,
+    "expectancy_rs_per_lot": 623.0,
+    "ci95_pts": [
+     9.36,
+     9.81
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 901707.0,
+    "sharpe_daily_ann": 22.32,
+    "trades_per_day": 4.51
+   },
+   "13": {
+    "n": 1554,
+    "win_rate": 1.0,
+    "avg_win_pts": 9.13,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 9.13,
+    "expectancy_rs_per_lot": 594.0,
+    "ci95_pts": [
+     8.92,
+     9.37
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 922499.0,
+    "sharpe_daily_ann": 21.48,
+    "trades_per_day": 4.62
+   },
+   "14": {
+    "n": 1330,
+    "win_rate": 1.0,
+    "avg_win_pts": 9.42,
+    "avg_loss_pts": 0.0,
+    "expectancy_pts": 9.42,
+    "expectancy_rs_per_lot": 612.0,
+    "ci95_pts": [
+     9.19,
+     9.65
+    ],
+    "profit_factor": 99.0,
+    "realised_rr": null,
+    "max_drawdown_rs_per_lot": 0.0,
+    "total_rs_per_lot": 813947.0,
+    "sharpe_daily_ann": 23.28,
+    "trades_per_day": 3.96
+   }
+  }
+ }
+}

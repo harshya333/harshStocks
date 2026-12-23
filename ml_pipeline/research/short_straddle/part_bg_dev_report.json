@@ -1,0 +1,66 @@
+{
+  "protocol": "docs/SCALP_RESEARCH.md Part BG (42f39b2)",
+  "stage": "dev",
+  "generated_at": "2026-12-14T15:53:20",
+  "primary": {
+    "nights": 147,
+    "mean_net_unit": -0.7678,
+    "mean_net_lot": -55.586,
+    "boot_low_2.5pct": -4.2769,
+    "months": {
+      "2025-06": {
+        "nights": 21,
+        "mean_net_unit": 11.4132
+      },
+      "2025-07": {
+        "nights": 23,
+        "mean_net_unit": -1.8467
+      },
+      "2025-08": {
+        "nights": 19,
+        "mean_net_unit": 0.6681
+      },
+      "2025-09": {
+        "nights": 22,
+        "mean_net_unit": -7.4067
+      },
+      "2025-10": {
+        "nights": 21,
+        "mean_net_unit": -1.278
+      },
+      "2025-11": {
+        "nights": 19,
+        "mean_net_unit": 3.1867
+      },
+      "2025-12": {
+        "nights": 22,
+        "mean_net_unit": -8.7966
+      }
+    },
+    "months_counted": 7,
+    "months_positive": 3,
+    "win_share": 0.4898,
+    "worst_night_lot": -10795.4848,
+    "best_night_lot": 6520.1863,
+    "max_drawdown_lot": 31368.9989,
+    "longest_losing_nights": 7
+  },
+  "at_buy_cost_2": {
+    "mean_net_unit": -2.7687
+  },
+  "description": {
+    "close_to_next_close": 11.5332,
+    "expiry_eve_nights": 1.1828,
+    "other_nights": -1.2891,
+    "weekend_nights": 0.974,
+    "weekday_nights": -1.3121
+  },
+  "skipped": [],
+  "checks": {
+    "mean_above_0": false,
+    "bootstrap_2.5pct_above_0": false,
+    "months_positive_at_least_5": false,
+    "mean_above_0_at_buy_cost_2": false
+  },
+  "verdict": "NO_GO"
+}

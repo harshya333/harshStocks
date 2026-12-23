@@ -1,0 +1,44 @@
+{
+ "part": "BK",
+ "days": 56,
+ "months": [
+  "2026-09",
+  "2026-10",
+  "2026-11"
+ ],
+ "h": {
+  "15": {
+   "rows_on": 8942,
+   "mean_rs_lot": -150,
+   "boot5_rs_lot": -176,
+   "by_month_rs_lot": {
+    "2026-09": -119,
+    "2026-10": -164,
+    "2026-11": -155
+   },
+   "off_mean_rs_lot": -187,
+   "verdict": "NO_GO",
+   "app_trades": 508,
+   "app_mean_rs": -139,
+   "app_total_rs": -70634,
+   "app_win": 0.25
+  },
+  "20": {
+   "rows_on": 8942,
+   "mean_rs_lot": -144,
+   "boot5_rs_lot": -178,
+   "by_month_rs_lot": {
+    "2026-09": -125,
+    "2026-10": -144,
+    "2026-11": -194
+   },
+   "off_mean_rs_lot": -189,
+   "verdict": "NO_GO",
+   "app_trades": 423,
+   "app_mean_rs": -137,
+   "app_total_rs": -58066,
+   "app_win": 0.26
+  }
+ },
+ "verdict": "NO_GO"
+}

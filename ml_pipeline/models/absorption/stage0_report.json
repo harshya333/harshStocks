@@ -1,0 +1,1424 @@
+{
+  "sessions": [
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08"
+  ],
+  "skipped_sessions": [],
+  "label_source": {
+    "2026-11-27": "part_z_table",
+    "2026-11-30": "part_z_table",
+    "2026-12-01": "part_z_table",
+    "2026-12-02": "part_z_table",
+    "2026-12-03": "part_z_table",
+    "2026-12-04": "part_z_table",
+    "2026-12-07": "part_z_table",
+    "2026-12-08": "built_in_memory"
+  },
+  "rv_thr": {
+    "2026-11-27": null,
+    "2026-11-30": 1.1488,
+    "2026-12-01": 1.135,
+    "2026-12-02": 1.2314,
+    "2026-12-03": 1.1913,
+    "2026-12-04": 1.2227,
+    "2026-12-07": 1.2561,
+    "2026-12-08": 1.2432
+  },
+  "decision_rows": 28430,
+  "clean_rows": 1811,
+  "clean_rows_up": 1013,
+  "clean_rows_down": 798,
+  "episodes": 176,
+  "episodes_up": 81,
+  "episodes_down": 95,
+  "input_coverage_all_rows": {
+    "absorb300": 0.9991,
+    "absorb900": 0.9991,
+    "absorb_breadth300": 0.9981
+  },
+  "primary": {
+    "rule": "ABSORB",
+    "rows": "all clean decision rows",
+    "n": 1811,
+    "accuracy": 0.3943,
+    "ci95": [
+      0.3476,
+      0.4397
+    ],
+    "gate_low_q": 0.0083,
+    "gate_low": 0.3401,
+    "gate": {
+      "accuracy_min": 0.56,
+      "q": 0.0083,
+      "low_above": 0.5
+    },
+    "verdict": "STOP"
+  },
+  "untouched_session": {
+    "day": "2026-12-08",
+    "n": 313,
+    "accuracy": 0.3195
+  },
+  "mechanism_rows": {
+    "disagrees_with_flow": {
+      "n": 660,
+      "accuracy": 0.3242,
+      "ci95": [
+        0.202,
+        0.4671
+      ]
+    },
+    "agrees_with_flow": {
+      "n": 1151,
+      "accuracy": 0.4344,
+      "ci95": [
+        0.4015,
+        0.4762
+      ]
+    },
+    "disagrees_with_mom300": {
+      "n": 677,
+      "accuracy": 0.3205,
+      "ci95": [
+        0.2215,
+        0.4359
+      ]
+    },
+    "agrees_with_mom300": {
+      "n": 1132,
+      "accuracy": 0.4382,
+      "ci95": [
+        0.4021,
+        0.4895
+      ]
+    }
+  },
+  "absorb_description_all_clean": {
+    "precision_up": 0.432,
+    "recall_up": 0.2636,
+    "precision_down": 0.3747,
+    "recall_down": 0.5602,
+    "balanced_accuracy": 0.4119,
+    "false_direction_share": 0.6057,
+    "no_call": 0,
+    "uncertain_margins": [
+      {
+        "margin": 0.1,
+        "coverage": 0.8713,
+        "accuracy_covered": 0.3847,
+        "n_covered": 1578
+      },
+      {
+        "margin": 0.25,
+        "coverage": 0.6554,
+        "accuracy_covered": 0.3867,
+        "n_covered": 1187
+      },
+      {
+        "margin": 0.5,
+        "coverage": 0.392,
+        "accuracy_covered": 0.4042,
+        "n_covered": 710
+      },
+      {
+        "margin": 1.0,
+        "coverage": 0.0889,
+        "accuracy_covered": 0.4348,
+        "n_covered": 161
+      }
+    ],
+    "fit_brier": 0.25,
+    "fit_reliability": [
+      {
+        "bin": [
+          0.0,
+          0.2
+        ],
+        "n": 14,
+        "mean_p": 0.1742,
+        "up_share": 0.7143
+      },
+      {
+        "bin": [
+          0.2,
+          0.4
+        ],
+        "n": 140,
+        "mean_p": 0.314,
+        "up_share": 0.2429
+      },
+      {
+        "bin": [
+          0.4,
+          0.6
+        ],
+        "n": 1037,
+        "mean_p": 0.5131,
+        "up_share": 0.5998
+      },
+      {
+        "bin": [
+          0.6,
+          0.8
+        ],
+        "n": 605,
+        "mean_p": 0.6716,
+        "up_share": 0.5504
+      },
+      {
+        "bin": [
+          0.8,
+          1.0
+        ],
+        "n": 15,
+        "mean_p": 0.8434,
+        "up_share": 0.9333
+      }
+    ],
+    "by_session": {
+      "2026-11-27": {
+        "n": 338,
+        "accuracy": 0.4763
+      },
+      "2026-12-01": {
+        "n": 331,
+        "accuracy": 0.3867
+      },
+      "2026-12-02": {
+        "n": 30,
+        "accuracy": 0.7667
+      },
+      "2026-12-03": {
+        "n": 183,
+        "accuracy": 0.3169
+      },
+      "2026-12-04": {
+        "n": 472,
+        "accuracy": 0.4047
+      },
+      "2026-12-07": {
+        "n": 144,
+        "accuracy": 0.3681
+      },
+      "2026-12-08": {
+        "n": 313,
+        "accuracy": 0.3195
+      }
+    },
+    "by_bucket": {
+      "09:20-09:45": {
+        "n": 353,
+        "accuracy": 0.2635
+      },
+      "09:45-11:30": {
+        "n": 794,
+        "accuracy": 0.4987
+      },
+      "11:30-13:30": {
+        "n": 532,
+        "accuracy": 0.3835
+      },
+      "13:30-15:00": {
+        "n": 132,
+        "accuracy": 0.1591
+      }
+    },
+    "expiry_day": {
+      "n": 644,
+      "accuracy": 0.354
+    },
+    "other_days": {
+      "n": 1167,
+      "accuracy": 0.4165
+    },
+    "rv_high": {
+      "n": 718,
+      "accuracy": 0.4666
+    },
+    "rv_not_high": {
+      "n": 1093,
+      "accuracy": 0.3468
+    },
+    "earliness_right_calls": {
+      "n": 714,
+      "median": 0.2778,
+      "mean": 0.283
+    },
+    "up_share": 0.5594
+  },
+  "absorb_description_first_rows": {
+    "precision_up": 0.4516,
+    "recall_up": 0.3457,
+    "precision_down": 0.5351,
+    "recall_down": 0.6421,
+    "balanced_accuracy": 0.4939,
+    "false_direction_share": 0.4943,
+    "no_call": 0,
+    "uncertain_margins": [
+      {
+        "margin": 0.1,
+        "coverage": 0.8295,
+        "accuracy_covered": 0.4863,
+        "n_covered": 146
+      },
+      {
+        "margin": 0.25,
+        "coverage": 0.608,
+        "accuracy_covered": 0.4953,
+        "n_covered": 107
+      },
+      {
+        "margin": 0.5,
+        "coverage": 0.4489,
+        "accuracy_covered": 0.5316,
+        "n_covered": 79
+      },
+      {
+        "margin": 1.0,
+        "coverage": 0.108,
+        "accuracy_covered": 0.5263,
+        "n_covered": 19
+      }
+    ],
+    "fit_brier": 0.2851,
+    "fit_reliability": [
+      {
+        "bin": [
+          0.0,
+          0.2
+        ],
+        "n": 5,
+        "mean_p": 0.1708,
+        "up_share": 0.8
+      },
+      {
+        "bin": [
+          0.2,
+          0.4
+        ],
+        "n": 15,
+        "mean_p": 0.2945,
+        "up_share": 0.2667
+      },
+      {
+        "bin": [
+          0.4,
+          0.6
+        ],
+        "n": 106,
+        "mean_p": 0.5244,
+        "up_share": 0.5472
+      },
+      {
+        "bin": [
+          0.6,
+          0.8
+        ],
+        "n": 49,
+        "mean_p": 0.6623,
+        "up_share": 0.2857
+      },
+      {
+        "bin": [
+          0.8,
+          1.0
+        ],
+        "n": 1,
+        "mean_p": 0.8331,
+        "up_share": 1.0
+      }
+    ],
+    "by_session": {
+      "2026-11-27": {
+        "n": 27,
+        "accuracy": 0.6667
+      },
+      "2026-12-01": {
+        "n": 35,
+        "accuracy": 0.5714
+      },
+      "2026-12-02": {
+        "n": 8,
+        "accuracy": 0.625
+      },
+      "2026-12-03": {
+        "n": 17,
+        "accuracy": 0.2353
+      },
+      "2026-12-04": {
+        "n": 55,
+        "accuracy": 0.5636
+      },
+      "2026-12-07": {
+        "n": 11,
+        "accuracy": 0.5455
+      },
+      "2026-12-08": {
+        "n": 23,
+        "accuracy": 0.2174
+      }
+    },
+    "by_bucket": {
+      "09:20-09:45": {
+        "n": 33,
+        "accuracy": 0.4545
+      },
+      "09:45-11:30": {
+        "n": 78,
+        "accuracy": 0.6282
+      },
+      "11:30-13:30": {
+        "n": 42,
+        "accuracy": 0.4048
+      },
+      "13:30-15:00": {
+        "n": 23,
+        "accuracy": 0.3478
+      }
+    },
+    "expiry_day": {
+      "n": 58,
+      "accuracy": 0.431
+    },
+    "other_days": {
+      "n": 118,
+      "accuracy": 0.5424
+    },
+    "rv_high": {
+      "n": 83,
+      "accuracy": 0.6024
+    },
+    "rv_not_high": {
+      "n": 93,
+      "accuracy": 0.4194
+    },
+    "earliness_right_calls": {
+      "n": 89,
+      "median": 0.3045,
+      "mean": 0.311
+    },
+    "up_share": 0.4602
+  },
+  "rules_by_view": {
+    "all_clean": {
+      "ABSORB": {
+        "n": 1811,
+        "accuracy": 0.3943,
+        "ci95": [
+          0.3476,
+          0.4397
+        ]
+      },
+      "FIT": {
+        "n": 1811,
+        "accuracy": 0.5549,
+        "ci95": [
+          0.4961,
+          0.6218
+        ]
+      },
+      "ALWAYS_UP": {
+        "n": 1811,
+        "accuracy": 0.5594,
+        "ci95": [
+          0.4338,
+          0.6516
+        ]
+      },
+      "ALWAYS_DOWN": {
+        "n": 1811,
+        "accuracy": 0.4406,
+        "ci95": [
+          0.3484,
+          0.5662
+        ]
+      },
+      "MOM": {
+        "n": 1811,
+        "accuracy": 0.5113,
+        "ci95": [
+          0.4623,
+          0.573
+        ]
+      },
+      "FADE": {
+        "n": 1811,
+        "accuracy": 0.4854,
+        "ci95": [
+          0.4233,
+          0.5342
+        ]
+      },
+      "MOM300": {
+        "n": 1811,
+        "accuracy": 0.5279,
+        "ci95": [
+          0.4688,
+          0.6033
+        ]
+      },
+      "FLOW": {
+        "n": 1811,
+        "accuracy": 0.5224,
+        "ci95": [
+          0.4555,
+          0.5979
+        ]
+      },
+      "SIGN_absorb300": {
+        "n": 1811,
+        "accuracy": 0.4307,
+        "ci95": [
+          0.3802,
+          0.4974
+        ]
+      },
+      "SIGN_absorb900": {
+        "n": 1811,
+        "accuracy": 0.3788,
+        "ci95": [
+          0.3011,
+          0.4487
+        ]
+      },
+      "SIGN_absorb_breadth300": {
+        "n": 1811,
+        "accuracy": 0.3683,
+        "ci95": [
+          0.3113,
+          0.4232
+        ]
+      }
+    },
+    "first_rows": {
+      "ABSORB": {
+        "n": 176,
+        "accuracy": 0.5057,
+        "ci95": [
+          0.3564,
+          0.5946
+        ]
+      },
+      "FIT": {
+        "n": 176,
+        "accuracy": 0.4034,
+        "ci95": [
+          0.3,
+          0.4854
+        ]
+      },
+      "ALWAYS_UP": {
+        "n": 176,
+        "accuracy": 0.4602,
+        "ci95": [
+          0.2878,
+          0.607
+        ]
+      },
+      "ALWAYS_DOWN": {
+        "n": 176,
+        "accuracy": 0.5398,
+        "ci95": [
+          0.393,
+          0.7122
+        ]
+      },
+      "MOM": {
+        "n": 176,
+        "accuracy": 0.3977,
+        "ci95": [
+          0.3371,
+          0.44
+        ]
+      },
+      "FADE": {
+        "n": 176,
+        "accuracy": 0.6023,
+        "ci95": [
+          0.56,
+          0.6629
+        ]
+      },
+      "MOM300": {
+        "n": 176,
+        "accuracy": 0.4773,
+        "ci95": [
+          0.376,
+          0.5472
+        ]
+      },
+      "FLOW": {
+        "n": 176,
+        "accuracy": 0.4375,
+        "ci95": [
+          0.2584,
+          0.5296
+        ]
+      },
+      "SIGN_absorb300": {
+        "n": 176,
+        "accuracy": 0.4659,
+        "ci95": [
+          0.3467,
+          0.5562
+        ]
+      },
+      "SIGN_absorb900": {
+        "n": 176,
+        "accuracy": 0.517,
+        "ci95": [
+          0.4,
+          0.6148
+        ]
+      },
+      "SIGN_absorb_breadth300": {
+        "n": 176,
+        "accuracy": 0.4602,
+        "ci95": [
+          0.3401,
+          0.5405
+        ]
+      }
+    },
+    "clean_rv_high": {
+      "ABSORB": {
+        "n": 718,
+        "accuracy": 0.4666,
+        "ci95": [
+          0.3981,
+          0.6291
+        ]
+      },
+      "FIT": {
+        "n": 718,
+        "accuracy": 0.4471,
+        "ci95": [
+          0.1275,
+          0.518
+        ]
+      },
+      "ALWAYS_UP": {
+        "n": 718,
+        "accuracy": 0.5432,
+        "ci95": [
+          0.1765,
+          0.6107
+        ]
+      },
+      "ALWAYS_DOWN": {
+        "n": 718,
+        "accuracy": 0.4568,
+        "ci95": [
+          0.3893,
+          0.8235
+        ]
+      },
+      "MOM": {
+        "n": 718,
+        "accuracy": 0.5376,
+        "ci95": [
+          0.4308,
+          0.5845
+        ]
+      },
+      "FADE": {
+        "n": 718,
+        "accuracy": 0.4624,
+        "ci95": [
+          0.4155,
+          0.5692
+        ]
+      },
+      "MOM300": {
+        "n": 718,
+        "accuracy": 0.4958,
+        "ci95": [
+          0.1343,
+          0.6131
+        ]
+      },
+      "FLOW": {
+        "n": 718,
+        "accuracy": 0.4972,
+        "ci95": [
+          0.3487,
+          0.6348
+        ]
+      },
+      "SIGN_absorb300": {
+        "n": 718,
+        "accuracy": 0.4499,
+        "ci95": [
+          0.3603,
+          0.6177
+        ]
+      },
+      "SIGN_absorb900": {
+        "n": 718,
+        "accuracy": 0.5139,
+        "ci95": [
+          0.3978,
+          0.7941
+        ]
+      },
+      "SIGN_absorb_breadth300": {
+        "n": 718,
+        "accuracy": 0.3621,
+        "ci95": [
+          0.2549,
+          0.3942
+        ]
+      }
+    }
+  },
+  "options_view_first_rows": {
+    "BASKET": {
+      "n": 176,
+      "mean_net": 6.399,
+      "ci95": [
+        0.9862,
+        9.3636
+      ]
+    },
+    "PERFECT": {
+      "n": 176,
+      "mean_net": 23.1479,
+      "ci95": [
+        21.7628,
+        24.7209
+      ]
+    },
+    "ALWAYS_UP": {
+      "n": 176,
+      "mean_net": 5.2536,
+      "ci95": [
+        -0.7117,
+        10.1853
+      ]
+    },
+    "ALWAYS_DOWN": {
+      "n": 176,
+      "mean_net": 7.1084,
+      "ci95": [
+        1.8132,
+        13.2228
+      ]
+    },
+    "MOM": {
+      "n": 176,
+      "mean_net": 2.6804,
+      "ci95": [
+        0.5292,
+        4.7879
+      ]
+    },
+    "FADE": {
+      "n": 176,
+      "mean_net": 9.6815,
+      "ci95": [
+        8.8377,
+        11.0053
+      ]
+    }
+  },
+  "options_view_all_clean": {
+    "BASKET": {
+      "n": 1811,
+      "mean_net": 3.2068,
+      "ci95": [
+        1.9206,
+        4.5899
+      ]
+    },
+    "PERFECT": {
+      "n": 1811,
+      "mean_net": 24.7083,
+      "ci95": [
+        22.4303,
+        27.682
+      ]
+    },
+    "ALWAYS_UP": {
+      "n": 1811,
+      "mean_net": 9.5175,
+      "ci95": [
+        4.9228,
+        12.773
+      ]
+    },
+    "ALWAYS_DOWN": {
+      "n": 1811,
+      "mean_net": 4.5965,
+      "ci95": [
+        1.1023,
+        8.7795
+      ]
+    },
+    "MOM": {
+      "n": 1805,
+      "mean_net": 7.6627,
+      "ci95": [
+        4.2841,
+        11.8948
+      ]
+    },
+    "FADE": {
+      "n": 1805,
+      "mean_net": 6.4474,
+      "ci95": [
+        4.8566,
+        7.6309
+      ]
+    }
+  },
+  "absorb_scales_by_left_out_session": {
+    "2026-11-27": {
+      "absorb300": 0.0954,
+      "absorb900": 0.0693,
+      "absorb_breadth300": 0.2802
+    },
+    "2026-11-30": {
+      "absorb300": 0.0905,
+      "absorb900": 0.0637,
+      "absorb_breadth300": 0.2776
+    },
+    "2026-12-01": {
+      "absorb300": 0.0927,
+      "absorb900": 0.0657,
+      "absorb_breadth300": 0.2796
+    },
+    "2026-12-02": {
+      "absorb300": 0.092,
+      "absorb900": 0.0664,
+      "absorb_breadth300": 0.2761
+    },
+    "2026-12-03": {
+      "absorb300": 0.0919,
+      "absorb900": 0.0645,
+      "absorb_breadth300": 0.2825
+    },
+    "2026-12-04": {
+      "absorb300": 0.0906,
+      "absorb900": 0.0642,
+      "absorb_breadth300": 0.2775
+    },
+    "2026-12-07": {
+      "absorb300": 0.0911,
+      "absorb900": 0.0653,
+      "absorb_breadth300": 0.2748
+    },
+    "2026-12-08": {
+      "absorb300": 0.0952,
+      "absorb900": 0.0685,
+      "absorb_breadth300": 0.2846
+    }
+  },
+  "pipeline_view": {
+    "detector_rows": 3592,
+    "detector_unresolved_share": 0.8001,
+    "trades": 80,
+    "trades_clean_share": 0.1625,
+    "BASKET": {
+      "n": 80,
+      "mean_net": -2.1684,
+      "ci95": [
+        -4.6492,
+        -0.8623
+      ]
+    },
+    "RANDOM": {
+      "n": 80,
+      "mean_net": -1.9314,
+      "ci95": [
+        -3.769,
+        -0.3495
+      ]
+    },
+    "MOM": {
+      "n": 75,
+      "mean_net": -3.3445,
+      "ci95": [
+        -6.6834,
+        -1.1312
+      ]
+    },
+    "FADE": {
+      "n": 75,
+      "mean_net": 0.1326,
+      "ci95": [
+        -4.1003,
+        2.7686
+      ]
+    },
+    "PERFECT": {
+      "n": 80,
+      "mean_net": 6.3153,
+      "ci95": [
+        2.9498,
+        8.8971
+      ]
+    }
+  },
+  "fit_coefficients_all_sessions": {
+    "absorb300": {
+      "coef": 0.2019,
+      "scale": 0.0604
+    },
+    "absorb900": {
+      "coef": -0.5924,
+      "scale": 0.0365
+    },
+    "absorb_breadth300": {
+      "coef": -0.0523,
+      "scale": 0.2183
+    }
+  },
+  "held_shares_by_session": {
+    "2026-11-27": {
+      "BHARTIARTL-EQ": {
+        "sell_hits": 5599,
+        "buy_lifts": 6023,
+        "sell_held_rupee_share": 0.1807,
+        "buy_held_rupee_share": 0.1682
+      },
+      "LT-EQ": {
+        "sell_hits": 4814,
+        "buy_lifts": 4065,
+        "sell_held_rupee_share": 0.2076,
+        "buy_held_rupee_share": 0.1849
+      },
+      "TCS-EQ": {
+        "sell_hits": 4714,
+        "buy_lifts": 8129,
+        "sell_held_rupee_share": 0.0872,
+        "buy_held_rupee_share": 0.1614
+      },
+      "HDFCBANK-EQ": {
+        "sell_hits": 7644,
+        "buy_lifts": 10292,
+        "sell_held_rupee_share": 0.1792,
+        "buy_held_rupee_share": 0.1686
+      },
+      "INFY-EQ": {
+        "sell_hits": 4515,
+        "buy_lifts": 6953,
+        "sell_held_rupee_share": 0.1746,
+        "buy_held_rupee_share": 0.2168
+      },
+      "ITC-EQ": {
+        "sell_hits": 1375,
+        "buy_lifts": 2811,
+        "sell_held_rupee_share": 0.2368,
+        "buy_held_rupee_share": 0.4287
+      },
+      "RELIANCE-EQ": {
+        "sell_hits": 8878,
+        "buy_lifts": 4753,
+        "sell_held_rupee_share": 0.1793,
+        "buy_held_rupee_share": 0.328
+      },
+      "SBIN-EQ": {
+        "sell_hits": 9198,
+        "buy_lifts": 6519,
+        "sell_held_rupee_share": 0.141,
+        "buy_held_rupee_share": 0.1505
+      },
+      "ICICIBANK-EQ": {
+        "sell_hits": 6820,
+        "buy_lifts": 7300,
+        "sell_held_rupee_share": 0.211,
+        "buy_held_rupee_share": 0.2084
+      },
+      "AXISBANK-EQ": {
+        "sell_hits": 3906,
+        "buy_lifts": 4098,
+        "sell_held_rupee_share": 0.1993,
+        "buy_held_rupee_share": 0.1541
+      }
+    },
+    "2026-11-30": {
+      "BHARTIARTL-EQ": {
+        "sell_hits": 4180,
+        "buy_lifts": 4426,
+        "sell_held_rupee_share": 0.1533,
+        "buy_held_rupee_share": 0.7432
+      },
+      "LT-EQ": {
+        "sell_hits": 3582,
+        "buy_lifts": 3723,
+        "sell_held_rupee_share": 0.2544,
+        "buy_held_rupee_share": 0.0931
+      },
+      "TCS-EQ": {
+        "sell_hits": 3695,
+        "buy_lifts": 5110,
+        "sell_held_rupee_share": 0.1301,
+        "buy_held_rupee_share": 0.0587
+      },
+      "HDFCBANK-EQ": {
+        "sell_hits": 7794,
+        "buy_lifts": 5375,
+        "sell_held_rupee_share": 0.2911,
+        "buy_held_rupee_share": 0.7136
+      },
+      "INFY-EQ": {
+        "sell_hits": 5353,
+        "buy_lifts": 4422,
+        "sell_held_rupee_share": 0.2487,
+        "buy_held_rupee_share": 0.7047
+      },
+      "ITC-EQ": {
+        "sell_hits": 1669,
+        "buy_lifts": 2902,
+        "sell_held_rupee_share": 0.2584,
+        "buy_held_rupee_share": 0.6463
+      },
+      "RELIANCE-EQ": {
+        "sell_hits": 3463,
+        "buy_lifts": 3199,
+        "sell_held_rupee_share": 0.2969,
+        "buy_held_rupee_share": 0.0871
+      },
+      "SBIN-EQ": {
+        "sell_hits": 4785,
+        "buy_lifts": 6003,
+        "sell_held_rupee_share": 0.2033,
+        "buy_held_rupee_share": 0.165
+      },
+      "ICICIBANK-EQ": {
+        "sell_hits": 5939,
+        "buy_lifts": 5158,
+        "sell_held_rupee_share": 0.2996,
+        "buy_held_rupee_share": 0.3931
+      },
+      "AXISBANK-EQ": {
+        "sell_hits": 6076,
+        "buy_lifts": 4640,
+        "sell_held_rupee_share": 0.2056,
+        "buy_held_rupee_share": 0.0573
+      }
+    },
+    "2026-12-01": {
+      "BHARTIARTL-EQ": {
+        "sell_hits": 4889,
+        "buy_lifts": 3461,
+        "sell_held_rupee_share": 0.1853,
+        "buy_held_rupee_share": 0.4178
+      },
+      "LT-EQ": {
+        "sell_hits": 5328,
+        "buy_lifts": 5197,
+        "sell_held_rupee_share": 0.0768,
+        "buy_held_rupee_share": 0.0949
+      },
+      "TCS-EQ": {
+        "sell_hits": 4276,
+        "buy_lifts": 3791,
+        "sell_held_rupee_share": 0.1605,
+        "buy_held_rupee_share": 0.3685
+      },
+      "HDFCBANK-EQ": {
+        "sell_hits": 6679,
+        "buy_lifts": 9110,
+        "sell_held_rupee_share": 0.1279,
+        "buy_held_rupee_share": 0.1568
+      },
+      "INFY-EQ": {
+        "sell_hits": 2732,
+        "buy_lifts": 3754,
+        "sell_held_rupee_share": 0.1956,
+        "buy_held_rupee_share": 0.4178
+      },
+      "ITC-EQ": {
+        "sell_hits": 2055,
+        "buy_lifts": 2823,
+        "sell_held_rupee_share": 0.1734,
+        "buy_held_rupee_share": 0.3809
+      },
+      "RELIANCE-EQ": {
+        "sell_hits": 6701,
+        "buy_lifts": 5726,
+        "sell_held_rupee_share": 0.1204,
+        "buy_held_rupee_share": 0.1542
+      },
+      "SBIN-EQ": {
+        "sell_hits": 5491,
+        "buy_lifts": 5290,
+        "sell_held_rupee_share": 0.1669,
+        "buy_held_rupee_share": 0.3141
+      },
+      "ICICIBANK-EQ": {
+        "sell_hits": 7502,
+        "buy_lifts": 7422,
+        "sell_held_rupee_share": 0.1332,
+        "buy_held_rupee_share": 0.124
+      },
+      "AXISBANK-EQ": {
+        "sell_hits": 3326,
+        "buy_lifts": 4438,
+        "sell_held_rupee_share": 0.1505,
+        "buy_held_rupee_share": 0.2439
+      }
+    },
+    "2026-12-02": {
+      "BHARTIARTL-EQ": {
+        "sell_hits": 5154,
+        "buy_lifts": 4393,
+        "sell_held_rupee_share": 0.1442,
+        "buy_held_rupee_share": 0.2791
+      },
+      "LT-EQ": {
+        "sell_hits": 3855,
+        "buy_lifts": 4105,
+        "sell_held_rupee_share": 0.1672,
+        "buy_held_rupee_share": 0.2211
+      },
+      "TCS-EQ": {
+        "sell_hits": 4346,
+        "buy_lifts": 7870,
+        "sell_held_rupee_share": 0.1104,
+        "buy_held_rupee_share": 0.3158
+      },
+      "HDFCBANK-EQ": {
+        "sell_hits": 5852,
+        "buy_lifts": 8636,
+        "sell_held_rupee_share": 0.2082,
+        "buy_held_rupee_share": 0.2278
+      },
+      "INFY-EQ": {
+        "sell_hits": 1832,
+        "buy_lifts": 3300,
+        "sell_held_rupee_share": 0.1722,
+        "buy_held_rupee_share": 0.4288
+      },
+      "ITC-EQ": {
+        "sell_hits": 1767,
+        "buy_lifts": 2797,
+        "sell_held_rupee_share": 0.1593,
+        "buy_held_rupee_share": 0.4083
+      },
+      "RELIANCE-EQ": {
+        "sell_hits": 8968,
+        "buy_lifts": 5687,
+        "sell_held_rupee_share": 0.1985,
+        "buy_held_rupee_share": 0.1147
+      },
+      "SBIN-EQ": {
+        "sell_hits": 3197,
+        "buy_lifts": 3924,
+        "sell_held_rupee_share": 0.235,
+        "buy_held_rupee_share": 0.4316
+      },
+      "ICICIBANK-EQ": {
+        "sell_hits": 7864,
+        "buy_lifts": 6081,
+        "sell_held_rupee_share": 0.3008,
+        "buy_held_rupee_share": 0.1775
+      },
+      "AXISBANK-EQ": {
+        "sell_hits": 1602,
+        "buy_lifts": 2759,
+        "sell_held_rupee_share": 0.2957,
+        "buy_held_rupee_share": 0.4229
+      }
+    },
+    "2026-12-03": {
+      "BHARTIARTL-EQ": {
+        "sell_hits": 6017,
+        "buy_lifts": 4377,
+        "sell_held_rupee_share": 0.1653,
+        "buy_held_rupee_share": 0.2471
+      },
+      "LT-EQ": {
+        "sell_hits": 3091,
+        "buy_lifts": 4047,
+        "sell_held_rupee_share": 0.1521,
+        "buy_held_rupee_share": 0.1122
+      },
+      "TCS-EQ": {
+        "sell_hits": 4797,
+        "buy_lifts": 3745,
+        "sell_held_rupee_share": 0.1038,
+        "buy_held_rupee_share": 0.192
+      },
+      "HDFCBANK-EQ": {
+        "sell_hits": 7122,
+        "buy_lifts": 6505,
+        "sell_held_rupee_share": 0.1512,
+        "buy_held_rupee_share": 0.1559
+      },
+      "INFY-EQ": {
+        "sell_hits": 3712,
+        "buy_lifts": 3376,
+        "sell_held_rupee_share": 0.1971,
+        "buy_held_rupee_share": 0.2357
+      },
+      "ITC-EQ": {
+        "sell_hits": 1268,
+        "buy_lifts": 2357,
+        "sell_held_rupee_share": 0.2383,
+        "buy_held_rupee_share": 0.4254
+      },
+      "RELIANCE-EQ": {
+        "sell_hits": 8317,
+        "buy_lifts": 5215,
+        "sell_held_rupee_share": 0.1564,
+        "buy_held_rupee_share": 0.1364
+      },
+      "SBIN-EQ": {
+        "sell_hits": 4715,
+        "buy_lifts": 5325,
+        "sell_held_rupee_share": 0.141,
+        "buy_held_rupee_share": 0.2632
+      },
+      "ICICIBANK-EQ": {
+        "sell_hits": 5218,
+        "buy_lifts": 5907,
+        "sell_held_rupee_share": 0.1452,
+        "buy_held_rupee_share": 0.2352
+      },
+      "AXISBANK-EQ": {
+        "sell_hits": 2277,
+        "buy_lifts": 3935,
+        "sell_held_rupee_share": 0.1503,
+        "buy_held_rupee_share": 0.2703
+      }
+    },
+    "2026-12-04": {
+      "BHARTIARTL-EQ": {
+        "sell_hits": 3419,
+        "buy_lifts": 3311,
+        "sell_held_rupee_share": 0.1702,
+        "buy_held_rupee_share": 0.3706
+      },
+      "LT-EQ": {
+        "sell_hits": 3443,
+        "buy_lifts": 2072,
+        "sell_held_rupee_share": 0.1634,
+        "buy_held_rupee_share": 0.0945
+      },
+      "TCS-EQ": {
+        "sell_hits": 4836,
+        "buy_lifts": 4623,
+        "sell_held_rupee_share": 0.0917,
+        "buy_held_rupee_share": 0.0801
+      },
+      "HDFCBANK-EQ": {
+        "sell_hits": 9768,
+        "buy_lifts": 6359,
+        "sell_held_rupee_share": 0.1707,
+        "buy_held_rupee_share": 0.1034
+      },
+      "INFY-EQ": {
+        "sell_hits": 6748,
+        "buy_lifts": 3703,
+        "sell_held_rupee_share": 0.2203,
+        "buy_held_rupee_share": 0.1279
+      },
+      "ITC-EQ": {
+        "sell_hits": 1487,
+        "buy_lifts": 2085,
+        "sell_held_rupee_share": 0.1693,
+        "buy_held_rupee_share": 0.3196
+      },
+      "RELIANCE-EQ": {
+        "sell_hits": 8651,
+        "buy_lifts": 6151,
+        "sell_held_rupee_share": 0.1578,
+        "buy_held_rupee_share": 0.1184
+      },
+      "SBIN-EQ": {
+        "sell_hits": 7444,
+        "buy_lifts": 6367,
+        "sell_held_rupee_share": 0.1508,
+        "buy_held_rupee_share": 0.118
+      },
+      "ICICIBANK-EQ": {
+        "sell_hits": 9011,
+        "buy_lifts": 5479,
+        "sell_held_rupee_share": 0.163,
+        "buy_held_rupee_share": 0.1286
+      },
+      "AXISBANK-EQ": {
+        "sell_hits": 7935,
+        "buy_lifts": 6120,
+        "sell_held_rupee_share": 0.1159,
+        "buy_held_rupee_share": 0.0989
+      }
+    },
+    "2026-12-07": {
+      "BHARTIARTL-EQ": {
+        "sell_hits": 3574,
+        "buy_lifts": 2232,
+        "sell_held_rupee_share": 0.2509,
+        "buy_held_rupee_share": 0.1827
+      },
+      "LT-EQ": {
+        "sell_hits": 4730,
+        "buy_lifts": 4333,
+        "sell_held_rupee_share": 0.1797,
+        "buy_held_rupee_share": 0.118
+      },
+      "TCS-EQ": {
+        "sell_hits": 8472,
+        "buy_lifts": 6698,
+        "sell_held_rupee_share": 0.1509,
+        "buy_held_rupee_share": 0.0889
+      },
+      "HDFCBANK-EQ": {
+        "sell_hits": 6471,
+        "buy_lifts": 7498,
+        "sell_held_rupee_share": 0.165,
+        "buy_held_rupee_share": 0.1726
+      },
+      "INFY-EQ": {
+        "sell_hits": 7335,
+        "buy_lifts": 6136,
+        "sell_held_rupee_share": 0.2077,
+        "buy_held_rupee_share": 0.1229
+      },
+      "ITC-EQ": {
+        "sell_hits": 1774,
+        "buy_lifts": 2025,
+        "sell_held_rupee_share": 0.3396,
+        "buy_held_rupee_share": 0.4184
+      },
+      "RELIANCE-EQ": {
+        "sell_hits": 8576,
+        "buy_lifts": 7340,
+        "sell_held_rupee_share": 0.2388,
+        "buy_held_rupee_share": 0.1871
+      },
+      "SBIN-EQ": {
+        "sell_hits": 3876,
+        "buy_lifts": 4427,
+        "sell_held_rupee_share": 0.1842,
+        "buy_held_rupee_share": 0.2365
+      },
+      "ICICIBANK-EQ": {
+        "sell_hits": 6031,
+        "buy_lifts": 7725,
+        "sell_held_rupee_share": 0.133,
+        "buy_held_rupee_share": 0.215
+      },
+      "AXISBANK-EQ": {
+        "sell_hits": 2895,
+        "buy_lifts": 4534,
+        "sell_held_rupee_share": 0.1796,
+        "buy_held_rupee_share": 0.2678
+      }
+    },
+    "2026-12-08": {
+      "BHARTIARTL-EQ": {
+        "sell_hits": 8609,
+        "buy_lifts": 5185,
+        "sell_held_rupee_share": 0.1139,
+        "buy_held_rupee_share": 0.1175
+      },
+      "LT-EQ": {
+        "sell_hits": 4250,
+        "buy_lifts": 5323,
+        "sell_held_rupee_share": 0.0924,
+        "buy_held_rupee_share": 0.1279
+      },
+      "TCS-EQ": {
+        "sell_hits": 5656,
+        "buy_lifts": 8045,
+        "sell_held_rupee_share": 0.1362,
+        "buy_held_rupee_share": 0.1027
+      },
+      "HDFCBANK-EQ": {
+        "sell_hits": 8197,
+        "buy_lifts": 7879,
+        "sell_held_rupee_share": 0.1441,
+        "buy_held_rupee_share": 0.1523
+      },
+      "INFY-EQ": {
+        "sell_hits": 8107,
+        "buy_lifts": 8797,
+        "sell_held_rupee_share": 0.1867,
+        "buy_held_rupee_share": 0.1081
+      },
+      "ITC-EQ": {
+        "sell_hits": 1455,
+        "buy_lifts": 2202,
+        "sell_held_rupee_share": 0.2384,
+        "buy_held_rupee_share": 0.3494
+      },
+      "RELIANCE-EQ": {
+        "sell_hits": 6032,
+        "buy_lifts": 6915,
+        "sell_held_rupee_share": 0.1332,
+        "buy_held_rupee_share": 0.218
+      },
+      "SBIN-EQ": {
+        "sell_hits": 6185,
+        "buy_lifts": 5378,
+        "sell_held_rupee_share": 0.1619,
+        "buy_held_rupee_share": 0.1938
+      },
+      "ICICIBANK-EQ": {
+        "sell_hits": 7242,
+        "buy_lifts": 7052,
+        "sell_held_rupee_share": 0.1439,
+        "buy_held_rupee_share": 0.1616
+      },
+      "AXISBANK-EQ": {
+        "sell_hits": 4698,
+        "buy_lifts": 2849,
+        "sell_held_rupee_share": 0.2449,
+        "buy_held_rupee_share": 0.1388
+      }
+    }
+  },
+  "rv_high_breakeven_accuracy": 0.587,
+  "other_parts_quoted": {
+    "basket_flow": {
+      "protocol": "docs/SCALP_RESEARCH.md Part AD (a11ac56) + amendment A (e507732)",
+      "primary": {
+        "rows": "all clean decision rows (amendment A)",
+        "n": 1498,
+        "accuracy": 0.516,
+        "ci95": [
+          0.415,
+          0.6277
+        ],
+        "verdict": "STOP"
+      }
+    },
+    "direction_engine": {
+      "protocol": "docs/SCALP_RESEARCH.md Part AC (2a4107e)",
+      "primary": {
+        "rows": null,
+        "n": 232,
+        "accuracy": 0.5,
+        "ci95": [
+          0.4412,
+          0.5708
+        ],
+        "verdict": "STOP"
+      }
+    },
+    "orderflow_v2": {
+      "protocol": "docs/SCALP_RESEARCH.md Part Y + amendment A, Stage 0",
+      "primary": {
+        "rows": null,
+        "n": null,
+        "accuracy": null,
+        "ci95": null,
+        "verdict": null
+      }
+    }
+  },
+  "protocol": "docs/SCALP_RESEARCH.md Part AF (02b5073)",
+  "generated_at": "2026-12-08T17:57:06",
+  "seconds": 31.6,
+  "fingerprints_unchanged": true,
+  "fingerprints_changed": []
+}

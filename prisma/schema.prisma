@@ -1,0 +1,115 @@
+// Prisma schema file for Options Trading ML System
+// Includes data tables for Candles, Option Chain Snapshots, Feature Vectors, Predictions, and Performance
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  name      String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Post {
+  id        String   @id @default(cuid())
+  title     String
+  content   String?
+  published Boolean  @default(false)
+  authorId  String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+// ─── ML & Trading Tables ─────────────────────────────────────────────────────
+
+model Candle {
+  id        Int      @id @default(autoincrement())
+  symbol    String   // 'NIFTY', 'BANKNIFTY'
+  timeframe String   // '1m', '5m', '1d'
+  timestamp DateTime
+  open      Float
+  high      Float
+  low       Float
+  close     Float
+  volume    Float?
+  oi        Float?
+  createdAt DateTime @default(now())
+
+  @@unique([symbol, timeframe, timestamp])
+  @@index([symbol, timeframe, timestamp])
+}
+
+model OptionSnapshot {
+  id         Int      @id @default(autoincrement())
+  timestamp  DateTime
+  symbol     String   // 'NIFTY'
+  expiry     DateTime
+  strike     Float
+  optionType String   // 'CE' or 'PE'
+  ltp        Float?
+  oi         Float?
+  volume     Float?
+  iv         Float?
+  bid        Float?
+  ask        Float?
+  delta      Float?
+  gamma      Float?
+  theta      Float?
+  vega       Float?
+  createdAt  DateTime @default(now())
+
+  @@index([symbol, timestamp, strike, optionType])
+}
+
+model FeatureVector {
+  id         Int      @id @default(autoincrement())
+  timestamp  DateTime
+  symbol     String   // 'NIFTY'
+  features   String   // JSON string of 40 calculated features
+  label      Int?     // 0=NoTrade, 1=BuyCE, 2=BuyPE
+  labelMeta  String?  // JSON string: pnl, barrier hit details, etc.
+  createdAt  DateTime @default(now())
+
+  @@index([symbol, timestamp])
+}
+
+model Prediction {
+  id           Int      @id @default(autoincrement())
+  timestamp    DateTime
+  symbol       String
+  signal       String   // 'BUY_CE', 'BUY_PE', 'NO_TRADE'
+  confidence   Float
+  modelVersion String
+  featuresId   Int?
+  entryPrice   Float?
+  exitPrice    Float?
+  exitReason   String?  // 'TARGET', 'STOPLOSS', 'TIME_EXPIRY'
+  pnlPoints    Float?
+  pnlPercent   Float?
+  wasCorrect   Boolean?
+  createdAt    DateTime @default(now())
+
+  @@index([symbol, timestamp])
+}
+
+model PerformanceLog {
+  id           Int      @id @default(autoincrement())
+  date         DateTime @unique
+  totalSignals Int      @default(0)
+  tradesTaken  Int      @default(0)
+  wins         Int      @default(0)
+  losses       Int      @default(0)
+  totalPnl     Float    @default(0)
+  winRate      Float    @default(0)
+  avgRr        Float    @default(0)
+  modelVersion String?
+  createdAt    DateTime @default(now())
+}

@@ -1,0 +1,132 @@
+{
+ "run_at": "2026-12-07T20:03:39",
+ "protocol": "docs/SCALP_RESEARCH.md Part V",
+ "usable_days": 136,
+ "days": [
+  "2026-05-14",
+  "2026-11-30"
+ ],
+ "train_only_days": [
+  "2026-05-14",
+  "2026-07-10"
+ ],
+ "test_days": [
+  "2026-07-13",
+  "2026-11-30"
+ ],
+ "n_test_days": 96,
+ "excluded_days": {
+  "2026-11-08": "not a normal session (future bars in 41/340 minutes)"
+ },
+ "days_without_angel_candles": [
+  "2026-07-14"
+ ],
+ "triggers": {
+  "all": 2684,
+  "ok": 2684
+ },
+ "baseline_unfiltered": {
+  "trades": 851,
+  "dropped": 0,
+  "expectancy_pts": -2.5306316208187107,
+  "win_rate": 0.33607520564042304,
+  "pf": 0.4595936026431137,
+  "boot_low": -3.1432578314866615,
+  "exp_older_half": -1.9767614196242058,
+  "exp_newer_half": -2.994782027003306,
+  "expectancy_stress_pts": -3.5301466208187104,
+  "per_lot_rs": -164.4910553532162
+ },
+ "candidates": {
+  "LGB-0.55": {
+   "trades": 33,
+   "dropped": 0,
+   "expectancy_pts": -4.621750491778087,
+   "win_rate": 0.24242424242424243,
+   "pf": 0.25398664104769675,
+   "boot_low": -7.340520599833192,
+   "exp_older_half": -4.077684115293847,
+   "exp_newer_half": -4.858301090249498,
+   "expectancy_stress_pts": -5.621265491778089,
+   "per_lot_rs": -300.41378196557565,
+   "vs_baseline_boot_low": -4.943160649577239,
+   "checks": {
+    "1 >= 150 trades": false,
+    "2 expectancy > 0 and boot 1.25% > 0": false,
+    "3 PF >= 1.2": false,
+    "4 both halves > 0": false,
+    "5 > 0 at Rs1.00 each side": false,
+    "6 filter adds value (paired boot 1.25% > 0)": false
+   },
+   "pass": false
+  },
+  "LGB-0.60": {
+   "trades": 3,
+   "dropped": 0,
+   "expectancy_pts": 5.255904341079489,
+   "win_rate": 1.0,
+   "pf": Infinity,
+   "boot_low": 0.384427298446151,
+   "exp_older_half": 1.745398372196151,
+   "exp_newer_half": 12.276916278846166,
+   "expectancy_stress_pts": 4.2563893410794895,
+   "per_lot_rs": 341.6337821701668,
+   "vs_baseline_boot_low": 2.5602832263256037,
+   "checks": {
+    "1 >= 150 trades": false,
+    "2 expectancy > 0 and boot 1.25% > 0": true,
+    "3 PF >= 1.2": true,
+    "4 both halves > 0": true,
+    "5 > 0 at Rs1.00 each side": true,
+    "6 filter adds value (paired boot 1.25% > 0)": true
+   },
+   "pass": false
+  },
+  "LR-0.55": {
+   "trades": 6,
+   "dropped": 0,
+   "expectancy_pts": -7.834486552153852,
+   "win_rate": 0.16666666666666666,
+   "pf": 0.18295035849673746,
+   "boot_low": -11.711772382428858,
+   "exp_older_half": -11.708854323453846,
+   "exp_newer_half": -7.059612997893852,
+   "expectancy_stress_pts": -8.834001552153852,
+   "per_lot_rs": -509.24162589000036,
+   "vs_baseline_boot_low": -9.619448598202165,
+   "checks": {
+    "1 >= 150 trades": false,
+    "2 expectancy > 0 and boot 1.25% > 0": false,
+    "3 PF >= 1.2": false,
+    "4 both halves > 0": false,
+    "5 > 0 at Rs1.00 each side": false,
+    "6 filter adds value (paired boot 1.25% > 0)": false
+   },
+   "pass": false
+  },
+  "LR-0.60": {
+   "trades": 2,
+   "dropped": 0,
+   "expectancy_pts": -12.32213451985384,
+   "win_rate": 0.0,
+   "pf": 0.0,
+   "boot_low": -13.570631915053829,
+   "exp_older_half": -11.073637124653851,
+   "exp_newer_half": -13.570631915053829,
+   "expectancy_stress_pts": -13.32164951985384,
+   "per_lot_rs": -800.9387437904996,
+   "vs_baseline_boot_low": -11.51779645594663,
+   "checks": {
+    "1 >= 150 trades": false,
+    "2 expectancy > 0 and boot 1.25% > 0": false,
+    "3 PF >= 1.2": false,
+    "4 both halves > 0": false,
+    "5 > 0 at Rs1.00 each side": false,
+    "6 filter adds value (paired boot 1.25% > 0)": false
+   },
+   "pass": false
+  }
+ },
+ "chosen": null,
+ "verdict": "FAIL"
+}

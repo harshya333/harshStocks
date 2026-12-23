@@ -1,0 +1,373 @@
+{
+ "protocol": "docs/SCALP_RESEARCH.md Part AR (17c4973)",
+ "run_at": "2026-12-10T01:39:58",
+ "days": 75,
+ "starts": 655,
+ "starts_per_day": 8.73,
+ "status": {
+  "ok": 627,
+  "no_contract": 28
+ },
+ "label_how": {
+  "stop": 340,
+  "target": 173,
+  "time": 142
+ },
+ "real_start_share_all": 0.264,
+ "baseline": {
+  "all": {
+   "trades": 581,
+   "mean": -1.892,
+   "median": -4.512,
+   "real_start_share": 0.267,
+   "win": 0.351,
+   "days_pos": "7/62"
+  },
+  "2026-06": {
+   "trades": 129,
+   "mean": -2.289,
+   "median": -5.313,
+   "real_start_share": 0.302,
+   "win": 0.326,
+   "days_pos": "3/21"
+  },
+  "2026-07": {
+   "trades": 217,
+   "mean": -2.258,
+   "median": -5.039,
+   "real_start_share": 0.263,
+   "win": 0.327,
+   "days_pos": "2/22"
+  },
+  "2026-08": {
+   "trades": 235,
+   "mean": -1.336,
+   "median": -2.14,
+   "real_start_share": 0.251,
+   "win": 0.387,
+   "days_pos": "2/19"
+  }
+ },
+ "input_auc_dev_all": {
+  "mv_atr": 0.494,
+  "mv_secs": 0.489,
+  "accel": 0.477,
+  "pullback": 0.473,
+  "brk_day": 0.549,
+  "brk_or": 0.516,
+  "brk_prev": 0.496,
+  "round_ahead": 0.473,
+  "squeeze": 0.433,
+  "atr_rel": 0.473,
+  "range_rel": 0.429,
+  "vix": 0.545,
+  "day_align": 0.515,
+  "trend15": 0.514,
+  "ema_align": 0.483,
+  "vol_surge": 0.468,
+  "dir_vol": 0.514,
+  "straddle_chg": 0.525,
+  "tod": 0.448,
+  "dte": 0.55,
+  "day_fizzle": 0.493
+ },
+ "oos_auc": {
+  "LR": {
+   "all": 0.54,
+   "2026-06": 0.475,
+   "2026-07": 0.553,
+   "2026-08": 0.56
+  },
+  "LGB": {
+   "all": 0.506,
+   "2026-06": 0.5,
+   "2026-07": 0.536,
+   "2026-08": 0.484
+  }
+ },
+ "variants": {
+  "LR_q0.5": {
+   "all": {
+    "trades": 278,
+    "mean": -1.643,
+    "median": -4.028,
+    "real_start_share": 0.306,
+    "win": 0.381,
+    "days_pos": "17/58"
+   },
+   "2026-06": {
+    "trades": 93,
+    "mean": -2.123,
+    "median": -5.018,
+    "real_start_share": 0.312,
+    "win": 0.344,
+    "days_pos": "3/19"
+   },
+   "2026-07": {
+    "trades": 107,
+    "mean": -1.853,
+    "median": -4.839,
+    "real_start_share": 0.29,
+    "win": 0.374,
+    "days_pos": "5/20"
+   },
+   "2026-08": {
+    "trades": 78,
+    "mean": -0.781,
+    "median": -1.303,
+    "real_start_share": 0.321,
+    "win": 0.436,
+    "days_pos": "9/19"
+   },
+   "go": false
+  },
+  "LR_q0.7": {
+   "all": {
+    "trades": 192,
+    "mean": -1.722,
+    "median": -4.691,
+    "real_start_share": 0.307,
+    "win": 0.375,
+    "days_pos": "16/53"
+   },
+   "2026-06": {
+    "trades": 78,
+    "mean": -2.193,
+    "median": -5.006,
+    "real_start_share": 0.295,
+    "win": 0.333,
+    "days_pos": "2/18"
+   },
+   "2026-07": {
+    "trades": 76,
+    "mean": -1.794,
+    "median": -4.824,
+    "real_start_share": 0.289,
+    "win": 0.368,
+    "days_pos": "5/18"
+   },
+   "2026-08": {
+    "trades": 38,
+    "mean": -0.614,
+    "median": -0.885,
+    "real_start_share": 0.368,
+    "win": 0.474,
+    "days_pos": "9/17"
+   },
+   "go": false
+  },
+  "LR_q0.8": {
+   "all": {
+    "trades": 134,
+    "mean": -1.56,
+    "median": -4.423,
+    "real_start_share": 0.321,
+    "win": 0.388,
+    "days_pos": "15/46"
+   },
+   "2026-06": {
+    "trades": 64,
+    "mean": -2.056,
+    "median": -4.946,
+    "real_start_share": 0.297,
+    "win": 0.344,
+    "days_pos": "4/16"
+   },
+   "2026-07": {
+    "trades": 45,
+    "mean": -0.674,
+    "median": -2.014,
+    "real_start_share": 0.4,
+    "win": 0.444,
+    "days_pos": "6/17"
+   },
+   "2026-08": {
+    "trades": 25,
+    "mean": -1.886,
+    "median": -3.137,
+    "real_start_share": 0.24,
+    "win": 0.4,
+    "days_pos": "5/13"
+   },
+   "go": false
+  },
+  "LR_q0.9": {
+   "all": {
+    "trades": 86,
+    "mean": -1.672,
+    "median": -4.922,
+    "real_start_share": 0.314,
+    "win": 0.36,
+    "days_pos": "12/35"
+   },
+   "2026-06": {
+    "trades": 49,
+    "mean": -1.966,
+    "median": -4.962,
+    "real_start_share": 0.327,
+    "win": 0.347,
+    "days_pos": "4/15"
+   },
+   "2026-07": {
+    "trades": 31,
+    "mean": -1.194,
+    "median": -3.353,
+    "real_start_share": 0.323,
+    "win": 0.387,
+    "days_pos": "6/16"
+   },
+   "2026-08": {
+    "trades": 6,
+    "mean": -1.734,
+    "median": -1.195,
+    "real_start_share": 0.167,
+    "win": 0.333,
+    "days_pos": "2/4"
+   },
+   "go": false
+  },
+  "LGB_q0.5": {
+   "all": {
+    "trades": 327,
+    "mean": -1.927,
+    "median": -4.748,
+    "real_start_share": 0.272,
+    "win": 0.358,
+    "days_pos": "13/60"
+   },
+   "2026-06": {
+    "trades": 129,
+    "mean": -2.289,
+    "median": -5.313,
+    "real_start_share": 0.302,
+    "win": 0.326,
+    "days_pos": "3/21"
+   },
+   "2026-07": {
+    "trades": 102,
+    "mean": -1.563,
+    "median": -4.79,
+    "real_start_share": 0.304,
+    "win": 0.402,
+    "days_pos": "6/20"
+   },
+   "2026-08": {
+    "trades": 96,
+    "mean": -1.828,
+    "median": -2.966,
+    "real_start_share": 0.198,
+    "win": 0.354,
+    "days_pos": "4/19"
+   },
+   "go": false
+  },
+  "LGB_q0.7": {
+   "all": {
+    "trades": 233,
+    "mean": -2.068,
+    "median": -4.994,
+    "real_start_share": 0.275,
+    "win": 0.356,
+    "days_pos": "15/57"
+   },
+   "2026-06": {
+    "trades": 129,
+    "mean": -2.289,
+    "median": -5.313,
+    "real_start_share": 0.302,
+    "win": 0.326,
+    "days_pos": "3/21"
+   },
+   "2026-07": {
+    "trades": 54,
+    "mean": -1.234,
+    "median": -2.935,
+    "real_start_share": 0.333,
+    "win": 0.426,
+    "days_pos": "7/18"
+   },
+   "2026-08": {
+    "trades": 50,
+    "mean": -2.396,
+    "median": -5.005,
+    "real_start_share": 0.14,
+    "win": 0.36,
+    "days_pos": "5/18"
+   },
+   "go": false
+  },
+  "LGB_q0.8": {
+   "all": {
+    "trades": 191,
+    "mean": -2.011,
+    "median": -5.018,
+    "real_start_share": 0.304,
+    "win": 0.356,
+    "days_pos": "16/51"
+   },
+   "2026-06": {
+    "trades": 129,
+    "mean": -2.289,
+    "median": -5.313,
+    "real_start_share": 0.302,
+    "win": 0.326,
+    "days_pos": "3/21"
+   },
+   "2026-07": {
+    "trades": 40,
+    "mean": -1.59,
+    "median": -4.845,
+    "real_start_share": 0.325,
+    "win": 0.375,
+    "days_pos": "6/16"
+   },
+   "2026-08": {
+    "trades": 22,
+    "mean": -1.148,
+    "median": -0.096,
+    "real_start_share": 0.273,
+    "win": 0.5,
+    "days_pos": "7/14"
+   },
+   "go": false
+  },
+  "LGB_q0.9": {
+   "all": {
+    "trades": 149,
+    "mean": -2.477,
+    "median": -5.326,
+    "real_start_share": 0.289,
+    "win": 0.309,
+    "days_pos": "6/38"
+   },
+   "2026-06": {
+    "trades": 129,
+    "mean": -2.289,
+    "median": -5.313,
+    "real_start_share": 0.302,
+    "win": 0.326,
+    "days_pos": "3/21"
+   },
+   "2026-07": {
+    "trades": 17,
+    "mean": -3.125,
+    "median": -5.134,
+    "real_start_share": 0.235,
+    "win": 0.235,
+    "days_pos": "3/14"
+   },
+   "2026-08": {
+    "trades": 3,
+    "mean": -6.875,
+    "median": -6.617,
+    "real_start_share": 0.0,
+    "win": 0.0,
+    "days_pos": "0/3"
+   },
+   "go": false
+  }
+ },
+ "go_variants": [],
+ "chosen": null,
+ "verdict": "NO_GO"
+}

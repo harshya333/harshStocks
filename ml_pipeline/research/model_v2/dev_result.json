@@ -1,0 +1,516 @@
+{
+ "part": "AW",
+ "stage": "dev",
+ "days": 76,
+ "rows": 25093,
+ "folds": {
+  "2026-06": {
+   "train_days": 11,
+   "test_days": 21,
+   "M1": {
+    "trades": 4755,
+    "days": 21,
+    "mean_net": -1.592,
+    "win": 0.383,
+    "boot5": -1.865,
+    "random_same_rows": -1.622,
+    "edge_vs_random": 0.03,
+    "ce_share": 0.384,
+    "by_month": {
+     "2026-06": -1.592
+    }
+   },
+   "M1_top": {
+    "trades": 0
+   },
+   "top_threshold": Infinity,
+   "diag": {
+    "move_auc": 0.624,
+    "direction_auc_given_move": 0.508,
+    "big_move_rows_test": 844
+   },
+   "RANDOM": {
+    "trades": 6965,
+    "days": 21,
+    "mean_net": -1.645,
+    "win": 0.38,
+    "boot5": -1.754,
+    "random_same_rows": -1.567,
+    "edge_vs_random": -0.079,
+    "ce_share": 0.497,
+    "by_month": {
+     "2026-06": -1.645
+    }
+   },
+   "CE": {
+    "trades": 6965,
+    "days": 21,
+    "mean_net": -1.669,
+    "win": 0.381,
+    "boot5": -1.918,
+    "random_same_rows": -1.567,
+    "edge_vs_random": -0.102,
+    "ce_share": 1.0,
+    "by_month": {
+     "2026-06": -1.669
+    }
+   },
+   "PE": {
+    "trades": 6965,
+    "days": 21,
+    "mean_net": -1.465,
+    "win": 0.397,
+    "boot5": -1.778,
+    "random_same_rows": -1.567,
+    "edge_vs_random": 0.102,
+    "ce_share": 0.0,
+    "by_month": {
+     "2026-06": -1.465
+    }
+   },
+   "MOM5": {
+    "trades": 6934,
+    "days": 21,
+    "mean_net": -1.639,
+    "win": 0.373,
+    "boot5": -1.837,
+    "random_same_rows": -1.565,
+    "edge_vs_random": -0.074,
+    "ce_share": 0.491,
+    "by_month": {
+     "2026-06": -1.639
+    }
+   },
+   "REV5": {
+    "trades": 6934,
+    "days": 21,
+    "mean_net": -1.49,
+    "win": 0.405,
+    "boot5": -1.684,
+    "random_same_rows": -1.565,
+    "edge_vs_random": 0.074,
+    "ce_share": 0.509,
+    "by_month": {
+     "2026-06": -1.49
+    }
+   },
+   "FADE_STRETCH": {
+    "trades": 4670,
+    "days": 21,
+    "mean_net": -1.718,
+    "win": 0.389,
+    "boot5": -2.042,
+    "random_same_rows": -1.61,
+    "edge_vs_random": -0.108,
+    "ce_share": 0.445,
+    "by_month": {
+     "2026-06": -1.718
+    }
+   },
+   "RV_HIGH_RANDOM": {
+    "trades": 442,
+    "days": 20,
+    "mean_net": -1.507,
+    "win": 0.387,
+    "boot5": -2.294,
+    "random_same_rows": -1.355,
+    "edge_vs_random": -0.152,
+    "ce_share": 0.477,
+    "by_month": {
+     "2026-06": -1.507
+    }
+   }
+  },
+  "2026-07": {
+   "train_days": 32,
+   "test_days": 23,
+   "M1": {
+    "trades": 2503,
+    "days": 23,
+    "mean_net": -1.378,
+    "win": 0.388,
+    "boot5": -1.776,
+    "random_same_rows": -1.434,
+    "edge_vs_random": 0.056,
+    "ce_share": 0.382,
+    "by_month": {
+     "2026-07": -1.378
+    }
+   },
+   "M1_top": {
+    "trades": 64,
+    "days": 9,
+    "mean_net": -2.292,
+    "win": 0.375,
+    "boot5": -6.803,
+    "random_same_rows": -2.379,
+    "edge_vs_random": 0.087,
+    "ce_share": 0.375,
+    "by_month": {
+     "2026-07": -2.292
+    }
+   },
+   "top_threshold": 3.857,
+   "diag": {
+    "move_auc": 0.594,
+    "direction_auc_given_move": 0.475,
+    "big_move_rows_test": 425
+   },
+   "RANDOM": {
+    "trades": 7804,
+    "days": 23,
+    "mean_net": -1.576,
+    "win": 0.367,
+    "boot5": -1.68,
+    "random_same_rows": -1.504,
+    "edge_vs_random": -0.072,
+    "ce_share": 0.496,
+    "by_month": {
+     "2026-07": -1.576
+    }
+   },
+   "CE": {
+    "trades": 7804,
+    "days": 23,
+    "mean_net": -1.483,
+    "win": 0.372,
+    "boot5": -1.703,
+    "random_same_rows": -1.504,
+    "edge_vs_random": 0.021,
+    "ce_share": 1.0,
+    "by_month": {
+     "2026-07": -1.483
+    }
+   },
+   "PE": {
+    "trades": 7804,
+    "days": 23,
+    "mean_net": -1.525,
+    "win": 0.378,
+    "boot5": -1.758,
+    "random_same_rows": -1.504,
+    "edge_vs_random": -0.021,
+    "ce_share": 0.0,
+    "by_month": {
+     "2026-07": -1.525
+    }
+   },
+   "MOM5": {
+    "trades": 7768,
+    "days": 23,
+    "mean_net": -1.457,
+    "win": 0.368,
+    "boot5": -1.63,
+    "random_same_rows": -1.506,
+    "edge_vs_random": 0.049,
+    "ce_share": 0.489,
+    "by_month": {
+     "2026-07": -1.457
+    }
+   },
+   "REV5": {
+    "trades": 7768,
+    "days": 23,
+    "mean_net": -1.556,
+    "win": 0.382,
+    "boot5": -1.71,
+    "random_same_rows": -1.506,
+    "edge_vs_random": -0.049,
+    "ce_share": 0.511,
+    "by_month": {
+     "2026-07": -1.556
+    }
+   },
+   "FADE_STRETCH": {
+    "trades": 4516,
+    "days": 22,
+    "mean_net": -1.607,
+    "win": 0.374,
+    "boot5": -1.847,
+    "random_same_rows": -1.524,
+    "edge_vs_random": -0.083,
+    "ce_share": 0.247,
+    "by_month": {
+     "2026-07": -1.607
+    }
+   },
+   "RV_HIGH_RANDOM": {
+    "trades": 235,
+    "days": 23,
+    "mean_net": -0.834,
+    "win": 0.404,
+    "boot5": -1.982,
+    "random_same_rows": -0.973,
+    "edge_vs_random": 0.139,
+    "ce_share": 0.532,
+    "by_month": {
+     "2026-07": -0.834
+    }
+   }
+  },
+  "2026-08": {
+   "train_days": 55,
+   "test_days": 21,
+   "M1": {
+    "trades": 1569,
+    "days": 21,
+    "mean_net": -1.317,
+    "win": 0.369,
+    "boot5": -1.61,
+    "random_same_rows": -1.265,
+    "edge_vs_random": -0.052,
+    "ce_share": 0.416,
+    "by_month": {
+     "2026-08": -1.317
+    }
+   },
+   "M1_top": {
+    "trades": 53,
+    "days": 14,
+    "mean_net": -0.101,
+    "win": 0.472,
+    "boot5": -2.523,
+    "random_same_rows": -1.001,
+    "edge_vs_random": 0.9,
+    "ce_share": 0.226,
+    "by_month": {
+     "2026-08": -0.101
+    }
+   },
+   "top_threshold": 2.75,
+   "diag": {
+    "move_auc": 0.547,
+    "direction_auc_given_move": 0.497,
+    "big_move_rows_test": 198
+   },
+   "RANDOM": {
+    "trades": 6579,
+    "days": 21,
+    "mean_net": -1.225,
+    "win": 0.362,
+    "boot5": -1.323,
+    "random_same_rows": -1.288,
+    "edge_vs_random": 0.063,
+    "ce_share": 0.496,
+    "by_month": {
+     "2026-08": -1.225
+    }
+   },
+   "CE": {
+    "trades": 6579,
+    "days": 21,
+    "mean_net": -1.279,
+    "win": 0.345,
+    "boot5": -1.474,
+    "random_same_rows": -1.288,
+    "edge_vs_random": 0.009,
+    "ce_share": 1.0,
+    "by_month": {
+     "2026-08": -1.279
+    }
+   },
+   "PE": {
+    "trades": 6579,
+    "days": 21,
+    "mean_net": -1.297,
+    "win": 0.369,
+    "boot5": -1.458,
+    "random_same_rows": -1.288,
+    "edge_vs_random": -0.009,
+    "ce_share": 0.0,
+    "by_month": {
+     "2026-08": -1.297
+    }
+   },
+   "MOM5": {
+    "trades": 6555,
+    "days": 21,
+    "mean_net": -1.265,
+    "win": 0.342,
+    "boot5": -1.412,
+    "random_same_rows": -1.289,
+    "edge_vs_random": 0.024,
+    "ce_share": 0.488,
+    "by_month": {
+     "2026-08": -1.265
+    }
+   },
+   "REV5": {
+    "trades": 6555,
+    "days": 21,
+    "mean_net": -1.313,
+    "win": 0.371,
+    "boot5": -1.472,
+    "random_same_rows": -1.289,
+    "edge_vs_random": -0.024,
+    "ce_share": 0.512,
+    "by_month": {
+     "2026-08": -1.313
+    }
+   },
+   "FADE_STRETCH": {
+    "trades": 3329,
+    "days": 20,
+    "mean_net": -1.226,
+    "win": 0.348,
+    "boot5": -1.444,
+    "random_same_rows": -1.356,
+    "edge_vs_random": 0.13,
+    "ce_share": 0.88,
+    "by_month": {
+     "2026-08": -1.226
+    }
+   },
+   "RV_HIGH_RANDOM": {
+    "trades": 50,
+    "days": 17,
+    "mean_net": -1.554,
+    "win": 0.34,
+    "boot5": -3.133,
+    "random_same_rows": -1.289,
+    "edge_vs_random": -0.265,
+    "ce_share": 0.46,
+    "by_month": {
+     "2026-08": -1.554
+    }
+   }
+  }
+ },
+ "primary_jul_aug": {
+  "M1": {
+   "trades": 4072,
+   "days": 44,
+   "mean_net": -1.355,
+   "win": 0.381,
+   "boot5": -1.619,
+   "random_same_rows": -1.369,
+   "edge_vs_random": 0.014,
+   "ce_share": 0.395,
+   "by_month": {
+    "2026-07": -1.378,
+    "2026-08": -1.317
+   }
+  },
+  "M1_top": {
+   "trades": 117,
+   "days": 23,
+   "mean_net": -1.299,
+   "win": 0.419,
+   "boot5": -3.312,
+   "random_same_rows": -1.755,
+   "edge_vs_random": 0.455,
+   "ce_share": 0.308,
+   "by_month": {
+    "2026-07": -2.292,
+    "2026-08": -0.101
+   }
+  },
+  "RANDOM": {
+   "trades": 14383,
+   "days": 44,
+   "mean_net": -1.416,
+   "win": 0.365,
+   "boot5": -1.498,
+   "random_same_rows": -1.405,
+   "edge_vs_random": -0.01,
+   "ce_share": 0.496,
+   "by_month": {
+    "2026-07": -1.576,
+    "2026-08": -1.225
+   }
+  },
+  "CE": {
+   "trades": 14383,
+   "days": 44,
+   "mean_net": -1.39,
+   "win": 0.359,
+   "boot5": -1.544,
+   "random_same_rows": -1.405,
+   "edge_vs_random": 0.016,
+   "ce_share": 1.0,
+   "by_month": {
+    "2026-07": -1.483,
+    "2026-08": -1.279
+   }
+  },
+  "PE": {
+   "trades": 14383,
+   "days": 44,
+   "mean_net": -1.421,
+   "win": 0.374,
+   "boot5": -1.573,
+   "random_same_rows": -1.405,
+   "edge_vs_random": -0.016,
+   "ce_share": 0.0,
+   "by_month": {
+    "2026-07": -1.525,
+    "2026-08": -1.297
+   }
+  },
+  "MOM5": {
+   "trades": 14323,
+   "days": 44,
+   "mean_net": -1.369,
+   "win": 0.356,
+   "boot5": -1.485,
+   "random_same_rows": -1.407,
+   "edge_vs_random": 0.038,
+   "ce_share": 0.489,
+   "by_month": {
+    "2026-07": -1.457,
+    "2026-08": -1.265
+   }
+  },
+  "REV5": {
+   "trades": 14323,
+   "days": 44,
+   "mean_net": -1.445,
+   "win": 0.377,
+   "boot5": -1.554,
+   "random_same_rows": -1.407,
+   "edge_vs_random": -0.038,
+   "ce_share": 0.511,
+   "by_month": {
+    "2026-07": -1.556,
+    "2026-08": -1.313
+   }
+  },
+  "FADE_STRETCH": {
+   "trades": 7845,
+   "days": 42,
+   "mean_net": -1.445,
+   "win": 0.363,
+   "boot5": -1.621,
+   "random_same_rows": -1.452,
+   "edge_vs_random": 0.007,
+   "ce_share": 0.515,
+   "by_month": {
+    "2026-07": -1.607,
+    "2026-08": -1.226
+   }
+  },
+  "RV_HIGH_RANDOM": {
+   "trades": 285,
+   "days": 40,
+   "mean_net": -0.96,
+   "win": 0.393,
+   "boot5": -1.861,
+   "random_same_rows": -1.028,
+   "edge_vs_random": 0.068,
+   "ce_share": 0.519,
+   "by_month": {
+    "2026-07": -0.834,
+    "2026-08": -1.554
+   }
+  }
+ },
+ "go_checks": {
+  "trades>=100": true,
+  "mean>0": false,
+  "boot5>0": false,
+  "jul>0": false,
+  "aug>0": false,
+  "beats_random_same_rows": true
+ },
+ "verdict": "NO_GO"
+}

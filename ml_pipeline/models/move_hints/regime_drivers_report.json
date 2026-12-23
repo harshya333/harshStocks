@@ -1,0 +1,325 @@
+{
+ "part": "AU-A3",
+ "status": "DISCOVERY",
+ "days": {
+  "learn": 43,
+  "aug": 15,
+  "recorder": 9
+ },
+ "fade_mean": {
+  "learn": 0.525,
+  "aug": 0.466,
+  "recorder": 0.565
+ },
+ "features": [
+  {
+   "feature": "dte",
+   "learn_rho": 0.267,
+   "n_learn": 43,
+   "aug_rho": -0.359,
+   "n_aug": 15,
+   "recorder_rho": -0.356,
+   "n_recorder": 9,
+   "learn_fade_low_vs_high_half": [
+    0.49,
+    0.584
+   ],
+   "learn_median": 5.0
+  },
+  {
+   "feature": "prev_move",
+   "learn_rho": 0.233,
+   "n_learn": 42,
+   "aug_rho": 0.158,
+   "n_aug": 15,
+   "recorder_rho": 0.333,
+   "n_recorder": 9,
+   "learn_fade_low_vs_high_half": [
+    0.475,
+    0.574
+   ],
+   "learn_median": 1.175
+  },
+  {
+   "feature": "abs_prev_move",
+   "learn_rho": 0.194,
+   "n_learn": 42,
+   "aug_rho": -0.086,
+   "n_aug": 15,
+   "recorder_rho": 0.233,
+   "n_recorder": 9,
+   "learn_fade_low_vs_high_half": [
+    0.501,
+    0.548
+   ],
+   "learn_median": 100.038
+  },
+  {
+   "feature": "rv_vs_iv",
+   "learn_rho": 0.134,
+   "n_learn": 42,
+   "aug_rho": -0.074,
+   "n_aug": 12,
+   "recorder_rho": -0.667,
+   "n_recorder": 9,
+   "learn_fade_low_vs_high_half": [
+    0.461,
+    0.57
+   ],
+   "learn_median": 2.721
+  },
+  {
+   "feature": "open15_range",
+   "learn_rho": 0.104,
+   "n_learn": 43,
+   "aug_rho": 0.173,
+   "n_aug": 15,
+   "recorder_rho": -0.45,
+   "n_recorder": 9,
+   "learn_fade_low_vs_high_half": [
+    0.531,
+    0.518
+   ],
+   "learn_median": 81.125
+  },
+  {
+   "feature": "abs_gap",
+   "learn_rho": -0.097,
+   "n_learn": 42,
+   "aug_rho": -0.198,
+   "n_aug": 15,
+   "recorder_rho": -0.783,
+   "n_recorder": 9,
+   "learn_fade_low_vs_high_half": [
+    0.517,
+    0.531
+   ],
+   "learn_median": 67.65
+  },
+  {
+   "feature": "iv_proxy",
+   "learn_rho": -0.093,
+   "n_learn": 42,
+   "aug_rho": 0.508,
+   "n_aug": 12,
+   "recorder_rho": 0.467,
+   "n_recorder": 9,
+   "learn_fade_low_vs_high_half": [
+    0.545,
+    0.485
+   ],
+   "learn_median": 61.146
+  },
+  {
+   "feature": "gap",
+   "learn_rho": -0.078,
+   "n_learn": 42,
+   "aug_rho": -0.209,
+   "n_aug": 15,
+   "recorder_rho": 0.733,
+   "n_recorder": 9,
+   "learn_fade_low_vs_high_half": [
+    0.539,
+    0.509
+   ],
+   "learn_median": -15.363
+  },
+  {
+   "feature": "prev_range",
+   "learn_rho": 0.07,
+   "n_learn": 42,
+   "aug_rho": 0.399,
+   "n_aug": 15,
+   "recorder_rho": 0.3,
+   "n_recorder": 9,
+   "learn_fade_low_vs_high_half": [
+    0.518,
+    0.53
+   ],
+   "learn_median": 204.313
+  },
+  {
+   "feature": "open15_move",
+   "learn_rho": 0.064,
+   "n_learn": 43,
+   "aug_rho": 0.101,
+   "n_aug": 15,
+   "recorder_rho": 0.317,
+   "n_recorder": 9,
+   "learn_fade_low_vs_high_half": [
+    0.533,
+    0.517
+   ],
+   "learn_median": 16.15
+  },
+  {
+   "feature": "weekday",
+   "learn_rho": -0.018,
+   "n_learn": 43,
+   "aug_rho": 0.138,
+   "n_aug": 15,
+   "recorder_rho": -0.712,
+   "n_recorder": 9,
+   "learn_fade_low_vs_high_half": [
+    0.539,
+    0.506
+   ],
+   "learn_median": 2.0
+  }
+ ],
+ "recorder_table": [
+  {
+   "day": "2026-11-26",
+   "open15_move": 19.25,
+   "open15_range": 102.15,
+   "gap": -21.0,
+   "prev_range": 317.2,
+   "prev_move": -92.35,
+   "abs_gap": 21.0,
+   "abs_prev_move": 92.35,
+   "iv_proxy": 70.815,
+   "rv_vs_iv": 2.794,
+   "dte": 5.0,
+   "weekday": 3.0,
+   "fade": 0.511,
+   "big": 92,
+   "src": "recorder"
+  },
+  {
+   "day": "2026-11-27",
+   "open15_move": -6.25,
+   "open15_range": 104.2,
+   "gap": -64.25,
+   "prev_range": 239.9,
+   "prev_move": 86.25,
+   "abs_gap": 64.25,
+   "abs_prev_move": 86.25,
+   "iv_proxy": 64.741,
+   "rv_vs_iv": 3.117,
+   "dte": 4.0,
+   "weekday": 4.0,
+   "fade": 0.254,
+   "big": 59,
+   "src": "recorder"
+  },
+  {
+   "day": "2026-12-01",
+   "open15_move": 87.8,
+   "open15_range": 104.2,
+   "gap": -19.55,
+   "prev_range": 211.75,
+   "prev_move": 186.65,
+   "abs_gap": 19.55,
+   "abs_prev_move": 186.65,
+   "iv_proxy": 110.499,
+   "rv_vs_iv": 1.811,
+   "dte": 0.0,
+   "weekday": 1.0,
+   "fade": 0.763,
+   "big": 59,
+   "src": "recorder"
+  },
+  {
+   "day": "2026-12-02",
+   "open15_move": -89.2,
+   "open15_range": 92.7,
+   "gap": -242.3,
+   "prev_range": 211.15,
+   "prev_move": 37.7,
+   "abs_gap": 242.3,
+   "abs_prev_move": 37.7,
+   "iv_proxy": 66.621,
+   "rv_vs_iv": 2.712,
+   "dte": 6.0,
+   "weekday": 2.0,
+   "fade": 0.387,
+   "big": 31,
+   "src": "recorder"
+  },
+  {
+   "day": "2026-12-04",
+   "open15_move": 18.5,
+   "open15_range": 111.15,
+   "gap": 33.1,
+   "prev_range": 175.9,
+   "prev_move": -14.75,
+   "abs_gap": 33.1,
+   "abs_prev_move": 14.75,
+   "iv_proxy": 67.831,
+   "rv_vs_iv": 3.192,
+   "dte": 4.0,
+   "weekday": 4.0,
+   "fade": 0.521,
+   "big": 48,
+   "src": "recorder"
+  },
+  {
+   "day": "2026-12-07",
+   "open15_move": 3.6,
+   "open15_range": 66.85,
+   "gap": 24.3,
+   "prev_range": 341.9,
+   "prev_move": 52.15,
+   "abs_gap": 24.3,
+   "abs_prev_move": 52.15,
+   "iv_proxy": 78.222,
+   "rv_vs_iv": 1.661,
+   "dte": 1.0,
+   "weekday": 0.0,
+   "fade": 0.857,
+   "big": 35,
+   "src": "recorder"
+  },
+  {
+   "day": "2026-12-08",
+   "open15_move": 50.75,
+   "open15_range": 61.3,
+   "gap": 40.5,
+   "prev_range": 175.4,
+   "prev_move": 124.9,
+   "abs_gap": 40.5,
+   "abs_prev_move": 124.9,
+   "iv_proxy": 82.949,
+   "rv_vs_iv": 1.424,
+   "dte": 0.0,
+   "weekday": 1.0,
+   "fade": 0.543,
+   "big": 46,
+   "src": "recorder"
+  },
+  {
+   "day": "2026-12-09",
+   "open15_move": 44.6,
+   "open15_range": 81.35,
+   "gap": 8.7,
+   "prev_range": 259.45,
+   "prev_move": 42.05,
+   "abs_gap": 8.7,
+   "abs_prev_move": 42.05,
+   "iv_proxy": 60.243,
+   "rv_vs_iv": 2.598,
+   "dte": 6.0,
+   "weekday": 2.0,
+   "fade": 0.769,
+   "big": 39,
+   "src": "recorder"
+  },
+  {
+   "day": "2026-12-10",
+   "open15_move": 135.85,
+   "open15_range": 140.1,
+   "gap": -55.25,
+   "prev_range": 201.3,
+   "prev_move": -26.95,
+   "abs_gap": 55.25,
+   "abs_prev_move": 26.95,
+   "iv_proxy": 57.34,
+   "rv_vs_iv": 4.7,
+   "dte": 5.0,
+   "weekday": 3.0,
+   "fade": 0.48,
+   "big": 25,
+   "src": "recorder"
+  }
+ ]
+}

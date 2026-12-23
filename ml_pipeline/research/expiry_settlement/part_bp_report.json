@@ -1,0 +1,142 @@
+{
+ "protocol": "SCALP_RESEARCH Part BP",
+ "days": 47,
+ "skipped": {},
+ "verdict": "FAIL",
+ "results": {
+  "15:20": {
+   "n": 2,
+   "ce": 2,
+   "pe": 0,
+   "mean": 301.37996307872635,
+   "median": 301.37996307872635,
+   "win": 1.0,
+   "total": 602.7599261574527,
+   "worst": 289.33259733595276,
+   "best": 313.42732882149994,
+   "half1": null,
+   "n_half1": 0,
+   "half2": 301.37996307872635,
+   "n_half2": 2,
+   "mean_fill_hi": 278.61984993022634,
+   "p_boot": 0.0,
+   "by_month": {
+    "2025-01": 603
+   },
+   "checks": {
+    "n>=20": false,
+    "mean>0": true,
+    "both_halves>0": false,
+    "fill_hi>0": true,
+    "holm": true
+   },
+   "verdict": "TOO_FEW"
+  },
+  "15:25": {
+   "n": 1,
+   "ce": 1,
+   "pe": 0,
+   "mean": 53.311749981499915,
+   "median": 53.311749981499915,
+   "win": 1.0,
+   "total": 53.311749981499915,
+   "worst": 53.311749981499915,
+   "best": 53.311749981499915,
+   "half1": null,
+   "n_half1": 0,
+   "half2": 53.311749981499915,
+   "n_half2": 1,
+   "mean_fill_hi": 30.55163683299981,
+   "p_boot": null,
+   "by_month": {
+    "2025-01": 53
+   },
+   "checks": {
+    "n>=20": false,
+    "mean>0": true,
+    "both_halves>0": false,
+    "fill_hi>0": true,
+    "holm": false
+   },
+   "verdict": "TOO_FEW"
+  }
+ },
+ "mechanism": {
+  "n": 47,
+  "avg_err_median": 1.82,
+  "avg_err_p90": 5.02,
+  "last_err_median": 15.5,
+  "last_err_p90": 45.21
+ },
+ "described": {
+  "15:20 CE": {
+   "n": 46,
+   "mean_gross": -0.468,
+   "mean_edge": -0.385,
+   "corr_edge_gross": 0.765,
+   "corr_spotgap_gross": -0.308
+  },
+  "15:20 PE": {
+   "n": 45,
+   "mean_gross": 0.118,
+   "mean_edge": -0.272,
+   "corr_edge_gross": -0.056,
+   "corr_spotgap_gross": -0.49
+  },
+  "15:25 CE": {
+   "n": 47,
+   "mean_gross": -0.266,
+   "mean_edge": 0.164,
+   "corr_edge_gross": 0.637,
+   "corr_spotgap_gross": -0.16
+  },
+  "15:25 PE": {
+   "n": 47,
+   "mean_gross": 0.134,
+   "mean_edge": -0.329,
+   "corr_edge_gross": 0.022,
+   "corr_spotgap_gross": -0.483
+  }
+ },
+ "trades": [
+  {
+   "t": "15:20",
+   "day": "2025-01-16",
+   "K": 23300.0,
+   "leg": "CE",
+   "F": 23312.09,
+   "fsp": 23311.8,
+   "price": 6.45,
+   "edge": 5.49,
+   "value": 11.8,
+   "net": 289.333,
+   "net_hi": 266.572
+  },
+  {
+   "t": "15:20",
+   "day": "2025-01-30",
+   "K": 23200.0,
+   "leg": "CE",
+   "F": 23249.32,
+   "fsp": 23249.5,
+   "price": 43.7,
+   "edge": 5.47,
+   "value": 49.5,
+   "net": 313.427,
+   "net_hi": 290.667
+  },
+  {
+   "t": "15:25",
+   "day": "2025-01-30",
+   "K": 23200.0,
+   "leg": "CE",
+   "F": 23253.14,
+   "fsp": 23249.5,
+   "price": 47.7,
+   "edge": 5.29,
+   "value": 49.5,
+   "net": 53.312,
+   "net_hi": 30.552
+  }
+ ]
+}

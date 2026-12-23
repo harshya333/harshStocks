@@ -1,0 +1,335 @@
+{
+ "rule": {
+  "name": "ATC",
+  "title": "Afternoon Trend Continuation",
+  "window": [
+   "12:00",
+   "14:30"
+  ],
+  "X_ATR": 1.0,
+  "R_MIN": 0.6,
+  "STOP_FRAC": 0.35,
+  "EXIT": "15:10",
+  "MIN_PAPER_TRADES": 30,
+  "MIN_PF": 1.2
+ },
+ "days": [
+  "2025-06-09",
+  "2026-12-18"
+ ],
+ "all": {
+  "n": 245,
+  "win_rate": 0.473,
+  "avg_win_pts": 47.92,
+  "avg_loss_pts": -33.04,
+  "expectancy_pts": 5.29,
+  "expectancy_rs_per_lot": 344.0,
+  "ci95_pts": [
+   -1.69,
+   11.98
+  ],
+  "profit_factor": 1.3,
+  "realised_rr": 1.45,
+  "max_drawdown_rs_per_lot": 29156.0,
+  "total_rs_per_lot": 84288.0,
+  "sharpe_daily_ann": 1.53,
+  "trades_per_day": 1.0
+ },
+ "H1": {
+  "n": 127,
+  "win_rate": 0.457,
+  "avg_win_pts": 42.68,
+  "avg_loss_pts": -28.08,
+  "expectancy_pts": 4.23,
+  "expectancy_rs_per_lot": 275.0,
+  "ci95_pts": [
+   -4.41,
+   12.52
+  ],
+  "profit_factor": 1.28,
+  "realised_rr": 1.52,
+  "max_drawdown_rs_per_lot": 17968.0,
+  "total_rs_per_lot": 34955.0,
+  "sharpe_daily_ann": 1.36,
+  "trades_per_day": 1.0
+ },
+ "H2": {
+  "n": 118,
+  "win_rate": 0.492,
+  "avg_win_pts": 53.16,
+  "avg_loss_pts": -38.73,
+  "expectancy_pts": 6.43,
+  "expectancy_rs_per_lot": 418.0,
+  "ci95_pts": [
+   -3.75,
+   17.0
+  ],
+  "profit_factor": 1.33,
+  "realised_rr": 1.37,
+  "max_drawdown_rs_per_lot": 29156.0,
+  "total_rs_per_lot": 49333.0,
+  "sharpe_daily_ann": 1.7,
+  "trades_per_day": 1.0
+ },
+ "permutation_p": 0.005,
+ "random_direction_same_moments_pts": -3.34,
+ "pessimistic": {
+  "n": 233,
+  "win_rate": 0.464,
+  "avg_win_pts": 46.92,
+  "avg_loss_pts": -34.15,
+  "expectancy_pts": 3.43,
+  "expectancy_rs_per_lot": 223.0,
+  "ci95_pts": [
+   -3.95,
+   11.02
+  ],
+  "profit_factor": 1.19,
+  "realised_rr": 1.37,
+  "max_drawdown_rs_per_lot": 34113.0,
+  "total_rs_per_lot": 51956.0,
+  "sharpe_daily_ann": 0.98,
+  "trades_per_day": 1.0
+ },
+ "real_premium": {
+  "n": 20,
+  "win_rate": 0.45,
+  "avg_win_pts": 65.89,
+  "avg_loss_pts": -44.58,
+  "expectancy_pts": 5.13,
+  "expectancy_rs_per_lot": 334.0,
+  "ci95_pts": [
+   -23.28,
+   32.71
+  ],
+  "profit_factor": 1.21,
+  "realised_rr": 1.48,
+  "max_drawdown_rs_per_lot": 17595.0,
+  "total_rs_per_lot": 6670.0,
+  "sharpe_daily_ann": 1.21,
+  "trades_per_day": 1.0,
+  "model_same_trades_pts": 7.22,
+  "trades": [
+   {
+    "day": "2026-11-18",
+    "slot": "12:00",
+    "side": "PE",
+    "K": 25250,
+    "real_in": 168.1,
+    "real_out": 168.05,
+    "stopped": false,
+    "real_net": -2.09,
+    "net": 8.12
+   },
+   {
+    "day": "2026-11-19",
+    "slot": "12:00",
+    "side": "CE",
+    "K": 25350,
+    "real_in": 163.95,
+    "real_out": 228.5,
+    "stopped": false,
+    "real_net": 62.43,
+    "net": 60.48
+   },
+   {
+    "day": "2026-11-20",
+    "slot": "12:00",
+    "side": "CE",
+    "K": 25600,
+    "real_in": 122.65,
+    "real_out": 234.3,
+    "stopped": false,
+    "real_net": 109.54,
+    "net": 102.87
+   },
+   {
+    "day": "2026-11-23",
+    "slot": "12:00",
+    "side": "PE",
+    "K": 25500,
+    "real_in": 260.2,
+    "real_out": 319.9,
+    "stopped": false,
+    "real_net": 57.41,
+    "net": 61.12
+   },
+   {
+    "day": "2026-11-25",
+    "slot": "12:00",
+    "side": "CE",
+    "K": 25900,
+    "real_in": 274.9,
+    "real_out": 165.2,
+    "stopped": true,
+    "real_net": -111.78,
+    "net": -95.26
+   },
+   {
+    "day": "2026-11-26",
+    "slot": "12:00",
+    "side": "CE",
+    "K": 25950,
+    "real_in": 201.25,
+    "real_out": 117.65,
+    "stopped": true,
+    "real_net": -85.58,
+    "net": -72.91
+   },
+   {
+    "day": "2026-11-27",
+    "slot": "12:00",
+    "side": "PE",
+    "K": 25700,
+    "real_in": 154.25,
+    "real_out": 202.8,
+    "stopped": false,
+    "real_net": 46.47,
+    "net": 52.4
+   },
+   {
+    "day": "2026-12-01",
+    "slot": "12:00",
+    "side": "PE",
+    "K": 25900,
+    "real_in": 216.25,
+    "real_out": 160.3,
+    "stopped": false,
+    "real_net": -58.0,
+    "net": -49.24
+   },
+   {
+    "day": "2026-12-03",
+    "slot": "12:00",
+    "side": "PE",
+    "K": 25550,
+    "real_in": 147.9,
+    "real_out": 106.0,
+    "stopped": false,
+    "real_net": -43.84,
+    "net": -36.57
+   },
+   {
+    "day": "2026-12-04",
+    "slot": "13:15",
+    "side": "CE",
+    "K": 25750,
+    "real_in": 162.1,
+    "real_out": 160.4,
+    "stopped": false,
+    "real_net": -3.72,
+    "net": -3.56
+   },
+   {
+    "day": "2026-12-07",
+    "slot": "12:45",
+    "side": "CE",
+    "K": 25750,
+    "real_in": 108.15,
+    "real_out": 183.7,
+    "stopped": false,
+    "real_net": 73.52,
+    "net": 29.43
+   },
+   {
+    "day": "2026-12-08",
+    "slot": "12:00",
+    "side": "CE",
+    "K": 26050,
+    "real_in": 266.65,
+    "real_out": 197.95,
+    "stopped": false,
+    "real_net": -70.82,
+    "net": -75.67
+   },
+   {
+    "day": "2026-12-09",
+    "slot": "12:45",
+    "side": "CE",
+    "K": 25950,
+    "real_in": 225.05,
+    "real_out": 210.25,
+    "stopped": false,
+    "real_net": -16.92,
+    "net": -28.81
+   },
+   {
+    "day": "2026-12-10",
+    "slot": "12:00",
+    "side": "PE",
+    "K": 25850,
+    "real_in": 136.3,
+    "real_out": 195.65,
+    "stopped": false,
+    "real_net": 57.29,
+    "net": 56.74
+   },
+   {
+    "day": "2026-12-11",
+    "slot": "12:00",
+    "side": "CE",
+    "K": 25700,
+    "real_in": 149.95,
+    "real_out": 289.5,
+    "stopped": false,
+    "real_net": 137.35,
+    "net": 130.31
+   },
+   {
+    "day": "2026-12-14",
+    "slot": "12:00",
+    "side": "PE",
+    "K": 25850,
+    "real_in": 92.6,
+    "real_out": 82.9,
+    "stopped": false,
+    "real_net": -11.58,
+    "net": -16.09
+   },
+   {
+    "day": "2026-12-15",
+    "slot": "12:00",
+    "side": "PE",
+    "K": 25900,
+    "real_in": 198.5,
+    "real_out": 128.45,
+    "stopped": true,
+    "real_net": -72.05,
+    "net": -18.9
+   },
+   {
+    "day": "2026-12-16",
+    "slot": "12:00",
+    "side": "PE",
+    "K": 25750,
+    "real_in": 159.2,
+    "real_out": 190.85,
+    "stopped": false,
+    "real_net": 29.58,
+    "net": 33.56
+   },
+   {
+    "day": "2026-12-17",
+    "slot": "12:15",
+    "side": "CE",
+    "K": 25650,
+    "real_in": 165.8,
+    "real_out": 153.8,
+    "stopped": false,
+    "real_net": -14.02,
+    "net": -8.05
+   },
+   {
+    "day": "2026-12-18",
+    "slot": "12:30",
+    "side": "CE",
+    "K": 25750,
+    "real_in": 131.1,
+    "real_out": 152.55,
+    "stopped": false,
+    "real_net": 19.45,
+    "net": 14.36
+   }
+  ]
+ }
+}

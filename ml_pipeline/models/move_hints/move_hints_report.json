@@ -1,0 +1,1586 @@
+{
+ "part": "AT",
+ "protocol": "docs/SCALP_RESEARCH.md Part AT",
+ "status": "REPORTING ONLY",
+ "generated_at": "2026-12-10T10:40:27",
+ "days": [
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10"
+ ],
+ "skipped_days_no_model_output": [
+  "2026-11-30",
+  "2026-12-01"
+ ],
+ "thresholds": {
+  "y15": 0.59,
+  "y20": 0.575
+ },
+ "definitions": {
+  "move_pts": 40.0,
+  "horizon_min": 15,
+  "lookback_min": 10,
+  "lean_min": 0.1,
+  "frozen_mask_s": 60
+ },
+ "big_moves_total": 47,
+ "moves_verdicts": {
+  "y15": {
+   "pointed right": 11,
+   "pointed wrong": 5,
+   "no lean": 31
+  },
+  "y20": {
+   "pointed right": 11,
+   "pointed wrong": 4,
+   "no lean": 32
+  }
+ },
+ "false_alarm_all_days": {
+  "y15": {
+   "base": {
+    "minutes": 1672,
+    "down_move_share": 0.0879,
+    "up_move_share": 0.0783
+   },
+   "PE_lean": {
+    "minutes": 442,
+    "same_direction_move": 73,
+    "same_direction_share": 0.1652,
+    "opposite_move": 19,
+    "opposite_share": 0.043
+   },
+   "CE_lean": {
+    "minutes": 66,
+    "same_direction_move": 12,
+    "same_direction_share": 0.1818,
+    "opposite_move": 3,
+    "opposite_share": 0.0455
+   },
+   "no_lean_minutes": 1153,
+   "missing_minutes": 11
+  },
+  "y20": {
+   "base": {
+    "minutes": 1672,
+    "down_move_share": 0.0879,
+    "up_move_share": 0.0783
+   },
+   "PE_lean": {
+    "minutes": 432,
+    "same_direction_move": 74,
+    "same_direction_share": 0.1713,
+    "opposite_move": 26,
+    "opposite_share": 0.0602
+   },
+   "CE_lean": {
+    "minutes": 95,
+    "same_direction_move": 14,
+    "same_direction_share": 0.1474,
+    "opposite_move": 2,
+    "opposite_share": 0.0211
+   },
+   "no_lean_minutes": 1134,
+   "missing_minutes": 11
+  }
+ },
+ "per_day": {
+  "2026-12-02": {
+   "big_moves": [
+    {
+     "start": "09:53",
+     "direction": "DOWN",
+     "move_side": "PE",
+     "ret15": -44.4,
+     "y15": {
+      "lean_pe_minus_ce": 0.009,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": -0.013,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "10:36",
+     "direction": "DOWN",
+     "move_side": "PE",
+     "ret15": -67.0,
+     "y15": {
+      "lean_pe_minus_ce": -0.025,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": 0.012,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "10:51",
+     "direction": "UP",
+     "move_side": "CE",
+     "ret15": 42.1,
+     "y15": {
+      "lean_pe_minus_ce": -0.063,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": -0.045,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "11:42",
+     "direction": "DOWN",
+     "move_side": "PE",
+     "ret15": -55.5,
+     "y15": {
+      "lean_pe_minus_ce": 0.014,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": 0.005,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "12:32",
+     "direction": "UP",
+     "move_side": "CE",
+     "ret15": 61.7,
+     "y15": {
+      "lean_pe_minus_ce": 0.039,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": 0.085,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "13:25",
+     "direction": "DOWN",
+     "move_side": "PE",
+     "ret15": -45.3,
+     "y15": {
+      "lean_pe_minus_ce": 0.023,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": 0.014,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "14:44",
+     "direction": "DOWN",
+     "move_side": "PE",
+     "ret15": -42.4,
+     "y15": {
+      "lean_pe_minus_ce": -0.135,
+      "lean": "CE",
+      "verdict": "pointed wrong",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": -0.072,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    }
+   ],
+   "false_alarm": {
+    "y15": {
+     "base": {
+      "minutes": 275,
+      "down_move_share": 0.0691,
+      "up_move_share": 0.0436
+     },
+     "PE_lean": {
+      "minutes": 0,
+      "same_direction_move": 0,
+      "same_direction_share": null,
+      "opposite_move": 0,
+      "opposite_share": null
+     },
+     "CE_lean": {
+      "minutes": 9,
+      "same_direction_move": 0,
+      "same_direction_share": 0.0,
+      "opposite_move": 2,
+      "opposite_share": 0.2222
+     },
+     "no_lean_minutes": 264,
+     "missing_minutes": 2
+    },
+    "y20": {
+     "base": {
+      "minutes": 275,
+      "down_move_share": 0.0691,
+      "up_move_share": 0.0436
+     },
+     "PE_lean": {
+      "minutes": 5,
+      "same_direction_move": 0,
+      "same_direction_share": 0.0,
+      "opposite_move": 0,
+      "opposite_share": 0.0
+     },
+     "CE_lean": {
+      "minutes": 9,
+      "same_direction_move": 0,
+      "same_direction_share": 0.0,
+      "opposite_move": 0,
+      "opposite_share": 0.0
+     },
+     "no_lean_minutes": 259,
+     "missing_minutes": 2
+    }
+   }
+  },
+  "2026-12-03": {
+   "big_moves": [
+    {
+     "start": "10:29",
+     "direction": "DOWN",
+     "move_side": "PE",
+     "ret15": -47.9,
+     "y15": {
+      "lean_pe_minus_ce": 0.039,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": 0.012,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "10:48",
+     "direction": "UP",
+     "move_side": "CE",
+     "ret15": 66.1,
+     "y15": {
+      "lean_pe_minus_ce": 0.034,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": 0.043,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "11:23",
+     "direction": "DOWN",
+     "move_side": "PE",
+     "ret15": -65.7,
+     "y15": {
+      "lean_pe_minus_ce": 0.355,
+      "lean": "PE",
+      "verdict": "pointed right",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": 0.304,
+      "lean": "PE",
+      "verdict": "pointed right",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "11:43",
+     "direction": "DOWN",
+     "move_side": "PE",
+     "ret15": -56.2,
+     "y15": {
+      "lean_pe_minus_ce": 0.188,
+      "lean": "PE",
+      "verdict": "pointed right",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": 0.244,
+      "lean": "PE",
+      "verdict": "pointed right",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "12:53",
+     "direction": "UP",
+     "move_side": "CE",
+     "ret15": 79.7,
+     "y15": {
+      "lean_pe_minus_ce": -0.045,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": 0.001,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "13:23",
+     "direction": "UP",
+     "move_side": "CE",
+     "ret15": 69.9,
+     "y15": {
+      "lean_pe_minus_ce": 0.065,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": 0.094,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "14:43",
+     "direction": "DOWN",
+     "move_side": "PE",
+     "ret15": -44.1,
+     "y15": {
+      "lean_pe_minus_ce": 0.098,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": 0.207,
+      "lean": "PE",
+      "verdict": "pointed right",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    }
+   ],
+   "false_alarm": {
+    "y15": {
+     "base": {
+      "minutes": 242,
+      "down_move_share": 0.1033,
+      "up_move_share": 0.1198
+     },
+     "PE_lean": {
+      "minutes": 98,
+      "same_direction_move": 22,
+      "same_direction_share": 0.2245,
+      "opposite_move": 1,
+      "opposite_share": 0.0102
+     },
+     "CE_lean": {
+      "minutes": 0,
+      "same_direction_move": 0,
+      "same_direction_share": null,
+      "opposite_move": 0,
+      "opposite_share": null
+     },
+     "no_lean_minutes": 140,
+     "missing_minutes": 4
+    },
+    "y20": {
+     "base": {
+      "minutes": 242,
+      "down_move_share": 0.1033,
+      "up_move_share": 0.1198
+     },
+     "PE_lean": {
+      "minutes": 118,
+      "same_direction_move": 23,
+      "same_direction_share": 0.1949,
+      "opposite_move": 2,
+      "opposite_share": 0.0169
+     },
+     "CE_lean": {
+      "minutes": 11,
+      "same_direction_move": 0,
+      "same_direction_share": 0.0,
+      "opposite_move": 0,
+      "opposite_share": 0.0
+     },
+     "no_lean_minutes": 109,
+     "missing_minutes": 4
+    }
+   }
+  },
+  "2026-12-04": {
+   "big_moves": [
+    {
+     "start": "09:30",
+     "direction": "DOWN",
+     "move_side": "PE",
+     "ret15": -71.3,
+     "y15": {
+      "lean_pe_minus_ce": 0.059,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": -0.002,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 3,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "09:51",
+     "direction": "DOWN",
+     "move_side": "PE",
+     "ret15": -141.0,
+     "y15": {
+      "lean_pe_minus_ce": -0.011,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": 0.018,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "10:06",
+     "direction": "UP",
+     "move_side": "CE",
+     "ret15": 240.4,
+     "y15": {
+      "lean_pe_minus_ce": 0.012,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": 0.054,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "10:33",
+     "direction": "UP",
+     "move_side": "CE",
+     "ret15": 112.5,
+     "y15": {
+      "lean_pe_minus_ce": 0.189,
+      "lean": "PE",
+      "verdict": "pointed wrong",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 15
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": 0.175,
+      "lean": "PE",
+      "verdict": "pointed wrong",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "11:36",
+     "direction": "DOWN",
+     "move_side": "PE",
+     "ret15": -74.6,
+     "y15": {
+      "lean_pe_minus_ce": 0.279,
+      "lean": "PE",
+      "verdict": "pointed right",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": 0.122,
+      "lean": "PE",
+      "verdict": "pointed right",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "13:04",
+     "direction": "UP",
+     "move_side": "CE",
+     "ret15": 41.8,
+     "y15": {
+      "lean_pe_minus_ce": 0.082,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 2,
+       "PE": 22
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": -0.06,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    }
+   ],
+   "false_alarm": {
+    "y15": {
+     "base": {
+      "minutes": 277,
+      "down_move_share": 0.0758,
+      "up_move_share": 0.0975
+     },
+     "PE_lean": {
+      "minutes": 148,
+      "same_direction_move": 16,
+      "same_direction_share": 0.1081,
+      "opposite_move": 10,
+      "opposite_share": 0.0676
+     },
+     "CE_lean": {
+      "minutes": 0,
+      "same_direction_move": 0,
+      "same_direction_share": null,
+      "opposite_move": 0,
+      "opposite_share": null
+     },
+     "no_lean_minutes": 126,
+     "missing_minutes": 3
+    },
+    "y20": {
+     "base": {
+      "minutes": 277,
+      "down_move_share": 0.0758,
+      "up_move_share": 0.0975
+     },
+     "PE_lean": {
+      "minutes": 110,
+      "same_direction_move": 16,
+      "same_direction_share": 0.1455,
+      "opposite_move": 15,
+      "opposite_share": 0.1364
+     },
+     "CE_lean": {
+      "minutes": 5,
+      "same_direction_move": 0,
+      "same_direction_share": 0.0,
+      "opposite_move": 0,
+      "opposite_share": 0.0
+     },
+     "no_lean_minutes": 159,
+     "missing_minutes": 3
+    }
+   }
+  },
+  "2026-12-07": {
+   "big_moves": [
+    {
+     "start": "09:31",
+     "direction": "UP",
+     "move_side": "CE",
+     "ret15": 62.8,
+     "y15": {
+      "lean_pe_minus_ce": -0.353,
+      "lean": "CE",
+      "verdict": "pointed right",
+      "threshold_crossings": {
+       "CE": 60,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": -0.289,
+      "lean": "CE",
+      "verdict": "pointed right",
+      "threshold_crossings": {
+       "CE": 7,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "09:46",
+     "direction": "DOWN",
+     "move_side": "PE",
+     "ret15": -49.0,
+     "y15": {
+      "lean_pe_minus_ce": -0.032,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": -0.007,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "10:02",
+     "direction": "DOWN",
+     "move_side": "PE",
+     "ret15": -52.0,
+     "y15": {
+      "lean_pe_minus_ce": -0.113,
+      "lean": "CE",
+      "verdict": "pointed wrong",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": -0.063,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "10:17",
+     "direction": "UP",
+     "move_side": "CE",
+     "ret15": 41.6,
+     "y15": {
+      "lean_pe_minus_ce": -0.134,
+      "lean": "CE",
+      "verdict": "pointed right",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": -0.093,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "10:53",
+     "direction": "UP",
+     "move_side": "CE",
+     "ret15": 57.5,
+     "y15": {
+      "lean_pe_minus_ce": -0.1,
+      "lean": "CE",
+      "verdict": "pointed right",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": -0.11,
+      "lean": "CE",
+      "verdict": "pointed right",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "12:05",
+     "direction": "DOWN",
+     "move_side": "PE",
+     "ret15": -50.6,
+     "y15": {
+      "lean_pe_minus_ce": -0.032,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": -0.03,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "12:20",
+     "direction": "UP",
+     "move_side": "CE",
+     "ret15": 75.1,
+     "y15": {
+      "lean_pe_minus_ce": -0.073,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": -0.066,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "14:43",
+     "direction": "UP",
+     "move_side": "CE",
+     "ret15": 69.0,
+     "y15": {
+      "lean_pe_minus_ce": null,
+      "lean": "missing",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": null,
+      "lean": "missing",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    }
+   ],
+   "false_alarm": {
+    "y15": {
+     "base": {
+      "minutes": 274,
+      "down_move_share": 0.0255,
+      "up_move_share": 0.1022
+     },
+     "PE_lean": {
+      "minutes": 0,
+      "same_direction_move": 0,
+      "same_direction_share": null,
+      "opposite_move": 0,
+      "opposite_share": null
+     },
+     "CE_lean": {
+      "minutes": 55,
+      "same_direction_move": 12,
+      "same_direction_share": 0.2182,
+      "opposite_move": 1,
+      "opposite_share": 0.0182
+     },
+     "no_lean_minutes": 218,
+     "missing_minutes": 1
+    },
+    "y20": {
+     "base": {
+      "minutes": 274,
+      "down_move_share": 0.0255,
+      "up_move_share": 0.1022
+     },
+     "PE_lean": {
+      "minutes": 0,
+      "same_direction_move": 0,
+      "same_direction_share": null,
+      "opposite_move": 0,
+      "opposite_share": null
+     },
+     "CE_lean": {
+      "minutes": 45,
+      "same_direction_move": 14,
+      "same_direction_share": 0.3111,
+      "opposite_move": 0,
+      "opposite_share": 0.0
+     },
+     "no_lean_minutes": 228,
+     "missing_minutes": 1
+    }
+   }
+  },
+  "2026-12-08": {
+   "big_moves": [
+    {
+     "start": "10:12",
+     "direction": "UP",
+     "move_side": "CE",
+     "ret15": 139.0,
+     "y15": {
+      "lean_pe_minus_ce": -0.008,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": 0.005,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "10:27",
+     "direction": "DOWN",
+     "move_side": "PE",
+     "ret15": -68.5,
+     "y15": {
+      "lean_pe_minus_ce": 0.021,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": -0.001,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "10:42",
+     "direction": "UP",
+     "move_side": "CE",
+     "ret15": 42.2,
+     "y15": {
+      "lean_pe_minus_ce": 0.068,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": 0.014,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "11:50",
+     "direction": "DOWN",
+     "move_side": "PE",
+     "ret15": -83.2,
+     "y15": {
+      "lean_pe_minus_ce": -0.035,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": -0.03,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "12:47",
+     "direction": "DOWN",
+     "move_side": "PE",
+     "ret15": -42.1,
+     "y15": {
+      "lean_pe_minus_ce": 0.037,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": 0.038,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "13:02",
+     "direction": "UP",
+     "move_side": "CE",
+     "ret15": 56.6,
+     "y15": {
+      "lean_pe_minus_ce": -0.002,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": -0.031,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "13:17",
+     "direction": "DOWN",
+     "move_side": "PE",
+     "ret15": -47.8,
+     "y15": {
+      "lean_pe_minus_ce": -0.012,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": -0.062,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    }
+   ],
+   "false_alarm": {
+    "y15": {
+     "base": {
+      "minutes": 275,
+      "down_move_share": 0.0909,
+      "up_move_share": 0.0764
+     },
+     "PE_lean": {
+      "minutes": 3,
+      "same_direction_move": 0,
+      "same_direction_share": 0.0,
+      "opposite_move": 0,
+      "opposite_share": 0.0
+     },
+     "CE_lean": {
+      "minutes": 2,
+      "same_direction_move": 0,
+      "same_direction_share": 0.0,
+      "opposite_move": 0,
+      "opposite_share": 0.0
+     },
+     "no_lean_minutes": 270,
+     "missing_minutes": 0
+    },
+    "y20": {
+     "base": {
+      "minutes": 275,
+      "down_move_share": 0.0909,
+      "up_move_share": 0.0764
+     },
+     "PE_lean": {
+      "minutes": 0,
+      "same_direction_move": 0,
+      "same_direction_share": null,
+      "opposite_move": 0,
+      "opposite_share": null
+     },
+     "CE_lean": {
+      "minutes": 19,
+      "same_direction_move": 0,
+      "same_direction_share": 0.0,
+      "opposite_move": 1,
+      "opposite_share": 0.0526
+     },
+     "no_lean_minutes": 256,
+     "missing_minutes": 0
+    }
+   }
+  },
+  "2026-12-09": {
+   "big_moves": [
+    {
+     "start": "09:33",
+     "direction": "UP",
+     "move_side": "CE",
+     "ret15": 67.2,
+     "y15": {
+      "lean_pe_minus_ce": 0.232,
+      "lean": "PE",
+      "verdict": "pointed wrong",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": 0.167,
+      "lean": "PE",
+      "verdict": "pointed wrong",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "09:50",
+     "direction": "DOWN",
+     "move_side": "PE",
+     "ret15": -69.9,
+     "y15": {
+      "lean_pe_minus_ce": 0.151,
+      "lean": "PE",
+      "verdict": "pointed right",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": 0.159,
+      "lean": "PE",
+      "verdict": "pointed right",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "10:15",
+     "direction": "DOWN",
+     "move_side": "PE",
+     "ret15": -62.1,
+     "y15": {
+      "lean_pe_minus_ce": 0.141,
+      "lean": "PE",
+      "verdict": "pointed right",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": 0.159,
+      "lean": "PE",
+      "verdict": "pointed right",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "10:36",
+     "direction": "DOWN",
+     "move_side": "PE",
+     "ret15": -44.5,
+     "y15": {
+      "lean_pe_minus_ce": 0.11,
+      "lean": "PE",
+      "verdict": "pointed right",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": 0.136,
+      "lean": "PE",
+      "verdict": "pointed right",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "11:08",
+     "direction": "UP",
+     "move_side": "CE",
+     "ret15": 41.7,
+     "y15": {
+      "lean_pe_minus_ce": 0.098,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": 0.151,
+      "lean": "PE",
+      "verdict": "pointed wrong",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "11:29",
+     "direction": "UP",
+     "move_side": "CE",
+     "ret15": 45.9,
+     "y15": {
+      "lean_pe_minus_ce": 0.193,
+      "lean": "PE",
+      "verdict": "pointed wrong",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": 0.291,
+      "lean": "PE",
+      "verdict": "pointed wrong",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "13:04",
+     "direction": "DOWN",
+     "move_side": "PE",
+     "ret15": -51.0,
+     "y15": {
+      "lean_pe_minus_ce": 0.143,
+      "lean": "PE",
+      "verdict": "pointed right",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": 0.142,
+      "lean": "PE",
+      "verdict": "pointed right",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "13:25",
+     "direction": "DOWN",
+     "move_side": "PE",
+     "ret15": -49.7,
+     "y15": {
+      "lean_pe_minus_ce": 0.038,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": 0.058,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "14:24",
+     "direction": "UP",
+     "move_side": "CE",
+     "ret15": 50.5,
+     "y15": {
+      "lean_pe_minus_ce": 0.054,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": 0.012,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    }
+   ],
+   "false_alarm": {
+    "y15": {
+     "base": {
+      "minutes": 273,
+      "down_move_share": 0.1062,
+      "up_move_share": 0.0366
+     },
+     "PE_lean": {
+      "minutes": 185,
+      "same_direction_move": 27,
+      "same_direction_share": 0.1459,
+      "opposite_move": 8,
+      "opposite_share": 0.0432
+     },
+     "CE_lean": {
+      "minutes": 0,
+      "same_direction_move": 0,
+      "same_direction_share": null,
+      "opposite_move": 0,
+      "opposite_share": null
+     },
+     "no_lean_minutes": 87,
+     "missing_minutes": 1
+    },
+    "y20": {
+     "base": {
+      "minutes": 273,
+      "down_move_share": 0.1062,
+      "up_move_share": 0.0366
+     },
+     "PE_lean": {
+      "minutes": 191,
+      "same_direction_move": 27,
+      "same_direction_share": 0.1414,
+      "opposite_move": 9,
+      "opposite_share": 0.0471
+     },
+     "CE_lean": {
+      "minutes": 0,
+      "same_direction_move": 0,
+      "same_direction_share": null,
+      "opposite_move": 0,
+      "opposite_share": null
+     },
+     "no_lean_minutes": 81,
+     "missing_minutes": 1
+    }
+   }
+  },
+  "2026-12-10": {
+   "big_moves": [
+    {
+     "start": "09:32",
+     "direction": "DOWN",
+     "move_side": "PE",
+     "ret15": -96.3,
+     "y15": {
+      "lean_pe_minus_ce": 0.159,
+      "lean": "PE",
+      "verdict": "pointed right",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": 0.256,
+      "lean": "PE",
+      "verdict": "pointed right",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 15
+      }
+     }
+    },
+    {
+     "start": "09:54",
+     "direction": "UP",
+     "move_side": "CE",
+     "ret15": 49.0,
+     "y15": {
+      "lean_pe_minus_ce": 0.013,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": 0.026,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     }
+    },
+    {
+     "start": "10:09",
+     "direction": "DOWN",
+     "move_side": "PE",
+     "ret15": -53.7,
+     "y15": {
+      "lean_pe_minus_ce": -0.005,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 0,
+       "PE": 0
+      }
+     },
+     "y20": {
+      "lean_pe_minus_ce": 0.007,
+      "lean": "none",
+      "verdict": "no lean",
+      "threshold_crossings": {
+       "CE": 1,
+       "PE": 0
+      }
+     }
+    }
+   ],
+   "false_alarm": {
+    "y15": {
+     "base": {
+      "minutes": 56,
+      "down_move_share": 0.375,
+      "up_move_share": 0.0714
+     },
+     "PE_lean": {
+      "minutes": 8,
+      "same_direction_move": 8,
+      "same_direction_share": 1.0,
+      "opposite_move": 0,
+      "opposite_share": 0.0
+     },
+     "CE_lean": {
+      "minutes": 0,
+      "same_direction_move": 0,
+      "same_direction_share": null,
+      "opposite_move": 0,
+      "opposite_share": null
+     },
+     "no_lean_minutes": 48,
+     "missing_minutes": 0
+    },
+    "y20": {
+     "base": {
+      "minutes": 56,
+      "down_move_share": 0.375,
+      "up_move_share": 0.0714
+     },
+     "PE_lean": {
+      "minutes": 8,
+      "same_direction_move": 8,
+      "same_direction_share": 1.0,
+      "opposite_move": 0,
+      "opposite_share": 0.0
+     },
+     "CE_lean": {
+      "minutes": 6,
+      "same_direction_move": 0,
+      "same_direction_share": 0.0,
+      "opposite_move": 1,
+      "opposite_share": 0.1667
+     },
+     "no_lean_minutes": 42,
+     "missing_minutes": 0
+    }
+   }
+  }
+ },
+ "note": "A lean is only a hint if moves in its direction follow it clearly more often than the base rate and more often than opposite moves, over many days. Overlapping minutes are not independent; small counts mean nothing. Reporting only: no rule, signal or trade comes from this report."
+}

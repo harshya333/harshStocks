@@ -1,0 +1,97 @@
+{
+ "generated_at": "2026-12-23T15:35:30",
+ "protocol": "docs/SCALP_RESEARCH.md Parts I + K + L + O",
+ "sessions_recorded": 20,
+ "full_sessions": 11,
+ "trainable_sessions": 17,
+ "test_sessions_available": 8,
+ "needed_to_train": 5,
+ "looks_at_test_sessions": [
+  10,
+  20,
+  30
+ ],
+ "looks_at_full_sessions": [
+  13,
+  23,
+  33
+ ],
+ "candidates": {
+  "y10": {
+   "threshold": 0.62,
+   "test_sessions": 8,
+   "monitor_all_test_sessions": {
+    "test_sessions": 8,
+    "first": "2026-12-02",
+    "last": "2026-12-23",
+    "auc": 0.5667,
+    "auc_ci_low": 0.519,
+    "base_rate": 0.2272,
+    "trades": {
+     "n": 3,
+     "exp_pts": 1.403,
+     "rs_per_lot": 91,
+     "pf": 1.836,
+     "target_first_pct": 33.3,
+     "H1_exp": 1.403,
+     "H2_exp": null,
+     "exp_boot_low": null,
+     "exp_boot_p90": 3.707
+    }
+   },
+   "looks": {}
+  },
+  "y15": {
+   "threshold": 0.59,
+   "test_sessions": 8,
+   "monitor_all_test_sessions": {
+    "test_sessions": 8,
+    "first": "2026-12-02",
+    "last": "2026-12-23",
+    "auc": 0.5353,
+    "auc_ci_low": 0.4779,
+    "base_rate": 0.2219,
+    "trades": {
+     "n": 19,
+     "exp_pts": -2.993,
+     "rs_per_lot": -195,
+     "pf": 0.633,
+     "target_first_pct": 26.3,
+     "H1_exp": -5.854,
+     "H2_exp": 12.266,
+     "exp_boot_low": null,
+     "exp_boot_p90": 5.459
+    }
+   },
+   "looks": {}
+  },
+  "y20": {
+   "threshold": 0.575,
+   "test_sessions": 8,
+   "monitor_all_test_sessions": {
+    "test_sessions": 8,
+    "first": "2026-12-02",
+    "last": "2026-12-23",
+    "auc": 0.5007,
+    "auc_ci_low": 0.4282,
+    "base_rate": 0.198,
+    "trades": {
+     "n": 11,
+     "exp_pts": -10.832,
+     "rs_per_lot": -704,
+     "pf": 0.182,
+     "target_first_pct": 9.1,
+     "H1_exp": -8.609,
+     "H2_exp": -14.723,
+     "exp_boot_low": null,
+     "exp_boot_p90": -4.49
+    }
+   },
+   "looks": {}
+  }
+ },
+ "test_sessions": 8,
+ "status": "NOT_ENOUGH_TEST_SESSIONS",
+ "pass": false,
+ "message": "8 test sessions; first look after 10 test sessions."
+}

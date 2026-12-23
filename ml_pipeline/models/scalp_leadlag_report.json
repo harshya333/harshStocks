@@ -1,0 +1,76 @@
+{
+ "stage1": {
+  "run_at": "2026-12-01T21:34:32",
+  "days": [
+   "2026-08-26",
+   "2026-11-23"
+  ],
+  "excluded_days": {
+   "2026-11-08": "not a normal session (future bars in 41/340 minutes)"
+  },
+  "candidates": {
+   "T8_H30": {
+    "days": 60,
+    "trades": 900,
+    "dropped": 0,
+    "expectancy_pts": -2.0488666703807352,
+    "win_rate": 0.25,
+    "pf": 0.2724078471568164,
+    "boot_low": -2.4095550688175287,
+    "boot_low_pct": 1.25,
+    "exp_older_half": -1.9715364968587352,
+    "exp_newer_half": -2.1261968439027354,
+    "expectancy_stress_pts": -3.048381670380735,
+    "per_lot_rs": -133.1763335747478,
+    "pass": false
+   },
+   "T8_H60": {
+    "days": 60,
+    "trades": 900,
+    "dropped": 0,
+    "expectancy_pts": -2.240882821979624,
+    "win_rate": 0.29444444444444445,
+    "pf": 0.33340522266414446,
+    "boot_low": -2.6426356812724974,
+    "boot_low_pct": 1.25,
+    "exp_older_half": -2.099538155923179,
+    "exp_newer_half": -2.382227488036069,
+    "expectancy_stress_pts": -3.2403978219796237,
+    "per_lot_rs": -145.65738342867556,
+    "pass": false
+   },
+   "T12_H30": {
+    "days": 60,
+    "trades": 867,
+    "dropped": 0,
+    "expectancy_pts": -2.1779519884695326,
+    "win_rate": 0.2364475201845444,
+    "pf": 0.23444216251133326,
+    "boot_low": -2.504650804484139,
+    "boot_low_pct": 1.25,
+    "exp_older_half": -1.9336027895749497,
+    "exp_newer_half": -2.404382246111846,
+    "expectancy_stress_pts": -3.1774669884695323,
+    "per_lot_rs": -141.56687925051963,
+    "pass": false
+   },
+   "T12_H60": {
+    "days": 60,
+    "trades": 862,
+    "dropped": 0,
+    "expectancy_pts": -2.007785065637721,
+    "win_rate": 0.29930394431554525,
+    "pf": 0.37372821763582975,
+    "boot_low": -2.414611155348235,
+    "boot_low_pct": 1.25,
+    "exp_older_half": -2.044880875723991,
+    "exp_newer_half": -1.9738217906254025,
+    "expectancy_stress_pts": -3.007300065637722,
+    "per_lot_rs": -130.5060292664519,
+    "pass": false
+   }
+  },
+  "chosen": null,
+  "verdict": "FAIL"
+ }
+}

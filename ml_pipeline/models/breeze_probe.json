@@ -1,0 +1,465 @@
+{
+ "generated_at": "2026-11-25T16:24:22",
+ "tests": [
+  {
+   "day": "2026-11-20",
+   "instrument": "CE_25600_2026-11-23",
+   "interval": "1second",
+   "status": "OK",
+   "rows": 964,
+   "first": "2026-11-20 10:00:00",
+   "last": "2026-11-20 10:16:39",
+   "columns": [
+    "datetime",
+    "open",
+    "high",
+    "low",
+    "close",
+    "volume",
+    "open_interest"
+   ],
+   "sample": [
+    {
+     "datetime": "2026-11-20 10:00:00",
+     "open": "87.95",
+     "high": "88.1",
+     "low": "87.95",
+     "close": "88.1",
+     "volume": "27560",
+     "open_interest": "10303475"
+    },
+    {
+     "datetime": "2026-11-20 10:00:01",
+     "open": "88.2",
+     "high": "88.2",
+     "low": "88.2",
+     "close": "88.2",
+     "volume": "0",
+     "open_interest": "10303475"
+    }
+   ],
+   "volume_nonzero_pct": 61.2
+  },
+  {
+   "day": "2026-11-20",
+   "instrument": "CE_25600_2026-11-23",
+   "interval": "1minute",
+   "status": "OK",
+   "rows": 17,
+   "first": "2026-11-20 10:00:00",
+   "last": "2026-11-20 10:16:00",
+   "columns": [
+    "datetime",
+    "open",
+    "high",
+    "low",
+    "close",
+    "volume",
+    "open_interest"
+   ],
+   "sample": [
+    {
+     "datetime": "2026-11-20 10:00:00",
+     "open": "87.95",
+     "high": "91.65",
+     "low": "87.55",
+     "close": "91.2",
+     "volume": "852540",
+     "open_interest": "10484240"
+    },
+    {
+     "datetime": "2026-11-20 10:01:00",
+     "open": "91.45",
+     "high": "94.45",
+     "low": "86.35",
+     "close": "86.95",
+     "volume": "1945255",
+     "open_interest": "10257650"
+    }
+   ],
+   "volume_nonzero_pct": 100.0
+  },
+  {
+   "day": "2026-11-20",
+   "instrument": "IDX",
+   "interval": "1second",
+   "status": "OK",
+   "rows": 1000,
+   "first": "2026-11-20 10:00:00",
+   "last": "2026-11-20 10:16:39",
+   "columns": [
+    "datetime",
+    "open",
+    "high",
+    "low",
+    "close",
+    "volume"
+   ],
+   "sample": [
+    {
+     "datetime": "2026-11-20 10:00:00",
+     "open": "25527.2",
+     "high": "25527.2",
+     "low": "25525.8",
+     "close": "25526.0",
+     "volume": "0"
+    },
+    {
+     "datetime": "2026-11-20 10:00:01",
+     "open": "25526.45",
+     "high": "25528.2",
+     "low": "25526.45",
+     "close": "25527.6",
+     "volume": "0"
+    }
+   ],
+   "volume_nonzero_pct": 0.0
+  },
+  {
+   "day": "2026-11-20",
+   "instrument": "FUT_2026-11-23",
+   "interval": "1second",
+   "status": "OK",
+   "rows": 762,
+   "first": "2026-11-20 10:00:01",
+   "last": "2026-11-20 10:16:36",
+   "columns": [
+    "datetime",
+    "open",
+    "high",
+    "low",
+    "close",
+    "volume",
+    "open_interest"
+   ],
+   "sample": [
+    {
+     "datetime": "2026-11-20 10:00:01",
+     "open": "25510.0",
+     "high": "25510.0",
+     "low": "25510.0",
+     "close": "25510.0",
+     "volume": "455",
+     "open_interest": "8833240"
+    },
+    {
+     "datetime": "2026-11-20 10:00:02",
+     "open": "25510.0",
+     "high": "25510.0",
+     "low": "25510.0",
+     "close": "25510.0",
+     "volume": "195",
+     "open_interest": "8833240"
+    }
+   ],
+   "volume_nonzero_pct": 68.6
+  },
+  {
+   "day": "2026-08-26",
+   "instrument": "PE_24300_2026-09-01",
+   "interval": "1second",
+   "status": "OK",
+   "rows": 987,
+   "first": "2026-08-26 10:00:00",
+   "last": "2026-08-26 10:16:39",
+   "columns": [
+    "datetime",
+    "open",
+    "high",
+    "low",
+    "close",
+    "volume",
+    "open_interest"
+   ],
+   "sample": [
+    {
+     "datetime": "2026-08-26 10:00:00",
+     "open": "49.85",
+     "high": "49.85",
+     "low": "49.8",
+     "close": "49.8",
+     "volume": "17290",
+     "open_interest": "9381905"
+    },
+    {
+     "datetime": "2026-08-26 10:00:01",
+     "open": "49.65",
+     "high": "49.65",
+     "low": "49.65",
+     "close": "49.65",
+     "volume": "0",
+     "open_interest": "9381905"
+    }
+   ],
+   "volume_nonzero_pct": 56.6
+  },
+  {
+   "day": "2026-08-26",
+   "instrument": "PE_24300_2026-09-01",
+   "interval": "1minute",
+   "status": "OK",
+   "rows": 17,
+   "first": "2026-08-26 10:00:00",
+   "last": "2026-08-26 10:16:00",
+   "columns": [
+    "datetime",
+    "open",
+    "high",
+    "low",
+    "close",
+    "volume",
+    "open_interest"
+   ],
+   "sample": [
+    {
+     "datetime": "2026-08-26 10:00:00",
+     "open": "49.85",
+     "high": "51.1",
+     "low": "49.6",
+     "close": "50.55",
+     "volume": "278395",
+     "open_interest": "9381905"
+    },
+    {
+     "datetime": "2026-08-26 10:01:00",
+     "open": "50.35",
+     "high": "52.5",
+     "low": "50.35",
+     "close": "52.5",
+     "volume": "537420",
+     "open_interest": "9373065"
+    }
+   ],
+   "volume_nonzero_pct": 100.0
+  },
+  {
+   "day": "2026-08-26",
+   "instrument": "IDX",
+   "interval": "1second",
+   "status": "OK",
+   "rows": 1000,
+   "first": "2026-08-26 10:00:00",
+   "last": "2026-08-26 10:16:39",
+   "columns": [
+    "datetime",
+    "open",
+    "high",
+    "low",
+    "close",
+    "volume"
+   ],
+   "sample": [
+    {
+     "datetime": "2026-08-26 10:00:00",
+     "open": "24366.05",
+     "high": "24367.5",
+     "low": "24366.05",
+     "close": "24367.25",
+     "volume": "0"
+    },
+    {
+     "datetime": "2026-08-26 10:00:01",
+     "open": "24367.2",
+     "high": "24367.75",
+     "low": "24367.2",
+     "close": "24367.75",
+     "volume": "0"
+    }
+   ],
+   "volume_nonzero_pct": 0.0
+  },
+  {
+   "day": "2026-08-26",
+   "instrument": "FUT_2026-09-29",
+   "interval": "1second",
+   "status": "OK",
+   "rows": 796,
+   "first": "2026-08-26 10:00:00",
+   "last": "2026-08-26 10:16:39",
+   "columns": [
+    "datetime",
+    "open",
+    "high",
+    "low",
+    "close",
+    "volume",
+    "open_interest"
+   ],
+   "sample": [
+    {
+     "datetime": "2026-08-26 10:00:00",
+     "open": "24558.0",
+     "high": "24558.0",
+     "low": "24558.0",
+     "close": "24558.0",
+     "volume": "0",
+     "open_interest": "13785460"
+    },
+    {
+     "datetime": "2026-08-26 10:00:01",
+     "open": "24558.0",
+     "high": "24564.6",
+     "low": "24558.0",
+     "close": "24564.6",
+     "volume": "650",
+     "open_interest": "13785460"
+    }
+   ],
+   "volume_nonzero_pct": 47.5
+  },
+  {
+   "day": "2025-11-17",
+   "instrument": "PE_25950_2025-11-18",
+   "interval": "1second",
+   "status": "OK",
+   "rows": 984,
+   "first": "2025-11-17 10:00:00",
+   "last": "2025-11-17 10:16:39",
+   "columns": [
+    "datetime",
+    "open",
+    "high",
+    "low",
+    "close",
+    "volume",
+    "open_interest"
+   ],
+   "sample": [
+    {
+     "datetime": "2025-11-17 10:00:00",
+     "open": "62.7",
+     "high": "62.7",
+     "low": "62.7",
+     "close": "62.7",
+     "volume": "0",
+     "open_interest": "12736050"
+    },
+    {
+     "datetime": "2025-11-17 10:00:01",
+     "open": "62.3",
+     "high": "62.3",
+     "low": "61.9",
+     "close": "61.9",
+     "volume": "174075",
+     "open_interest": "12736050"
+    }
+   ],
+   "volume_nonzero_pct": 55.2
+  },
+  {
+   "day": "2025-11-17",
+   "instrument": "PE_25950_2025-11-18",
+   "interval": "1minute",
+   "status": "OK",
+   "rows": 17,
+   "first": "2025-11-17 10:00:00",
+   "last": "2025-11-17 10:16:00",
+   "columns": [
+    "datetime",
+    "open",
+    "high",
+    "low",
+    "close",
+    "volume",
+    "open_interest"
+   ],
+   "sample": [
+    {
+     "datetime": "2025-11-17 10:00:00",
+     "open": "62.7",
+     "high": "62.9",
+     "low": "59.85",
+     "close": "60.4",
+     "volume": "1538025",
+     "open_interest": "12736050"
+    },
+    {
+     "datetime": "2025-11-17 10:01:00",
+     "open": "60.45",
+     "high": "61.2",
+     "low": "59.45",
+     "close": "60.7",
+     "volume": "733950",
+     "open_interest": "13436625"
+    }
+   ],
+   "volume_nonzero_pct": 100.0
+  },
+  {
+   "day": "2025-11-17",
+   "instrument": "IDX",
+   "interval": "1second",
+   "status": "OK",
+   "rows": 1000,
+   "first": "2025-11-17 10:00:00",
+   "last": "2025-11-17 10:16:39",
+   "columns": [
+    "datetime",
+    "open",
+    "high",
+    "low",
+    "close",
+    "volume"
+   ],
+   "sample": [
+    {
+     "datetime": "2025-11-17 10:00:00",
+     "open": "25966.0",
+     "high": "25966.55",
+     "low": "25966.0",
+     "close": "25966.55",
+     "volume": "0"
+    },
+    {
+     "datetime": "2025-11-17 10:00:01",
+     "open": "25966.8",
+     "high": "25966.8",
+     "low": "25966.1",
+     "close": "25966.1",
+     "volume": "0"
+    }
+   ],
+   "volume_nonzero_pct": 0.0
+  },
+  {
+   "day": "2025-11-17",
+   "instrument": "FUT_2025-11-25",
+   "interval": "1second",
+   "status": "OK",
+   "rows": 833,
+   "first": "2025-11-17 10:00:00",
+   "last": "2025-11-17 10:16:38",
+   "columns": [
+    "datetime",
+    "open",
+    "high",
+    "low",
+    "close",
+    "volume",
+    "open_interest"
+   ],
+   "sample": [
+    {
+     "datetime": "2025-11-17 10:00:00",
+     "open": "26037.0",
+     "high": "26037.0",
+     "low": "26037.0",
+     "close": "26037.0",
+     "volume": "0",
+     "open_interest": "18186675"
+    },
+    {
+     "datetime": "2025-11-17 10:00:01",
+     "open": "26037.0",
+     "high": "26037.0",
+     "low": "26037.0",
+     "close": "26037.0",
+     "volume": "600",
+     "open_interest": "18186675"
+    }
+   ],
+   "volume_nonzero_pct": 48.0
+  }
+ ],
+ "verdict": "1-second data for expired NIFTY weeklies IS available"
+}

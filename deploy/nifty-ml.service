@@ -1,0 +1,17 @@
+[Unit]
+Description=NIFTY ML backend (data recording, scalping engine, ATC paper, evening training)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=__USER__
+WorkingDirectory=__APP__
+Environment=PYTHONUNBUFFERED=1
+Environment=TZ=Asia/Kolkata
+Environment=ML_HOST=127.0.0.1
+ExecStart=__APP__/.venv/bin/python -m ml_pipeline.api_server
+Restart=always
+RestartSec=15
+
+[Install]
+WantedBy=multi-user.target
