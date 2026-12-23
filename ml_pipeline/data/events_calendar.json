@@ -1,0 +1,10 @@
+{
+  "_readme": "Scheduled macro events (IST). The decision engine blocks NEW trades 30 min before to 15 min after HIGH-impact events. Add RBI MPC / Union Budget / India CPI dates here when announced. verified=false means the date follows the usual pattern but was not confirmed from the official calendar.",
+  "events": [
+    {"name": "US FOMC rate decision (statement 00:30 IST)", "ist_time": "2026-12-10T00:30:00", "impact": "HIGH", "source": "Federal Reserve 2026 calendar (Dec 8-9)", "verified": true},
+    {"name": "Indian open after FOMC decision", "ist_time": "2026-12-10T09:15:00", "impact": "HIGH", "source": "derived from FOMC date", "verified": true},
+    {"name": "US Non-farm payrolls (Nov data)", "ist_time": "2026-12-04T19:00:00", "impact": "MEDIUM", "source": "usual first-Friday schedule", "verified": false},
+    {"name": "India CPI inflation (Nov data)", "ist_time": "2026-12-14T16:00:00", "impact": "MEDIUM", "source": "usual ~12th-14th schedule", "verified": false},
+    {"name": "NIFTY monthly expiry (Dec)", "ist_time": "2026-12-29T15:30:00", "impact": "MEDIUM", "source": "ScripMaster (NIFTY29DEC26FUT)", "verified": true}
+  ]
+}

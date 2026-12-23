@@ -92,4 +92,4 @@ ml_pipeline/models/orderflow_live/
 ml_pipeline/models/orderflow_live_parity.json
 data/breeze_0dte/
 data/fade_live/
-data/
+/data/
